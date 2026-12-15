@@ -34,3 +34,8 @@ from `main` every hour, creates or updates one page per item, and loads `app.js`
 - Health, money, tax, legal and religious tools must show a short "estimate – check with a
   professional/scholar" note and must not invent figures; cite sources for rates.
 - Do not change the WordPress plugin or the live site from a scheduled run.
+
+## Testing note
+The Claude sandbox cannot reach cdn.jsdelivr.net, so `build/test.py` reports a load error for
+items with external `libs`. For those, `npm i <package>@<version>` into /tmp and point a test page
+at the local copy, as done for qrcode-generator. Every other error must be fixed before release.

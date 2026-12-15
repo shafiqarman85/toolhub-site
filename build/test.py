@@ -3,7 +3,7 @@ from playwright.async_api import async_playwright
 import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 m = json.load(open(ROOT + "/manifest.json"))
-FOLDER = {"tool": "tools", "game": "games"}
+FOLDER = {"tool": "tools", "game": "games", "template": "templates", "data": "data"}
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
