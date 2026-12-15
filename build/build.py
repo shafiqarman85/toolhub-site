@@ -33,6 +33,7 @@ for it in ITEMS:
     assert key not in seen, key; seen.add(key)
     folder = os.path.join(ROOT, FOLDER[it["type"]], it["slug"])
     assert os.path.exists(os.path.join(folder, "app.js")), f"missing app.js for {it['slug']}"
+    assert not it["slug"].isdigit(), "number-only slug"
     assert len(it["meta"]) <= 165, (it["slug"], len(it["meta"]))
     assert len(it["seo_title"]) <= 70, (it["slug"], len(it["seo_title"]))
     c = content(it)
