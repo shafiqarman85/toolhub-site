@@ -1,6 +1,6 @@
 KP.mount(function (root) {
   var h = KP.h, N = 4, grid, score, best = KP.store.get('2048-best', 0), over;
-  var sEl = h('span'), bEl = h('span'), board = h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: '8px', background: '#cdc1b4', padding: '8px', borderRadius: '12px', width: 'min(92vw,380px)', aspectRatio: '1', touchAction: 'none' } });
+  var sEl = h('span'), bEl = h('span'), board = h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gridTemplateRows: 'repeat(4,1fr)', gap: '8px', background: '#cdc1b4', padding: '8px', borderRadius: '12px', width: 'min(92vw,380px)', aspectRatio: '1', touchAction: 'none' } });
   var msg = h('p', { style: { fontWeight: 700, minHeight: '1.4em' } });
   var COL = { 0: '#eee4da59', 2: '#eee4da', 4: '#ede0c8', 8: '#f2b179', 16: '#f59563', 32: '#f67c5f', 64: '#f65e3b', 128: '#edcf72', 256: '#edcc61', 512: '#edc850', 1024: '#edc53f', 2048: '#edc22e' };
   function empty() { var e = []; for (var r = 0; r < N; r++) for (var c = 0; c < N; c++) if (!grid[r][c]) e.push([r, c]); return e; }
