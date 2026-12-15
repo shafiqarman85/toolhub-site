@@ -10,6 +10,7 @@
 .kp-field label{font-weight:600;font-size:.95rem}.kp-field small{color:var(--kp-muted)}
 .kp-in,.kp-app textarea{width:100%;box-sizing:border-box;border:1px solid var(--kp-line);border-radius:10px;padding:10px 12px;font-size:1rem;background:var(--kp-pearl);color:var(--kp-ink);font-family:inherit}
 .kp-app textarea{min-height:180px;resize:vertical;line-height:1.5}
+.kp-in[type=color]{height:44px;padding:4px;cursor:pointer}.kp-in[type=range]{padding:0;background:none;accent-color:var(--kp-acc)}
 .kp-in:focus,.kp-app textarea:focus{outline:2px solid var(--kp-acc);outline-offset:1px;background:#fff}
 .kp-row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
 .kp-btn{background:var(--kp-acc);color:#fff;border:0;border-radius:10px;padding:10px 18px;font-size:1rem;font-weight:600;cursor:pointer;font-family:inherit}

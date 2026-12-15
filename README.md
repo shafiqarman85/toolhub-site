@@ -9,8 +9,8 @@ Free online tools, games, templates and data for **kitpearl.com**.
 
 ## Publishing a release
 1. Add the item folder with `app.js`, and its entry in `build/items.py`.
-2. `python3 build/build.py rN` (next release number).
-3. Commit, push `main`, then `git tag rN && git push origin rN`.
+2. `python3 build/build.py rN` (any label; the second step sets it).
+3. Commit and push `main`. Then run `python3 build/build.py $(git rev-parse HEAD)`, commit and push again, so the release points at the commit that holds the new code.
 
 The KitPearl Sync WordPress plugin on kitpearl.com reads `manifest.json` from `main` every hour,
-creates or updates the pages, and loads scripts from jsDelivr at the release tag.
+creates or updates the pages, and loads scripts from jsDelivr at that commit.
