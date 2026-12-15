@@ -94,7 +94,8 @@
       renderer.setSize(w, h, false); camera.aspect = w / h;
       camera.position.set(0, narrow ? 0.9 : 0.6, narrow ? 10.5 : 8.6);
       camera.updateProjectionMatrix();
-      scene.position.x = narrow ? 0 : -0.15; scene.position.y = narrow ? 0.35 : 0;
+      var halfW = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.position.z * camera.aspect;
+      scene.position.x = narrow ? 0 : halfW * 0.44; scene.position.y = narrow ? 0.35 : 0;
     }
     size(); window.addEventListener('resize', size);
 
