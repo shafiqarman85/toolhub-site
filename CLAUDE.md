@@ -18,6 +18,13 @@ from `main` every hour, creates or updates one page per item, and loads `app.js`
   tool is for Bangladesh.
 - Slugs: lowercase letters, digits and hyphens, **never digits only** (WordPress renames them).
 
+## Where items live (build/)
+- `items.py` (batch 1), `items_more.py` (batch 2 and later; helper `T(...)`), `items_conv.py` (unit converters, generated from `units.py`).
+  New items: add to `items_more.py` (or a new module imported in `build.py`). Categories: text, calc, convert, image, dev, pdf, daily,
+  software, puzzle, classic, board. The 3D icon colour and motion come from the category (assets/kp-site.js KINDS).
+- `software.py` feeds the free software directory (data.json is written by build.py).
+- Shared libs: `assets/kp-pdf.js` (with pdf-lib), `assets/kp-conv.js` + generated `assets/kp-units.js`, `assets/kp-img.js`.
+
 ## Release steps (tags cannot be pushed from Claude sessions, so releases are commit IDs)
 1. `node --check` every changed JS file; load each new item in headless Chromium
    (see `build/test.py`) and fix every console error.
@@ -36,6 +43,7 @@ from `main` every hour, creates or updates one page per item, and loads `app.js`
 - Do not change the WordPress plugin or the live site from a scheduled run.
 
 ## Testing note
-The Claude sandbox cannot reach cdn.jsdelivr.net, so `build/test.py` reports a load error for
-items with external `libs`. For those, `npm i <package>@<version>` into /tmp and point a test page
-at the local copy, as done for qrcode-generator. Every other error must be fixed before release.
+The Claude sandbox cannot reach cdn.jsdelivr.net. `build/test.py` serves the repo on localhost and maps
+jsDelivr npm URLs to `/tmp/kp3d/node_modules`, so first run `cd /tmp/kp3d && npm i pdf-lib@1.17.1 qrcode-generator@1.4.4`
+(plus any new lib). `python3 build/test.py` tests everything; `python3 build/test.py slug1 slug2 -shot` tests some and saves
+screenshots to /tmp/shot-<slug>.png. Every error must be fixed before release.

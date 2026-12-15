@@ -1,6 +1,6 @@
 {
  "site": "kitpearl.com",
- "release": "325bac20e49543959aa48d18a24fe94fe2ce143a",
+ "release": "test",
  "categories": {
   "text": "Text & Writing",
   "calc": "Calculators",
@@ -9,7 +9,10 @@
   "dev": "Developer & Security",
   "puzzle": "Puzzle Games",
   "classic": "Classic Arcade",
-  "board": "Board & Brain Games"
+  "board": "Board & Brain Games",
+  "pdf": "PDF Tools",
+  "daily": "Daily Life & Productivity",
+  "software": "Free Software"
  },
  "items": [
   {
@@ -533,6 +536,1482 @@
     ]
    ],
    "v": "3c0937e118"
+  },
+  {
+   "type": "tool",
+   "slug": "length-converter",
+   "title": "Length Converter",
+   "seo_title": "Length Converter – cm, m, km, inch, feet, yard & mile",
+   "meta": "Convert length between mm, cm, metres, kilometres, inches, feet, yards, miles, nautical miles and haat. Instant results and a full table. Free and private.",
+   "short": "Convert mm, cm, m, km, inches, feet, yards and miles.",
+   "category": "convert",
+   "icon": "📏",
+   "keywords": "length converter cm to inches feet to meters km to miles mm inch yard haat",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How many cm is 5 feet 6 inches?",
+     "5 feet 6 inches is 66 inches, which is 167.64 cm."
+    ],
+    [
+     "Is a metre longer than a yard?",
+     "Yes. A metre is about 1.094 yards, so it is roughly 9 cm longer."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "d40777a27d"
+  },
+  {
+   "type": "tool",
+   "slug": "weight-converter",
+   "title": "Weight Converter",
+   "seo_title": "Weight Converter – kg, g, lb, oz, stone, tola & maund",
+   "meta": "Convert weight between kilograms, grams, pounds, ounces, stone, tonnes, tola (vori), seer and maund (mon). Instant answer and full table. Free.",
+   "short": "Convert kg, g, lb, oz, stone, tola, seer and maund.",
+   "category": "convert",
+   "icon": "⚖️",
+   "keywords": "weight converter kg to lbs pounds to kg grams ounces stone tola vori maund mon seer",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How many grams is 1 vori of gold?",
+     "1 vori (tola) is about 11.664 grams."
+    ],
+    [
+     "How many kg is 1 maund?",
+     "One standard maund is about 37.32 kg."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "929ccdfb79"
+  },
+  {
+   "type": "tool",
+   "slug": "temperature-converter",
+   "title": "Temperature Converter",
+   "seo_title": "Temperature Converter – Celsius, Fahrenheit & Kelvin",
+   "meta": "Convert temperatures between Celsius, Fahrenheit and Kelvin instantly. Includes the formulas and a quick chart for weather, cooking and body temperature.",
+   "short": "Convert °C, °F and Kelvin with the formulas shown.",
+   "category": "convert",
+   "icon": "🌡️",
+   "keywords": "temperature converter celsius to fahrenheit fahrenheit to celsius kelvin c to f f to c",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "At what temperature are Celsius and Fahrenheit the same?",
+     "At −40. −40 °C is exactly −40 °F."
+    ],
+    [
+     "Is 38 °C a fever?",
+     "For most people 38 °C (100.4 °F) or higher is considered a fever. Ask a doctor if you are unsure."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "ab74c1f3a1"
+  },
+  {
+   "type": "tool",
+   "slug": "area-converter",
+   "title": "Area Converter",
+   "seo_title": "Area Converter – sq ft, m², acre, hectare, katha, bigha",
+   "meta": "Convert area between square feet, square metres, acres, hectares, square miles, decimal (shotangsho), katha and bigha. Free online area converter.",
+   "short": "Convert sq ft, m², acres, hectares, decimal, katha and bigha.",
+   "category": "convert",
+   "icon": "🗺️",
+   "keywords": "area converter square feet to square meter acre hectare decimal katha bigha sq ft",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How many square feet are in 1 katha?",
+     "720 square feet in the standard Bangladesh measure."
+    ],
+    [
+     "How many acres is a hectare?",
+     "One hectare is about 2.471 acres."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "5be23b6f22"
+  },
+  {
+   "type": "tool",
+   "slug": "volume-converter",
+   "title": "Volume Converter",
+   "seo_title": "Volume Converter – Litres, ml, Gallons, Cups & Fluid Ounces",
+   "meta": "Convert volume between litres, millilitres, cubic metres, US and UK gallons, cups, pints, quarts, fluid ounces, teaspoons and tablespoons. Free.",
+   "short": "Convert litres, ml, gallons, cups, ounces and spoons.",
+   "category": "convert",
+   "icon": "🧪",
+   "keywords": "volume converter liters to gallons ml to oz cups to ml tablespoon teaspoon pint quart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How many ml is a tablespoon?",
+     "A US tablespoon is about 14.8 ml; many recipes round it to 15 ml."
+    ],
+    [
+     "How many litres are in a gallon?",
+     "3.785 litres in a US gallon and 4.546 litres in a UK gallon."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "4da7b347c3"
+  },
+  {
+   "type": "tool",
+   "slug": "speed-converter",
+   "title": "Speed Converter",
+   "seo_title": "Speed Converter – km/h, mph, m/s, knots & ft/s",
+   "meta": "Convert speed between kilometres per hour, miles per hour, metres per second, knots and feet per second. Instant results with a full table.",
+   "short": "Convert km/h, mph, m/s and knots.",
+   "category": "convert",
+   "icon": "🏎️",
+   "keywords": "speed converter kmh to mph mph to kmh knots m/s",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "Is 120 km/h fast?",
+     "120 km/h is about 74.6 mph, a common motorway speed limit in many countries."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "0f5983b297"
+  },
+  {
+   "type": "tool",
+   "slug": "time-converter",
+   "title": "Time Unit Converter",
+   "seo_title": "Time Converter – Seconds, Minutes, Hours, Days, Weeks & Years",
+   "meta": "Convert time between milliseconds, seconds, minutes, hours, days, weeks, months and years. Instant answers and a table of every unit. Free.",
+   "short": "Convert seconds, minutes, hours, days, weeks and years.",
+   "category": "convert",
+   "icon": "⏳",
+   "keywords": "time converter hours to minutes seconds to hours days to weeks years to days",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How many seconds are in a day?",
+     "86,400 seconds."
+    ],
+    [
+     "How many hours are in a week?",
+     "168 hours."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "8ce9843e8e"
+  },
+  {
+   "type": "tool",
+   "slug": "data-storage-converter",
+   "title": "Data Storage Converter",
+   "seo_title": "Data Storage Converter – KB, MB, GB, TB, KiB, MiB, GiB",
+   "meta": "Convert file and storage sizes between bits, bytes, KB, MB, GB, TB and the binary KiB, MiB, GiB, TiB. Learn why a 1 TB drive shows less. Free.",
+   "short": "Convert bytes, KB, MB, GB, TB and GiB.",
+   "category": "convert",
+   "icon": "💾",
+   "keywords": "data converter mb to gb gb to mb kb bytes tb gib mib file size",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How many MB is 1 GB?",
+     "1,000 MB in decimal units, or 1,024 MiB in binary units."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "5058784784"
+  },
+  {
+   "type": "tool",
+   "slug": "pressure-converter",
+   "title": "Pressure Converter",
+   "seo_title": "Pressure Converter – PSI, bar, kPa, atm & mmHg",
+   "meta": "Convert pressure between pascals, kilopascals, bar, PSI, atmospheres, mmHg and inHg. Handy for tyre pressure, weather and science. Free.",
+   "short": "Convert PSI, bar, kPa, atm and mmHg.",
+   "category": "convert",
+   "icon": "🎈",
+   "keywords": "pressure converter psi to bar bar to psi kpa atm mmhg tyre pressure",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How many PSI is 1 bar?",
+     "About 14.504 PSI."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "b5beff503f"
+  },
+  {
+   "type": "tool",
+   "slug": "energy-converter",
+   "title": "Energy Converter",
+   "seo_title": "Energy Converter – Joules, Calories, kWh & BTU",
+   "meta": "Convert energy between joules, kilojoules, calories, kilocalories, watt-hours, kilowatt-hours (units) and BTU. Free online energy converter.",
+   "short": "Convert J, kJ, kcal, kWh and BTU.",
+   "category": "convert",
+   "icon": "⚡",
+   "keywords": "energy converter calories to kj joules kwh btu kcal",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "What is 1 unit of electricity?",
+     "One unit on an electricity bill is 1 kilowatt-hour (kWh), which is 3.6 million joules."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "6e31835d21"
+  },
+  {
+   "type": "tool",
+   "slug": "power-converter",
+   "title": "Power Converter",
+   "seo_title": "Power Converter – Watts, kW, Horsepower & BTU/h",
+   "meta": "Convert power between watts, kilowatts, mechanical horsepower, metric horsepower (PS) and BTU per hour. Useful for engines, motors and ACs.",
+   "short": "Convert W, kW, hp, PS and BTU/h.",
+   "category": "convert",
+   "icon": "🔌",
+   "keywords": "power converter hp to kw kw to hp watts btu per hour ac ton",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How many kW is 100 hp?",
+     "About 74.6 kW."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "8cd8297394"
+  },
+  {
+   "type": "tool",
+   "slug": "fuel-economy-converter",
+   "title": "Fuel Economy Converter",
+   "seo_title": "Fuel Economy Converter – km/L, L/100 km & MPG",
+   "meta": "Convert fuel economy between kilometres per litre, litres per 100 km and US or UK miles per gallon. Compare car mileage figures from any country.",
+   "short": "Convert km/L, L/100 km and US or UK mpg.",
+   "category": "convert",
+   "icon": "⛽",
+   "keywords": "fuel economy converter km per liter mpg l/100km mileage converter",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "Is 15 km/L good mileage?",
+     "15 km/L (about 35 US mpg) is good for a petrol car; small cars and hybrids can do better."
+    ],
+    [
+     "Are the results exact?",
+     "The converter uses the official definitions of each unit, for example 1 inch = 2.54 cm and 1 pound = 0.45359237 kg, and shows up to 6 decimal places."
+    ]
+   ],
+   "v": "4f3523033e"
+  },
+  {
+   "type": "tool",
+   "slug": "kg-to-lbs",
+   "title": "Kg to Lbs Converter",
+   "seo_title": "Kg to Lbs Converter – Kilograms to Pounds Calculator & Chart",
+   "meta": "Convert kilograms to pounds instantly. Formula: Pound = Kilogram × 2.2046. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert kilograms to pounds with a ready chart.",
+   "category": "convert",
+   "icon": "🏋️",
+   "keywords": "kg to lbs kilograms to pounds weight convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert kilograms to pounds?",
+     "Use Pound = Kilogram × 2.2046. For example, 20 kg × 2.2046 = 44.0925 lb."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert pounds to kilograms."
+    ]
+   ],
+   "v": "79617df6d7"
+  },
+  {
+   "type": "tool",
+   "slug": "lbs-to-kg",
+   "title": "Lbs to Kg Converter",
+   "seo_title": "Lbs to Kg Converter – Pounds to Kilograms Calculator & Chart",
+   "meta": "Convert pounds to kilograms instantly. Formula: Kilogram = Pound × 0.4536. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert pounds to kilograms with a ready chart.",
+   "category": "convert",
+   "icon": "🏋️",
+   "keywords": "lbs to kg pounds to kilograms weight convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert pounds to kilograms?",
+     "Use Kilogram = Pound × 0.4536. For example, 100 lb × 0.4536 = 45.3592 kg."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert kilograms to pounds."
+    ]
+   ],
+   "v": "870d63ebd7"
+  },
+  {
+   "type": "tool",
+   "slug": "cm-to-inches",
+   "title": "Cm to Inches Converter",
+   "seo_title": "Cm to Inches Converter – Centimetres to Inchs Calculator & Chart",
+   "meta": "Convert centimetres to inchs instantly. Formula: Inch = Centimetre × 0.3937. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert centimetres to inchs with a ready chart.",
+   "category": "convert",
+   "icon": "📐",
+   "keywords": "cm to inches centimeters to inches convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert centimetres to inchs?",
+     "Use Inch = Centimetre × 0.3937. For example, 15 cm × 0.3937 = 5.9055 in."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert inchs to centimetres."
+    ]
+   ],
+   "v": "2dab08940b"
+  },
+  {
+   "type": "tool",
+   "slug": "inches-to-cm",
+   "title": "Inches to Cm Converter",
+   "seo_title": "Inches to Cm Converter – Inchs to Centimetres Calculator & Chart",
+   "meta": "Convert inchs to centimetres instantly. Formula: Centimetre = Inch × 2.54. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert inchs to centimetres with a ready chart.",
+   "category": "convert",
+   "icon": "📐",
+   "keywords": "inches to cm inches to centimeters convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert inchs to centimetres?",
+     "Use Centimetre = Inch × 2.54. For example, 6 in × 2.54 = 15.24 cm."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert centimetres to inchs."
+    ]
+   ],
+   "v": "5071ebd327"
+  },
+  {
+   "type": "tool",
+   "slug": "feet-to-meters",
+   "title": "Feet to Meters Converter",
+   "seo_title": "Feet to Meters Converter – Foots to Metres Calculator & Chart",
+   "meta": "Convert foots to metres instantly. Formula: Metre = Foot × 0.3048. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert foots to metres with a ready chart.",
+   "category": "convert",
+   "icon": "📏",
+   "keywords": "feet to meters ft to m feet metres convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert foots to metres?",
+     "Use Metre = Foot × 0.3048. For example, 10 ft × 0.3048 = 3.048 m."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert metres to foots."
+    ]
+   ],
+   "v": "73847d40c6"
+  },
+  {
+   "type": "tool",
+   "slug": "meters-to-feet",
+   "title": "Meters to Feet Converter",
+   "seo_title": "Meters to Feet Converter – Metres to Foots Calculator & Chart",
+   "meta": "Convert metres to foots instantly. Formula: Foot = Metre × 3.2808. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert metres to foots with a ready chart.",
+   "category": "convert",
+   "icon": "📏",
+   "keywords": "meters to feet m to ft metres feet convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert metres to foots?",
+     "Use Foot = Metre × 3.2808. For example, 5 m × 3.2808 = 16.4042 ft."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert foots to metres."
+    ]
+   ],
+   "v": "b84cf93c4d"
+  },
+  {
+   "type": "tool",
+   "slug": "km-to-miles",
+   "title": "Km to Miles Converter",
+   "seo_title": "Km to Miles Converter – Kilometres to Miles Calculator & Chart",
+   "meta": "Convert kilometres to miles instantly. Formula: Mile = Kilometre × 0.6214. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert kilometres to miles with a ready chart.",
+   "category": "convert",
+   "icon": "🛣️",
+   "keywords": "km to miles kilometers to miles convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert kilometres to miles?",
+     "Use Mile = Kilometre × 0.6214. For example, 42.2 km × 0.6214 = 26.2219 mi."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert miles to kilometres."
+    ]
+   ],
+   "v": "8c6f080e87"
+  },
+  {
+   "type": "tool",
+   "slug": "miles-to-km",
+   "title": "Miles to Km Converter",
+   "seo_title": "Miles to Km Converter – Miles to Kilometres Calculator & Chart",
+   "meta": "Convert miles to kilometres instantly. Formula: Kilometre = Mile × 1.6093. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert miles to kilometres with a ready chart.",
+   "category": "convert",
+   "icon": "🛣️",
+   "keywords": "miles to km miles to kilometers convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert miles to kilometres?",
+     "Use Kilometre = Mile × 1.6093. For example, 13.1 mi × 1.6093 = 21.0824 km."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert kilometres to miles."
+    ]
+   ],
+   "v": "37dc464c16"
+  },
+  {
+   "type": "tool",
+   "slug": "celsius-to-fahrenheit",
+   "title": "Celsius to Fahrenheit Converter",
+   "seo_title": "Celsius to Fahrenheit Converter – Free Calculator & Chart",
+   "meta": "Convert celsiuss to fahrenheits instantly. Formula: °F = °C × 9/5 + 32. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert celsiuss to fahrenheits with a ready chart.",
+   "category": "convert",
+   "icon": "🌡️",
+   "keywords": "celsius to fahrenheit c to f degrees convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert celsiuss to fahrenheits?",
+     "Use °F = °C × 9/5 + 32. For example, 30 C = 86 F."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert fahrenheits to celsiuss."
+    ]
+   ],
+   "v": "337623d5de"
+  },
+  {
+   "type": "tool",
+   "slug": "fahrenheit-to-celsius",
+   "title": "Fahrenheit to Celsius Converter",
+   "seo_title": "Fahrenheit to Celsius Converter – Free Calculator & Chart",
+   "meta": "Convert fahrenheits to celsiuss instantly. Formula: °C = (°F − 32) × 5/9. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert fahrenheits to celsiuss with a ready chart.",
+   "category": "convert",
+   "icon": "🌡️",
+   "keywords": "fahrenheit to celsius f to c degrees convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert fahrenheits to celsiuss?",
+     "Use °C = (°F − 32) × 5/9. For example, 90 F = 32.2222 C."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert celsiuss to fahrenheits."
+    ]
+   ],
+   "v": "c6eb007649"
+  },
+  {
+   "type": "tool",
+   "slug": "liters-to-gallons",
+   "title": "Liters to Gallons Converter",
+   "seo_title": "Liters to Gallons Converter – Litres to Gallons Calculator & Chart",
+   "meta": "Convert litres to gallons instantly. Formula: Gallon = Litre × 0.2642. Includes a ready conversion chart and works on any phone or computer.",
+   "short": "Convert litres to gallons with a ready chart.",
+   "category": "convert",
+   "icon": "🛢️",
+   "keywords": "liters to gallons litres to gallons us uk convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert litres to gallons?",
+     "Use Gallon = Litre × 0.2642. For example, 20 l × 0.2642 = 5.2834 gal."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert gallons to litres."
+    ]
+   ],
+   "v": "3ad715e432"
+  },
+  {
+   "type": "tool",
+   "slug": "square-feet-to-square-meters",
+   "title": "Square Feet to Square Meters",
+   "seo_title": "Square Feet to Square Meters – Free Calculator & Chart",
+   "meta": "Convert square foots to square metres instantly with the formula and a ready conversion chart. Free and works on any device.",
+   "short": "Convert square foots to square metres with a ready chart.",
+   "category": "convert",
+   "icon": "🏠",
+   "keywords": "square feet to square meters sq ft to sqm flat size convert calculator chart",
+   "libs": [
+    "@self/assets/kp-units.js",
+    "@self/assets/kp-conv.js"
+   ],
+   "faq": [
+    [
+     "How do I convert square foots to square metres?",
+     "Use Square metre = Square foot × 0.0929. For example, 1,200 ft2 × 0.0929 = 111.4836 m2."
+    ],
+    [
+     "Can I convert the other way?",
+     "Yes. Press the swap button to convert square metres to square foots."
+    ]
+   ],
+   "v": "6a9eef895e"
+  },
+  {
+   "type": "tool",
+   "slug": "text-compare",
+   "title": "Text Compare",
+   "seo_title": "Text Compare – Find the Difference Between Two Texts Online",
+   "meta": "Compare two texts and see added and removed lines or words highlighted in colour. Free online diff checker for essays, code, contracts and lists.",
+   "short": "Spot every change between two versions of a text.",
+   "category": "text",
+   "icon": "🆚",
+   "keywords": "text compare diff checker difference between two texts compare documents",
+   "faq": [
+    [
+     "Is my text saved or sent anywhere?",
+     "No. The comparison runs in your browser and nothing is uploaded."
+    ],
+    [
+     "Can it ignore capital letters?",
+     "Yes. Tick \"Ignore upper/lower case\" before comparing."
+    ]
+   ],
+   "v": "7c511b927a"
+  },
+  {
+   "type": "tool",
+   "slug": "find-and-replace-text",
+   "title": "Find and Replace Text",
+   "seo_title": "Find and Replace Text Online – Free Bulk Replace Tool",
+   "meta": "Find and replace words or phrases in any text at once. Match case, whole words or use regular expressions. Free online find and replace, no sign-up.",
+   "short": "Replace a word or phrase everywhere in your text at once.",
+   "category": "text",
+   "icon": "🔎",
+   "keywords": "find and replace text online bulk replace words regex replace",
+   "faq": [
+    [
+     "Can I undo a replace?",
+     "Press Ctrl+Z (or Cmd+Z) in the text box straight away, or paste the original again."
+    ],
+    [
+     "Is there a size limit?",
+     "No fixed limit; very long texts work because it runs on your own device."
+    ]
+   ],
+   "v": "7e17a4156c"
+  },
+  {
+   "type": "tool",
+   "slug": "text-to-speech",
+   "title": "Text to Speech",
+   "seo_title": "Text to Speech Online – Free Natural Voices, Read Aloud",
+   "meta": "Turn text into speech with the voices on your device. Choose voice, speed and pitch. Free online text to speech reader, works offline after loading.",
+   "short": "Have any text read aloud with your device's voices.",
+   "category": "text",
+   "icon": "🗣️",
+   "keywords": "text to speech tts read aloud voice reader online free",
+   "faq": [
+    [
+     "Can I download the audio as MP3?",
+     "Browsers do not allow saving built-in voices as audio files, so this tool reads aloud only."
+    ],
+    [
+     "Is my text sent to a server?",
+     "No. Speech is made by your own device."
+    ]
+   ],
+   "v": "0d69844350"
+  },
+  {
+   "type": "tool",
+   "slug": "fancy-text-generator",
+   "title": "Fancy Text Generator",
+   "seo_title": "Fancy Text Generator – Cool Fonts for Instagram & Bio",
+   "meta": "Turn normal text into bold, italic, script, gothic, bubble and other fancy Unicode fonts to copy into Instagram, TikTok, Facebook, WhatsApp and bios.",
+   "short": "Make bold, script, gothic and bubble fonts to copy and paste.",
+   "category": "text",
+   "icon": "✨",
+   "keywords": "fancy text generator cool fonts instagram bio fonts bold text copy paste stylish name",
+   "faq": [
+    [
+     "Does it work for Bangla letters?",
+     "The styles change English letters and numbers. Bangla and other scripts are left as they are."
+    ],
+    [
+     "Will Instagram accept these fonts?",
+     "Yes, in bios, captions and comments. Some apps limit special characters in usernames."
+    ]
+   ],
+   "v": "fefdc007b8"
+  },
+  {
+   "type": "tool",
+   "slug": "slug-generator",
+   "title": "URL Slug Generator",
+   "seo_title": "URL Slug Generator – SEO Friendly Permalinks from Titles",
+   "meta": "Turn any title into a clean, SEO-friendly URL slug. Removes accents and symbols, lets you drop small words and limit length. Works for many lines at once.",
+   "short": "Turn titles into clean, SEO-friendly URL slugs.",
+   "category": "text",
+   "icon": "🔗",
+   "keywords": "slug generator url slug seo friendly url permalink generator",
+   "faq": [
+    [
+     "Should I change old slugs?",
+     "Only if you add a 301 redirect from the old address, otherwise links and rankings can be lost."
+    ]
+   ],
+   "v": "8dbc80b56d"
+  },
+  {
+   "type": "tool",
+   "slug": "reverse-text-repeater",
+   "title": "Reverse Text & Text Repeater",
+   "seo_title": "Reverse Text & Text Repeater – Flip or Repeat Text Online",
+   "meta": "Reverse text, words or lines, or repeat any text up to 10,000 times with new lines or spaces. Free online text reverser and repeater tool.",
+   "short": "Flip text backwards or repeat it many times.",
+   "category": "text",
+   "icon": "🔁",
+   "keywords": "reverse text backwards text text repeater repeat text generator",
+   "faq": [
+    [
+     "Is there a limit?",
+     "Repeat works up to 10,000 times so your browser stays fast."
+    ]
+   ],
+   "v": "1046ba9811"
+  },
+  {
+   "type": "tool",
+   "slug": "social-media-character-counter",
+   "title": "Social Media Character Counter",
+   "seo_title": "Character Counter for X, Instagram, YouTube & Meta Tags",
+   "meta": "Check your post length against X, Threads, Instagram, Facebook, LinkedIn, TikTok and YouTube limits, plus Google title and meta description lengths.",
+   "short": "Check post length against every platform's limit.",
+   "category": "text",
+   "icon": "📱",
+   "keywords": "character counter twitter x limit instagram caption limit youtube title length meta description length",
+   "faq": [
+    [
+     "Why does an emoji count as more than one?",
+     "Some platforms count certain emojis and special letters as two characters. This tool counts visible characters, so leave a little room."
+    ]
+   ],
+   "v": "9274fbb3a4"
+  },
+  {
+   "type": "tool",
+   "slug": "url-encoder-decoder",
+   "title": "URL Encoder / Decoder",
+   "seo_title": "URL Encode & Decode Online – Percent Encoding Tool",
+   "meta": "Encode or decode URLs and query strings (percent-encoding) instantly. Also splits a URL into protocol, host, path and parameters. Free and private.",
+   "short": "Percent-encode or decode URLs and see their parts.",
+   "category": "dev",
+   "icon": "🌐",
+   "keywords": "url encode url decode percent encoding encodeuricomponent query string decoder",
+   "faq": [
+    [
+     "Why do spaces become %20?",
+     "URLs cannot contain spaces, so they are written as %20 (or + in some forms)."
+    ]
+   ],
+   "v": "d14747cd12"
+  },
+  {
+   "type": "tool",
+   "slug": "uuid-generator",
+   "title": "UUID Generator",
+   "seo_title": "UUID Generator – Random UUID v4 / GUID Online (Bulk)",
+   "meta": "Generate random version 4 UUIDs (GUIDs) using your browser's secure random generator. Bulk up to 1,000, upper case or no hyphens. Free and instant.",
+   "short": "Make random v4 UUIDs/GUIDs, one or a thousand.",
+   "category": "dev",
+   "icon": "🆔",
+   "keywords": "uuid generator guid generator uuid v4 random id bulk",
+   "faq": [
+    [
+     "Are these UUIDs unique?",
+     "Practically yes. You would need to make billions per second for many years before a repeat became likely."
+    ]
+   ],
+   "v": "ffa999b9ee"
+  },
+  {
+   "type": "tool",
+   "slug": "hash-generator",
+   "title": "Hash Generator (SHA-256)",
+   "seo_title": "Hash Generator – SHA-1, SHA-256, SHA-512 for Text & Files",
+   "meta": "Create SHA-1, SHA-256, SHA-384 and SHA-512 hashes of any text or file in your browser. Check file downloads against published checksums. Free.",
+   "short": "SHA-1, SHA-256 and SHA-512 hashes of text or files.",
+   "category": "dev",
+   "icon": "#️⃣",
+   "keywords": "hash generator sha256 generator sha512 sha1 checksum file hash online",
+   "faq": [
+    [
+     "Is my file uploaded?",
+     "No. The file is read and hashed on your own device using the Web Crypto API."
+    ]
+   ],
+   "v": "fb87dd6281"
+  },
+  {
+   "type": "tool",
+   "slug": "regex-tester",
+   "title": "Regex Tester",
+   "seo_title": "Regex Tester – Test JavaScript Regular Expressions Online",
+   "meta": "Test regular expressions live with highlighted matches, capture groups and replace preview. Free online JavaScript regex tester and debugger.",
+   "short": "Test regular expressions with live highlighting.",
+   "category": "dev",
+   "icon": "🧩",
+   "keywords": "regex tester regular expression tester javascript regex online debugger",
+   "faq": [
+    [
+     "Which regex flavour is used?",
+     "JavaScript (ECMAScript), the same as in browsers and Node.js."
+    ]
+   ],
+   "v": "954b514cdb"
+  },
+  {
+   "type": "tool",
+   "slug": "scientific-calculator",
+   "title": "Scientific Calculator",
+   "seo_title": "Scientific Calculator Online – Free with Sin, Log & Powers",
+   "meta": "Free online scientific calculator with sin, cos, tan, log, ln, square roots, powers, factorial, percent, degrees or radians and history. Keyboard ready.",
+   "short": "Trig, logs, powers and roots with history.",
+   "category": "calc",
+   "icon": "🧮",
+   "keywords": "scientific calculator online free sin cos tan log calculator",
+   "faq": [
+    [
+     "Why is sin(30) not 0.5?",
+     "Check that the mode says DEG. In RAD mode, 30 means 30 radians."
+    ]
+   ],
+   "v": "fea606d7e3"
+  },
+  {
+   "type": "tool",
+   "slug": "tip-and-bill-splitter",
+   "title": "Tip Calculator & Bill Splitter",
+   "seo_title": "Tip Calculator & Bill Splitter – Split a Bill Between Friends",
+   "meta": "Work out the tip and split a restaurant bill between any number of people, with tax or service charge and optional rounding up. Any currency, free.",
+   "short": "Add a tip and split the bill fairly.",
+   "category": "calc",
+   "icon": "🧾",
+   "keywords": "tip calculator split bill calculator restaurant bill splitter service charge",
+   "faq": [
+    [
+     "Should tip be on the amount before or after tax?",
+     "Usually before tax, which is what this calculator does."
+    ]
+   ],
+   "v": "9170778ed5"
+  },
+  {
+   "type": "tool",
+   "slug": "discount-calculator",
+   "title": "Discount Calculator",
+   "seo_title": "Discount Calculator – Sale Price, Savings & % Off",
+   "meta": "Find the sale price after a percentage discount, extra discounts and tax, or work out what percent off a deal really is. Free online discount calculator.",
+   "short": "Sale price, savings and the real % off.",
+   "category": "calc",
+   "icon": "🏷️",
+   "keywords": "discount calculator sale price calculator percent off savings double discount",
+   "faq": [
+    [
+     "How do I find the original price?",
+     "Divide the sale price by (1 − discount). For example 800 after 20% off was 800 ÷ 0.8 = 1,000."
+    ]
+   ],
+   "v": "9251a056be"
+  },
+  {
+   "type": "tool",
+   "slug": "compound-interest-calculator",
+   "title": "Compound Interest Calculator",
+   "seo_title": "Compound Interest Calculator – With Monthly Deposits",
+   "meta": "See how savings grow with compound interest and regular monthly deposits. Yearly table and chart, any currency, daily to yearly compounding. Free.",
+   "short": "See savings grow with interest and monthly deposits.",
+   "category": "calc",
+   "icon": "📈",
+   "keywords": "compound interest calculator savings growth monthly deposit investment calculator",
+   "faq": [
+    [
+     "What does compounding monthly mean?",
+     "Interest is added to your balance every month, and the next month's interest is earned on that bigger balance."
+    ]
+   ],
+   "v": "dfbffe6ea9"
+  },
+  {
+   "type": "tool",
+   "slug": "savings-goal-calculator",
+   "title": "Savings Goal Calculator",
+   "seo_title": "Savings Goal Calculator – How Much to Save Each Month",
+   "meta": "Find how much you need to save each month to reach a goal by a date, or how long your monthly savings will take. Includes interest. Free and private.",
+   "short": "How much to save each month to reach a goal.",
+   "category": "calc",
+   "icon": "🎯",
+   "keywords": "savings goal calculator how much to save per month goal planner",
+   "faq": [
+    [
+     "What if I don't earn interest?",
+     "Set the rate to 0 and the result is simply the amount still needed divided by the months."
+    ]
+   ],
+   "v": "fe682007bb"
+  },
+  {
+   "type": "tool",
+   "slug": "fuel-cost-calculator",
+   "title": "Fuel Cost Calculator",
+   "seo_title": "Fuel Cost Calculator – Trip Petrol Cost & Split Per Person",
+   "meta": "Work out the fuel cost of any trip from distance, mileage and fuel price. Supports km or miles, km/L, L/100 km and mpg, return trips and splitting.",
+   "short": "Fuel cost of a trip, split between passengers.",
+   "category": "calc",
+   "icon": "⛽",
+   "keywords": "fuel cost calculator trip cost petrol cost calculator mileage cost per km",
+   "faq": [
+    [
+     "Does it include tolls or parking?",
+     "No, only fuel. Add tolls, parking and wear yourself for the full cost."
+    ]
+   ],
+   "v": "7c5e7e7ee3"
+  },
+  {
+   "type": "tool",
+   "slug": "sleep-calculator",
+   "title": "Sleep Calculator",
+   "seo_title": "Sleep Calculator – Best Time to Sleep or Wake Up",
+   "meta": "Find the best bedtime or wake-up time using 90-minute sleep cycles, so you wake between cycles feeling fresher. Free sleep cycle calculator.",
+   "short": "Best times to sleep or wake up by sleep cycles.",
+   "category": "calc",
+   "icon": "😴",
+   "keywords": "sleep calculator sleep cycle calculator what time should i sleep wake up time",
+   "faq": [
+    [
+     "Is every sleep cycle exactly 90 minutes?",
+     "No. Cycles vary from about 80 to 120 minutes between people and through the night, so treat the times as a guide."
+    ]
+   ],
+   "v": "94efa5d093"
+  },
+  {
+   "type": "tool",
+   "slug": "roman-numeral-converter",
+   "title": "Roman Numeral Converter",
+   "seo_title": "Roman Numeral Converter – Numbers to Roman & Back",
+   "meta": "Convert numbers to Roman numerals and Roman numerals back to numbers, from 1 to 3999, with a step-by-step breakdown. Free and instant.",
+   "short": "Numbers to Roman numerals and back.",
+   "category": "convert",
+   "icon": "🏛️",
+   "keywords": "roman numeral converter roman numerals to numbers number to roman date",
+   "faq": [
+    [
+     "How is 2027 written?",
+     "MMXXVII."
+    ],
+    [
+     "Why stop at 3999?",
+     "Standard Roman numerals have no symbol for 5,000, so 3,999 (MMMCMXCIX) is the largest common value."
+    ]
+   ],
+   "v": "551fdc60fb"
+  },
+  {
+   "type": "tool",
+   "slug": "color-converter",
+   "title": "Color Converter & Picker",
+   "seo_title": "Color Converter – HEX to RGB, HSL & CMYK + Color Picker",
+   "meta": "Pick a colour and convert between HEX, RGB, HSL and CMYK. See lighter and darker shades and the contrast ratio with white and black text. Free.",
+   "short": "HEX, RGB, HSL and CMYK with shades and contrast.",
+   "category": "convert",
+   "icon": "🎨",
+   "keywords": "color converter hex to rgb rgb to hex hsl cmyk color picker contrast checker",
+   "faq": [
+    [
+     "What contrast ratio do I need?",
+     "WCAG recommends at least 4.5:1 for normal text and 3:1 for large text."
+    ]
+   ],
+   "v": "5872cf9f98"
+  },
+  {
+   "type": "tool",
+   "slug": "binary-hex-decimal-converter",
+   "title": "Binary, Hex & Decimal Converter",
+   "seo_title": "Binary Hex Decimal Converter – Number Base Converter",
+   "meta": "Convert numbers between binary, octal, decimal and hexadecimal, or any base from 2 to 36. Handles very large numbers. Free number base converter.",
+   "short": "Convert between binary, octal, decimal and hex.",
+   "category": "convert",
+   "icon": "🔢",
+   "keywords": "binary to decimal hex to decimal decimal to binary number base converter octal",
+   "faq": [
+    [
+     "Can I type 0x or 0b prefixes?",
+     "Yes. Prefixes like 0x, 0b and 0o and spaces or underscores are ignored."
+    ]
+   ],
+   "v": "a0fdeabef5"
+  },
+  {
+   "type": "tool",
+   "slug": "csv-to-json-converter",
+   "title": "CSV to JSON Converter",
+   "seo_title": "CSV to JSON Converter – and JSON to CSV, Free Online",
+   "meta": "Convert CSV to JSON and JSON back to CSV in your browser. Handles quoted fields, commas, semicolons and tabs. Download the result. Free and private.",
+   "short": "Turn CSV into JSON and JSON into CSV.",
+   "category": "convert",
+   "icon": "🔄",
+   "keywords": "csv to json json to csv converter excel csv to json online",
+   "faq": [
+    [
+     "Are numbers kept as numbers?",
+     "Yes, if \"Turn numbers into numbers\" is ticked. Untick it to keep everything as text, for example phone numbers with leading zeros."
+    ]
+   ],
+   "v": "6ddc40c149"
+  },
+  {
+   "type": "tool",
+   "slug": "time-zone-converter",
+   "title": "Time Zone Converter",
+   "seo_title": "Time Zone Converter – Compare World Times for Meetings",
+   "meta": "Convert a date and time between any time zones, with daylight saving handled automatically. Compare cities for calls and meetings. Free world clock.",
+   "short": "Convert times between cities and time zones.",
+   "category": "convert",
+   "icon": "🌍",
+   "keywords": "time zone converter world clock meeting planner bangladesh time to uk time est to bst",
+   "faq": [
+    [
+     "What is Bangladesh's time zone?",
+     "Bangladesh Standard Time is UTC+6 (Asia/Dhaka) all year."
+    ]
+   ],
+   "v": "eaa9ec8f2a"
+  },
+  {
+   "type": "tool",
+   "slug": "merge-pdf",
+   "title": "Merge PDF",
+   "seo_title": "Merge PDF Files Online Free – Combine PDFs, No Upload",
+   "meta": "Combine several PDF files into one in your browser. Put them in any order, no file size limit, no watermark and nothing uploaded. Free PDF merger.",
+   "short": "Combine several PDFs into one file, privately.",
+   "category": "pdf",
+   "icon": "📑",
+   "keywords": "merge pdf combine pdf join pdf files pdf merger free no upload",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+    "@self/assets/kp-pdf.js"
+   ],
+   "faq": [
+    [
+     "Are my PDF files uploaded?",
+     "No. The PDF is opened and changed inside your browser with the open-source pdf-lib library. Nothing is sent to a server, so it is safe for private documents."
+    ],
+    [
+     "Is there a file size limit?",
+     "There is no set limit, but very large files depend on your device's memory."
+    ]
+   ],
+   "v": "5de7c58634"
+  },
+  {
+   "type": "tool",
+   "slug": "split-pdf",
+   "title": "Split PDF",
+   "seo_title": "Split PDF Online Free – Extract Pages or Split Every Page",
+   "meta": "Extract pages from a PDF, split every page into its own file or split every N pages. Runs in your browser, no upload, no watermark. Free PDF splitter.",
+   "short": "Extract pages or split a PDF into parts.",
+   "category": "pdf",
+   "icon": "✂️",
+   "keywords": "split pdf extract pages from pdf pdf splitter separate pdf pages",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+    "@self/assets/kp-pdf.js"
+   ],
+   "faq": [
+    [
+     "Are my PDF files uploaded?",
+     "No. The PDF is opened and changed inside your browser with the open-source pdf-lib library. Nothing is sent to a server, so it is safe for private documents."
+    ],
+    [
+     "Why did my browser ask about many downloads?",
+     "Splitting every page creates many files. Allow multiple downloads for this site when asked."
+    ]
+   ],
+   "v": "d6ed6b332d"
+  },
+  {
+   "type": "tool",
+   "slug": "images-to-pdf",
+   "title": "Images to PDF (JPG to PDF)",
+   "seo_title": "JPG to PDF – Convert Images to One PDF Free, No Upload",
+   "meta": "Convert JPG, PNG and WebP images into a single PDF, one image per page. Choose A4, Letter or image size, set margins and order. Free and private.",
+   "short": "Turn photos and scans into one PDF.",
+   "category": "pdf",
+   "icon": "🖼️",
+   "keywords": "jpg to pdf image to pdf png to pdf photos to pdf converter",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+    "@self/assets/kp-pdf.js"
+   ],
+   "faq": [
+    [
+     "Are my PDF files uploaded?",
+     "No. The PDF is opened and changed inside your browser with the open-source pdf-lib library. Nothing is sent to a server, so it is safe for private documents."
+    ],
+    [
+     "Is image quality reduced?",
+     "Images are saved at high JPEG quality (92%). Very large photos keep their full resolution."
+    ]
+   ],
+   "v": "969584b707"
+  },
+  {
+   "type": "tool",
+   "slug": "rotate-pdf",
+   "title": "Rotate PDF",
+   "seo_title": "Rotate PDF Pages Online Free – Turn Pages 90° or 180°",
+   "meta": "Rotate all or selected PDF pages by 90 or 180 degrees and save the result. Works in your browser with no upload and no watermark. Free.",
+   "short": "Turn PDF pages the right way up.",
+   "category": "pdf",
+   "icon": "🔃",
+   "keywords": "rotate pdf rotate pdf pages turn pdf sideways fix upside down pdf",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+    "@self/assets/kp-pdf.js"
+   ],
+   "faq": [
+    [
+     "Are my PDF files uploaded?",
+     "No. The PDF is opened and changed inside your browser with the open-source pdf-lib library. Nothing is sent to a server, so it is safe for private documents."
+    ]
+   ],
+   "v": "61db663a68"
+  },
+  {
+   "type": "tool",
+   "slug": "remove-pdf-pages",
+   "title": "Remove PDF Pages",
+   "seo_title": "Delete Pages from PDF Online Free – Remove or Keep Pages",
+   "meta": "Delete unwanted pages from a PDF, or keep only the pages you choose. Runs in your browser, no upload, no sign-up and no watermark. Free.",
+   "short": "Delete pages from a PDF or keep only some.",
+   "category": "pdf",
+   "icon": "🗑️",
+   "keywords": "remove pages from pdf delete pdf pages pdf page remover",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+    "@self/assets/kp-pdf.js"
+   ],
+   "faq": [
+    [
+     "Are my PDF files uploaded?",
+     "No. The PDF is opened and changed inside your browser with the open-source pdf-lib library. Nothing is sent to a server, so it is safe for private documents."
+    ]
+   ],
+   "v": "a8b577aef6"
+  },
+  {
+   "type": "tool",
+   "slug": "add-page-numbers-to-pdf",
+   "title": "Add Page Numbers to PDF",
+   "seo_title": "Add Page Numbers to PDF Online Free – No Upload",
+   "meta": "Number the pages of a PDF in your browser. Choose position, format (Page 1 of 10), start number and skip the cover page. Free, private, no watermark.",
+   "short": "Put page numbers on every PDF page.",
+   "category": "pdf",
+   "icon": "🔢",
+   "keywords": "add page numbers to pdf number pdf pages pdf page numbering",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+    "@self/assets/kp-pdf.js"
+   ],
+   "faq": [
+    [
+     "Are my PDF files uploaded?",
+     "No. The PDF is opened and changed inside your browser with the open-source pdf-lib library. Nothing is sent to a server, so it is safe for private documents."
+    ]
+   ],
+   "v": "a9a1260183"
+  },
+  {
+   "type": "tool",
+   "slug": "watermark-pdf",
+   "title": "Watermark PDF",
+   "seo_title": "Add Watermark to PDF Online Free – Text Watermark",
+   "meta": "Add a text watermark such as CONFIDENTIAL, DRAFT or COPY to every page of a PDF. Set size, colour, opacity and angle. Free, no upload.",
+   "short": "Stamp CONFIDENTIAL or DRAFT across your PDF.",
+   "category": "pdf",
+   "icon": "💧",
+   "keywords": "watermark pdf add watermark to pdf confidential stamp pdf draft",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+    "@self/assets/kp-pdf.js"
+   ],
+   "faq": [
+    [
+     "Are my PDF files uploaded?",
+     "No. The PDF is opened and changed inside your browser with the open-source pdf-lib library. Nothing is sent to a server, so it is safe for private documents."
+    ],
+    [
+     "Can I use Bangla text in the watermark?",
+     "Not yet; the built-in PDF font supports English letters, numbers and basic symbols."
+    ]
+   ],
+   "v": "e0d70da617"
+  },
+  {
+   "type": "tool",
+   "slug": "stopwatch-and-countdown-timer",
+   "title": "Stopwatch & Countdown Timer",
+   "seo_title": "Online Stopwatch & Countdown Timer – Free with Alarm",
+   "meta": "Free online stopwatch with laps and a countdown timer with alarm sound and quick presets. Works on phones and computers, no app needed.",
+   "short": "Stopwatch with laps and a timer with alarm.",
+   "category": "daily",
+   "icon": "⏱️",
+   "keywords": "online stopwatch countdown timer timer with alarm lap timer",
+   "faq": [
+    [
+     "Will the alarm play if my phone is silent?",
+     "Browser sounds follow your media volume. Turn media volume up to hear the alarm."
+    ]
+   ],
+   "v": "b992e24976"
+  },
+  {
+   "type": "tool",
+   "slug": "pomodoro-timer",
+   "title": "Pomodoro Timer",
+   "seo_title": "Pomodoro Timer Online – 25/5 Focus Timer for Study & Work",
+   "meta": "Free online Pomodoro timer: 25-minute focus sessions with short and long breaks, sound alerts and custom lengths. Great for study and deep work.",
+   "short": "Focus in 25-minute sessions with breaks.",
+   "category": "daily",
+   "icon": "🍅",
+   "keywords": "pomodoro timer focus timer study timer 25 minute timer tomato timer",
+   "faq": [
+    [
+     "Can I change the times?",
+     "Yes. Set your own focus, short break and long break lengths; they are saved in your browser."
+    ]
+   ],
+   "v": "d58ac16e38"
+  },
+  {
+   "type": "tool",
+   "slug": "typing-speed-test",
+   "title": "Typing Speed Test",
+   "seo_title": "Typing Speed Test – Check Your WPM and Accuracy Free",
+   "meta": "Test your typing speed in words per minute (WPM) and accuracy with a 30-second, 1-minute or 2-minute test. Your best score is saved. Free.",
+   "short": "Measure your typing speed in WPM.",
+   "category": "daily",
+   "icon": "⌨️",
+   "keywords": "typing speed test wpm test typing test online 1 minute typing test",
+   "faq": [
+    [
+     "How is WPM worked out?",
+     "Correct characters ÷ 5 ÷ minutes. Five characters count as one word, the usual standard."
+    ]
+   ],
+   "v": "5ad8ad9322"
+  },
+  {
+   "type": "tool",
+   "slug": "online-notepad",
+   "title": "Online Notepad",
+   "seo_title": "Online Notepad – Free Notes Saved in Your Browser",
+   "meta": "A simple online notepad that saves automatically in your browser. Several notes, word count, download as .txt and print. No account needed.",
+   "short": "Quick notes that save automatically.",
+   "category": "daily",
+   "icon": "🗒️",
+   "keywords": "online notepad notes online free notepad save notes browser",
+   "faq": [
+    [
+     "Can I open my notes on another device?",
+     "No. Notes stay on the device where you wrote them. Download a .txt file to move them."
+    ]
+   ],
+   "v": "b63920a4e1"
+  },
+  {
+   "type": "tool",
+   "slug": "to-do-list",
+   "title": "To-Do List",
+   "seo_title": "Online To-Do List – Simple Free Task List, No Sign-up",
+   "meta": "A simple online to-do list that saves in your browser. Add, tick off, edit, reorder and filter tasks. No account, no ads in your way, free.",
+   "short": "A simple task list that remembers.",
+   "category": "daily",
+   "icon": "✅",
+   "keywords": "to do list online todo list task list checklist free",
+   "faq": [
+    [
+     "Is my list private?",
+     "Yes. It is stored only in this browser on this device."
+    ]
+   ],
+   "v": "da921fc888"
+  },
+  {
+   "type": "tool",
+   "slug": "spin-the-wheel",
+   "title": "Spin the Wheel – Random Name Picker",
+   "seo_title": "Spin the Wheel – Random Name Picker & Decision Maker",
+   "meta": "Add names or options and spin the wheel to pick a random winner. Fair secure randomness, remove winners, works for classrooms and giveaways. Free.",
+   "short": "Spin a wheel to pick a random name or option.",
+   "category": "daily",
+   "icon": "🎡",
+   "keywords": "spin the wheel random name picker wheel of names decision wheel giveaway picker",
+   "faq": [
+    [
+     "Is it really random?",
+     "Yes. It uses crypto.getRandomValues, the browser's cryptographic random number generator."
+    ]
+   ],
+   "v": "792fd18ff2"
+  },
+  {
+   "type": "tool",
+   "slug": "tasbih-counter",
+   "title": "Tasbih Counter",
+   "seo_title": "Online Tasbih Counter – Digital Dhikr Counter (33, 99, 100)",
+   "meta": "A free digital tasbih counter for dhikr. Tap the big button to count, set 33, 99 or 100, vibration on phones and saved totals. Works offline.",
+   "short": "Digital tasbih for counting dhikr.",
+   "category": "daily",
+   "icon": "📿",
+   "keywords": "tasbih counter online digital tasbeeh dhikr counter zikr counter",
+   "faq": [
+    [
+     "Does it work without internet?",
+     "Yes, after the page has loaded once. Counts are saved on your device."
+    ]
+   ],
+   "v": "4da182717c"
+  },
+  {
+   "type": "game",
+   "slug": "sudoku",
+   "title": "Sudoku",
+   "seo_title": "Play Sudoku Online Free – Easy, Medium & Hard Puzzles",
+   "meta": "Play free Sudoku online with new puzzles every time, three levels, notes, hints, mistake highlighting and a timer. Every puzzle has one solution.",
+   "short": "Fill the grid so every row, column and box has 1–9.",
+   "category": "puzzle",
+   "icon": "🔢",
+   "keywords": "sudoku online free sudoku puzzle easy medium hard",
+   "faq": [
+    [
+     "Can I use the keyboard?",
+     "Yes. Use arrow keys to move, 1–9 to fill and Backspace to clear."
+    ],
+    [
+     "Is my best time saved?",
+     "Yes, for each level, in your browser."
+    ]
+   ],
+   "v": "51cb9be222"
+  },
+  {
+   "type": "game",
+   "slug": "four-in-a-row",
+   "title": "Four in a Row",
+   "seo_title": "Four in a Row – Play vs Computer or a Friend Online",
+   "meta": "Drop discs and connect four in a row before your opponent. Play against a smart computer at three levels or a friend on the same device. Free.",
+   "short": "Connect four discs in a row to win.",
+   "category": "board",
+   "icon": "🔴",
+   "keywords": "four in a row game connect 4 style game play vs computer two player",
+   "faq": [
+    [
+     "Can the computer be beaten?",
+     "Yes on Easy and Medium. Hard looks several moves ahead and is tough."
+    ]
+   ],
+   "v": "02285830e5"
+  },
+  {
+   "type": "game",
+   "slug": "sliding-puzzle",
+   "title": "Sliding Puzzle (15 Puzzle)",
+   "seo_title": "15 Puzzle – Sliding Number Puzzle Game Online Free",
+   "meta": "Slide the tiles into order in the classic 15 puzzle. Choose 3×3, 4×4 or 5×5, play with mouse, touch or arrow keys and beat your best moves.",
+   "short": "Slide the numbered tiles into order.",
+   "category": "puzzle",
+   "icon": "🧱",
+   "keywords": "15 puzzle sliding puzzle number puzzle game slide tiles",
+   "faq": [
+    [
+     "Is every puzzle solvable?",
+     "Yes. Shuffles that cannot be solved are skipped."
+    ]
+   ],
+   "v": "42077628ab"
+  },
+  {
+   "type": "game",
+   "slug": "hangman",
+   "title": "Hangman",
+   "seo_title": "Hangman Game Online – Free Word Guessing Game",
+   "meta": "Guess the hidden word letter by letter before the drawing is complete. Five categories: animals, countries, food, travel and science. Free for kids.",
+   "short": "Guess the word one letter at a time.",
+   "category": "board",
+   "icon": "🔤",
+   "keywords": "hangman game online word guessing game spelling game for kids",
+   "faq": [
+    [
+     "Is it good for children?",
+     "Yes. It helps spelling and vocabulary, and the word lists are family friendly."
+    ]
+   ],
+   "v": "57976abf22"
+  },
+  {
+   "type": "tool",
+   "slug": "free-software-downloads",
+   "title": "Free Software Downloads",
+   "seo_title": "Best Free Software for Windows, Mac & Linux – Safe Official Links",
+   "meta": "52 of the best free and open-source programs for Windows, macOS and Linux: office, video, photo, security and more, with official download links.",
+   "short": "Hand-picked free programs with official download links.",
+   "category": "software",
+   "icon": "💿",
+   "keywords": "free software download best free software windows open source programs safe download",
+   "faq": [
+    [
+     "Why don't you host the files yourself?",
+     "Linking to the official site means you always get the latest, untouched version, straight from the people who make it."
+    ],
+    [
+     "Are these programs really free?",
+     "Yes. Each one has a free version for personal use. A few, such as DaVinci Resolve, also sell a paid edition with extra features."
+    ]
+   ],
+   "v": "4e5608a331"
   }
  ]
 }

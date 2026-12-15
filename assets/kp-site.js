@@ -5,6 +5,46 @@
 
   function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
 
+
+  // ---- Animated 3D icons: colour + motion by category (from manifest.json). ----
+  var KINDS = {
+    text: ['#c4b5fd', '#6d28d9', 'type'], calc: ['#6ee7b7', '#047857', 'press'], convert: ['#7dd3fc', '#1d4ed8', 'flip'],
+    image: ['#fdba74', '#ea580c', 'tilt'], dev: ['#5eead4', '#0f766e', 'float'], pdf: ['#fca5a5', '#dc2626', 'stack'],
+    daily: ['#fde68a', '#d97706', 'swing'], software: ['#67e8f9', '#0e7490', 'spin'], puzzle: ['#f9a8d4', '#db2777', 'bounce'],
+    classic: ['#fde047', '#ca8a04', 'bounce'], board: ['#a5b4fc', '#4338ca', 'bounce'], template: ['#93c5fd', '#1e40af', 'stack'],
+    data: ['#86efac', '#15803d', 'float'], game: ['#f9a8d4', '#be185d', 'bounce']
+  };
+  var me = document.currentScript && document.currentScript.src;
+  var BASE = (window.KP_BASE) || (me ? me.replace(/assets\/kp-site\.js.*$/, '') : '');
+  function slugOf(href) { var m = (href || '').replace(/\/+$/, '').split('/'); return m[m.length - 1]; }
+  function paint(el, cat, i) {
+    var k = KINDS[cat] || KINDS.dev;
+    el.classList.add('kp-i3d');
+    el.style.setProperty('--g1', k[0]); el.style.setProperty('--g2', k[1]);
+    el.setAttribute('data-k', k[2]);
+    el.style.animationDelay = ((i % 7) * 0.45) + 's';
+    if (!el.querySelector('.kp-glyph')) { var g = document.createElement('span'); g.className = 'kp-glyph'; g.textContent = el.textContent; el.textContent = ''; el.appendChild(g); }
+  }
+  function icons(map) {
+    [].forEach.call(document.querySelectorAll('.kp-card'), function (c, i) {
+      var ico = c.querySelector('.kp-ico'); if (!ico) return;
+      var o = map[slugOf(c.getAttribute('href'))];
+      paint(ico, o ? o.category : (/\/games\//.test(c.getAttribute('href')) ? 'game' : 'dev'), i);
+    });
+    var it = window.KP_ITEM, h1 = document.querySelector('main h1, h1');
+    if (it && h1 && !h1.querySelector('.kp-ico-xl')) {
+      var o = map[it.slug];
+      if (o && o.icon) { var x = document.createElement('span'); x.className = 'kp-ico-xl'; x.setAttribute('aria-hidden', 'true'); x.textContent = o.icon; h1.insertBefore(x, h1.firstChild); paint(x, o.category, 0); }
+    }
+  }
+  ready(function () {
+    icons({});
+    if (!BASE || !window.fetch) return;
+    fetch(BASE + 'manifest.json').then(function (r) { return r.json(); }).then(function (m) {
+      var map = {}; (m.items || []).forEach(function (o) { map[o.slug] = o; }); icons(map);
+    }).catch(function () {});
+  });
+
   ready(function () {
     // 3D tilt on cards (mouse only).
     if (fine && !reduce) {

@@ -7,54 +7,64 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] 20 tools: word-counter, case-converter, remove-duplicate-lines, lorem-ipsum-generator, age-calculator, bmi-calculator, percentage-calculator, loan-emi-calculator, gpa-calculator, zakat-calculator, date-difference-calculator, land-measurement-converter, number-to-words, image-compressor, image-resizer, image-converter, json-formatter, base64-encoder-decoder, password-generator, qr-code-generator
 - [x] 5 games: 2048-game, snake, tic-tac-toe, memory-match, minesweeper
 
+## Day 1b (done 2026-12-16, live session)
+- [x] 66 more items: 12 unit converters + 12 pair pages (kg-to-lbs etc., build/items_conv.py), 7 PDF tools, 7 text tools, 4 dev tools,
+  7 calculators, roman/colour/base/csv/time-zone converters, 7 daily tools, sudoku, four-in-a-row (connect-four), sliding-puzzle, hangman,
+  free-software-downloads directory (build/software.py). Animated 3D icons, OG image, plugin 1.2 (breadcrumbs, ItemList, llms.txt, IndexNow).
+- Notes: unit-converter was done as separate pages; connect-four is called "Four in a Row" (Connect Four is a trademark).
+- [ ] color-picker-from-image (still open)
+
+## Free software directory (tools/free-software-downloads, data in build/software.py)
+- [ ] Add 10 more programs per run when nothing else is left: official site links only, no torrent clients, VPNs, cracks or repacks.
+
 ## Tools – PDF (use pdf-lib from jsDelivr: https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js)
-- [ ] merge-pdf
-- [ ] split-pdf (extract pages / split every N pages)
-- [ ] images-to-pdf (JPG/PNG to one PDF)
-- [ ] rotate-pdf
-- [ ] add-page-numbers-to-pdf
-- [ ] watermark-pdf
-- [ ] remove-pdf-pages
+- [x] merge-pdf
+- [x] split-pdf (extract pages / split every N pages)
+- [x] images-to-pdf (JPG/PNG to one PDF)
+- [x] rotate-pdf
+- [x] add-page-numbers-to-pdf
+- [x] watermark-pdf
+- [x] remove-pdf-pages
 - [ ] pdf-to-images (pdf.js: https://cdn.jsdelivr.net/npm/pdfjs-dist@4.0.379/build/pdf.min.mjs or legacy build)
 - [ ] sign-pdf (draw signature, place on page)
 
 ## Tools – Text & Bangla
 - [ ] bijoy-to-unicode-converter (and unicode to bijoy; full SutonnyMJ mapping)
 - [ ] bangla-phonetic-typing (Avro-style phonetic in a textarea)
-- [ ] text-compare (diff two texts)
-- [ ] find-and-replace-text
-- [ ] text-to-speech (Web Speech API)
+- [x] text-compare (diff two texts)
+- [x] find-and-replace-text
+- [x] text-to-speech (Web Speech API)
 - [ ] speech-to-text (Web Speech API, where supported)
-- [ ] fancy-text-generator (Unicode styles for Instagram bios)
-- [ ] slug-generator
-- [ ] reverse-text / text repeater
-- [ ] character-counter-for-social (X, Instagram, YouTube, meta description limits)
+- [x] fancy-text-generator (Unicode styles for Instagram bios)
+- [x] slug-generator
+- [x] reverse-text / text repeater
+- [x] character-counter-for-social (X, Instagram, YouTube, meta description limits)
 
 ## Tools – Calculators
-- [ ] scientific-calculator
-- [ ] tip-and-bill-splitter
-- [ ] discount-calculator
-- [ ] compound-interest-calculator
-- [ ] savings-goal-calculator
+- [x] scientific-calculator
+- [x] tip-and-bill-splitter
+- [x] discount-calculator
+- [x] compound-interest-calculator
+- [x] savings-goal-calculator
 - [ ] fd-dps-calculator (Bangladesh fixed deposit / DPS)
 - [ ] income-tax-calculator-bangladesh (state the tax year and source; mark as estimate)
 - [ ] calorie-calculator (BMR/TDEE, Mifflin-St Jeor; health disclaimer)
 - [ ] pregnancy-due-date-calculator (health disclaimer)
-- [ ] sleep-calculator
+- [x] sleep-calculator
 - [ ] electricity-bill-calculator-bangladesh (slab rates with source and date)
-- [ ] fuel-cost-calculator
+- [x] fuel-cost-calculator
 - [ ] grade-percentage-to-cgpa
 
 ## Tools – Converters
-- [ ] unit-converter (length, weight, temperature, area, volume, speed, time, data)
-- [ ] time-zone-converter (Intl API)
+- [x] unit-converter (length, weight, temperature, area, volume, speed, time, data)
+- [x] time-zone-converter (Intl API)
 - [ ] bangla-calendar-converter (Bangabda; Revised Bangla calendar used in Bangladesh)
 - [ ] hijri-date-converter (Intl islamic-umalqura)
-- [ ] roman-numeral-converter
+- [x] roman-numeral-converter
 - [ ] color-converter (HEX, RGB, HSL) and color-picker-from-image
-- [ ] binary-hex-decimal-converter
+- [x] binary-hex-decimal-converter
 - [ ] shoe-size-converter (US/UK/EU)
-- [ ] csv-to-json and json-to-csv
+- [x] csv-to-json and json-to-csv
 
 ## Tools – Image & media
 - [ ] background-remover (@imgly/background-removal from jsDelivr, runs in browser)
@@ -70,10 +80,10 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [ ] video-to-gif or video-to-mp3 (ffmpeg.wasm only if it loads from jsDelivr)
 
 ## Tools – Developer, web, security
-- [ ] url-encoder-decoder
-- [ ] uuid-generator
-- [ ] hash-generator (SHA-1/256/512 via SubtleCrypto)
-- [ ] regex-tester
+- [x] url-encoder-decoder
+- [x] uuid-generator
+- [x] hash-generator (SHA-1/256/512 via SubtleCrypto)
+- [x] regex-tester
 - [ ] html-css-js-minifier (simple)
 - [ ] meta-tag-generator
 - [ ] robots-txt-generator
@@ -83,32 +93,32 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 ## Tools – Islamic & daily life
 - [ ] prayer-times (adhan.js from jsDelivr; user location or city; method selection)
 - [ ] qibla-direction (calculation from coordinates; compass where supported)
-- [ ] tasbih-counter
+- [x] tasbih-counter
 - [ ] faraid-inheritance-calculator (clear disclaimer; consult a scholar)
-- [ ] random-name-picker / spin-the-wheel
-- [ ] countdown-timer and stopwatch
-- [ ] pomodoro-timer
-- [ ] typing-speed-test
-- [ ] to-do-list (saved in browser)
-- [ ] online-notepad (saved in browser)
+- [x] random-name-picker / spin-the-wheel
+- [x] countdown-timer and stopwatch
+- [x] pomodoro-timer
+- [x] typing-speed-test
+- [x] to-do-list (saved in browser)
+- [x] online-notepad (saved in browser)
 
 ## Games (all original code; no copyrighted characters, names or art)
 - [ ] ludo (4 players, local + vs computer)
 - [ ] chess (vs computer: write a small engine or use chess.js + simple minimax; no Stockfish files unless loaded from jsDelivr with its GPL licence noted)
-- [ ] sudoku (generator + 3 levels)
+- [x] sudoku (generator + 3 levels)
 - [ ] solitaire (Klondike)
-- [ ] connect-four
+- [x] connect-four
 - [ ] checkers
 - [ ] word-search
 - [ ] word-guess (5-letter, own word list; do not copy the Wordle name or design)
-- [ ] hangman
+- [x] hangman
 - [ ] breakout (bricks)
 - [ ] flappy-style game (original name and art, e.g. "Pearl Bird")
 - [ ] pong
 - [ ] tetris-style block game (original name, e.g. "Block Drop"; Tetris is a trademark)
 - [ ] carrom
 - [ ] dots-and-boxes
-- [ ] sliding-puzzle (15 puzzle)
+- [x] sliding-puzzle (15 puzzle)
 - [ ] flag-quiz and capital-city-quiz
 - [ ] math-quiz for kids
 - [ ] typing-game
