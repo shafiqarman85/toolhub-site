@@ -241,7 +241,7 @@ dict(type="tool", slug="qr-code-generator", title="QR Code Generator", category=
       ("Can I make a WhatsApp QR code?", "Yes. Choose WhatsApp chat and enter the number with country code, for example 8801XXXXXXXXX.")]),
 
 # ---------------- GAMES ----------------
-dict(type="game", slug="2048", title="2048", category="puzzle", icon="🧮",
+dict(type="game", slug="2048-game", title="2048", category="puzzle", icon="🧮",
  seo_title="Play 2048 Online Free – Classic Number Puzzle Game",
  meta="Play 2048 free in your browser. Slide tiles, merge equal numbers and reach 2048. Works with arrow keys or swipe on your phone. No download.",
  short="Slide and merge tiles to reach 2048.",
