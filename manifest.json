@@ -1,6 +1,6 @@
 {
  "site": "kitpearl.com",
- "release": "c155227823ec2d60d938188b5736729e8e1402bc",
+ "release": "cf06ca520e53bf3df53d3995ef02e74eca114aa8",
  "categories": {
   "text": "Text & Writing",
   "calc": "Calculators",
@@ -442,7 +442,7 @@
   },
   {
    "type": "game",
-   "slug": "2048",
+   "slug": "2048-game",
    "title": "2048",
    "seo_title": "Play 2048 Online Free – Classic Number Puzzle Game",
    "meta": "Play 2048 free in your browser. Slide tiles, merge equal numbers and reach 2048. Works with arrow keys or swipe on your phone. No download.",
