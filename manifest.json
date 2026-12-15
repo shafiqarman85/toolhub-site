@@ -1,8 +1,538 @@
 {
-  "site": "kitpearl.com",
-  "version": 1,
-  "tools": [],
-  "games": [],
-  "templates": [],
-  "data": []
+ "site": "kitpearl.com",
+ "release": "r1",
+ "categories": {
+  "text": "Text & Writing",
+  "calc": "Calculators",
+  "convert": "Converters",
+  "image": "Image Tools",
+  "dev": "Developer & Security",
+  "puzzle": "Puzzle Games",
+  "classic": "Classic Arcade",
+  "board": "Board & Brain Games"
+ },
+ "items": [
+  {
+   "type": "tool",
+   "slug": "word-counter",
+   "title": "Word Counter",
+   "seo_title": "Word Counter – Free Online Word & Character Count Tool",
+   "meta": "Count words, characters, sentences and paragraphs instantly. See reading time and top keywords. Free, private and works in any language, including Bangla.",
+   "short": "Count words, characters, sentences and reading time as you type.",
+   "category": "text",
+   "icon": "🔤",
+   "keywords": "word count character count letter counter essay length reading time bangla",
+   "faq": [
+    [
+     "Is my text saved or uploaded?",
+     "No. Everything is counted in your browser. Your text is only kept in your own browser so it is still there if you refresh."
+    ],
+    [
+     "Does it count Bangla words correctly?",
+     "Yes. Words are split by spaces and punctuation, so Bangla, Hindi, Arabic and other scripts are counted correctly."
+    ],
+    [
+     "How many words is a 2-minute speech?",
+     "About 260 words at a normal speaking pace of around 130 words per minute."
+    ]
+   ],
+   "v": "a82ab710c4"
+  },
+  {
+   "type": "tool",
+   "slug": "case-converter",
+   "title": "Case Converter",
+   "seo_title": "Case Converter – UPPER, lower, Title & Sentence Case Online",
+   "meta": "Change text to UPPER CASE, lower case, Title Case, Sentence case, camelCase, snake_case and more in one click. Free online case converter, no sign-up.",
+   "short": "Switch text between UPPER, lower, Title, Sentence, camelCase and more.",
+   "category": "text",
+   "icon": "🔠",
+   "keywords": "uppercase lowercase title case sentence case camelcase snake case convert caps",
+   "faq": [
+    [
+     "Will it change numbers or symbols?",
+     "No. Only letters change; numbers, punctuation and emojis stay as they are."
+    ],
+    [
+     "Can I convert a very long text?",
+     "Yes. It works on thousands of words instantly because everything runs in your browser."
+    ]
+   ],
+   "v": "65a68c44b8"
+  },
+  {
+   "type": "tool",
+   "slug": "remove-duplicate-lines",
+   "title": "Remove Duplicate Lines",
+   "seo_title": "Remove Duplicate Lines – Free Online List Cleaner & Sorter",
+   "meta": "Remove duplicate lines from any list, email list or keywords in one click. Trim spaces, remove empty lines and sort A–Z. Free and private.",
+   "short": "Clean a list: remove repeats and empty lines, then sort it.",
+   "category": "text",
+   "icon": "🧹",
+   "keywords": "dedupe remove duplicates unique lines list cleaner sort lines",
+   "faq": [
+    [
+     "Is \"Apple\" the same as \"apple\"?",
+     "By default yes. Tick \"Case sensitive\" to keep both."
+    ],
+    [
+     "Is there a size limit?",
+     "No fixed limit. Tens of thousands of lines work fine on a normal computer or phone."
+    ]
+   ],
+   "v": "1a1d9bd38c"
+  },
+  {
+   "type": "tool",
+   "slug": "lorem-ipsum-generator",
+   "title": "Lorem Ipsum Generator",
+   "seo_title": "Lorem Ipsum Generator – Free Placeholder Text",
+   "meta": "Generate lorem ipsum placeholder text by paragraphs, sentences or words. Optional HTML <p> tags. Free dummy text for designs and websites.",
+   "short": "Make placeholder text for designs, mock-ups and websites.",
+   "category": "text",
+   "icon": "📝",
+   "keywords": "lorem ipsum dummy text placeholder filler text",
+   "faq": [
+    [
+     "Can I use lorem ipsum on a live website?",
+     "It is fine for drafts, but replace it before publishing. Search engines and readers see it as empty content."
+    ]
+   ],
+   "v": "d56b883020"
+  },
+  {
+   "type": "tool",
+   "slug": "age-calculator",
+   "title": "Age Calculator",
+   "seo_title": "Age Calculator – Exact Age in Years, Months & Days",
+   "meta": "Find your exact age in years, months and days, plus total weeks, days and hours and the days until your next birthday. Free online age calculator.",
+   "short": "Exact age in years, months and days, and your next birthday.",
+   "category": "calc",
+   "icon": "🎂",
+   "keywords": "age calculator how old am i date of birth birthday countdown",
+   "faq": [
+    [
+     "Does it count leap years?",
+     "Yes. It uses the real calendar, so leap years and month lengths are counted correctly."
+    ],
+    [
+     "Is my date of birth stored?",
+     "Only in your own browser so you don't have to type it again. It is never sent anywhere."
+    ]
+   ],
+   "v": "00d2818db8"
+  },
+  {
+   "type": "tool",
+   "slug": "bmi-calculator",
+   "title": "BMI Calculator",
+   "seo_title": "BMI Calculator – Body Mass Index in kg/cm or lb/ft",
+   "meta": "Calculate your Body Mass Index (BMI) in metric or US units and see your WHO weight category and healthy weight range. Free BMI calculator for adults.",
+   "short": "Body Mass Index in kg/cm or lb/ft, with your healthy range.",
+   "category": "calc",
+   "icon": "⚖️",
+   "keywords": "bmi body mass index healthy weight calculator kg lb",
+   "faq": [
+    [
+     "Is BMI accurate for everyone?",
+     "No. It does not tell muscle from fat, and it is not used the same way for children, teenagers, pregnant women or athletes."
+    ],
+    [
+     "What is a healthy BMI?",
+     "For most adults, 18.5 to 24.9."
+    ]
+   ],
+   "v": "a7287c05b9"
+  },
+  {
+   "type": "tool",
+   "slug": "percentage-calculator",
+   "title": "Percentage Calculator",
+   "seo_title": "Percentage Calculator – % of a Number, Increase, Discount",
+   "meta": "Work out X% of a number, what percent one number is of another, percentage increase or decrease, discounts and VAT. Six free percentage calculators in one.",
+   "short": "Percent of a number, % change, discounts and VAT in one place.",
+   "category": "calc",
+   "icon": "％",
+   "keywords": "percent percentage calculator discount vat increase decrease marks percentage",
+   "faq": [
+    [
+     "How do I work out my exam percentage?",
+     "Use \"X is what percent of Y\": put your marks first and the total marks second."
+    ]
+   ],
+   "v": "b993a516c7"
+  },
+  {
+   "type": "tool",
+   "slug": "loan-emi-calculator",
+   "title": "Loan EMI Calculator",
+   "seo_title": "Loan EMI Calculator – Monthly Payment, Interest & Schedule",
+   "meta": "Calculate your monthly loan payment (EMI), total interest and full repayment schedule for home, car, personal or student loans. Free, any currency.",
+   "short": "Monthly loan payment, total interest and a yearly schedule.",
+   "category": "calc",
+   "icon": "🏦",
+   "keywords": "emi calculator loan calculator mortgage car loan monthly payment interest",
+   "faq": [
+    [
+     "Is this the exact amount my bank will charge?",
+     "It is a close estimate for a standard reducing-balance loan. Banks may add processing fees, insurance or use slightly different day counts."
+    ],
+    [
+     "Can I use it for a mortgage?",
+     "Yes. A mortgage is the same type of loan; enter the house loan amount and term."
+    ]
+   ],
+   "v": "778b5fc3e2"
+  },
+  {
+   "type": "tool",
+   "slug": "gpa-calculator",
+   "title": "GPA & CGPA Calculator (Bangladesh)",
+   "seo_title": "GPA Calculator Bangladesh – SSC, HSC GPA & University CGPA",
+   "meta": "Calculate SSC and HSC GPA with the optional 4th subject rule, or university CGPA with credits on the UGC scale. Free GPA calculator for Bangladeshi students.",
+   "short": "SSC/HSC GPA with 4th subject, and university CGPA with credits.",
+   "category": "calc",
+   "icon": "🎓",
+   "keywords": "gpa calculator ssc hsc gpa bangladesh cgpa calculator 4th subject jsc result",
+   "faq": [
+    [
+     "What happens if I fail one subject?",
+     "If any compulsory subject is F, the overall GPA is 0.00 (fail) under board rules."
+    ],
+    [
+     "Is this my official result?",
+     "No. It is an estimate. Always check your official result from your education board."
+    ]
+   ],
+   "v": "40ec8dcbaf"
+  },
+  {
+   "type": "tool",
+   "slug": "zakat-calculator",
+   "title": "Zakat Calculator",
+   "seo_title": "Zakat Calculator – Nisab with Gold or Silver Price (Any Currency)",
+   "meta": "Calculate zakat on cash, gold, silver, savings and business stock. Check the nisab with today's gold or silver price in any currency, including taka.",
+   "short": "Work out 2.5% zakat and check the nisab with gold or silver prices.",
+   "category": "calc",
+   "icon": "🌙",
+   "keywords": "zakat calculator nisab gold silver taka bdt islamic",
+   "faq": [
+    [
+     "Is zakat due on the house I live in?",
+     "No. Your home, car and household items for personal use are not zakatable."
+    ],
+    [
+     "Where do I find today's gold price?",
+     "Use the price from a local jewellers' association, such as BAJUS in Bangladesh, or a trusted bank."
+    ]
+   ],
+   "v": "b3a36ec2db"
+  },
+  {
+   "type": "tool",
+   "slug": "date-difference-calculator",
+   "title": "Date Difference Calculator",
+   "seo_title": "Days Between Dates Calculator – Add or Subtract Days",
+   "meta": "Count the days, weeks, months and weekdays between two dates, or add and subtract days from a date. Free date calculator for deadlines and visas.",
+   "short": "Days between two dates, and add or subtract days from a date.",
+   "category": "calc",
+   "icon": "📅",
+   "keywords": "days between dates date calculator add days count days weekdays deadline",
+   "faq": [
+    [
+     "Does it skip weekends?",
+     "The weekday count shows Monday to Friday only. Public holidays are not removed."
+    ]
+   ],
+   "v": "93889a6ce0"
+  },
+  {
+   "type": "tool",
+   "slug": "land-measurement-converter",
+   "title": "Land Measurement Converter (Bangladesh)",
+   "seo_title": "Land Converter – Katha, Bigha, Shotangsho, Acre, Sq Ft",
+   "meta": "Convert land units used in Bangladesh: katha, bigha, decimal (shotangsho), ojutangsho, kani, acre, hectare, square feet and square metres.",
+   "short": "Katha, bigha, shotangsho, acre, square feet and more.",
+   "category": "convert",
+   "icon": "🗺️",
+   "keywords": "জমির মাপ katha bigha shotangsho decimal acre square feet land converter bangladesh",
+   "faq": [
+    [
+     "Is a bigha the same everywhere?",
+     "No. The standard bigha is 33 decimal, but some districts use other sizes. Check with your local land office for deeds."
+    ],
+    [
+     "How many square feet is 5 katha?",
+     "3,600 square feet."
+    ]
+   ],
+   "v": "a8c4ee6474"
+  },
+  {
+   "type": "tool",
+   "slug": "number-to-words",
+   "title": "Number to Words (English & Bangla)",
+   "seo_title": "Number to Words – English & Bangla (Taka, Lakh, Crore)",
+   "meta": "Write any number in words in English (million or lakh/crore) and Bangla, with taka and dollar cheque formats. Free number to words converter.",
+   "short": "Write numbers in words in English and Bangla, cheque style.",
+   "category": "convert",
+   "icon": "🔢",
+   "keywords": "number to words amount in words taka in words bangla সংখ্যা কথায় cheque lakh crore",
+   "faq": [
+    [
+     "Does it support decimals?",
+     "Yes. In taka mode the decimals become paisa; in dollar mode they become cents."
+    ],
+    [
+     "How big a number can it write?",
+     "Up to 999 trillion."
+    ]
+   ],
+   "v": "37788b070c"
+  },
+  {
+   "type": "tool",
+   "slug": "image-compressor",
+   "title": "Image Compressor",
+   "seo_title": "Image Compressor – Reduce JPG, PNG & WebP Size Online Free",
+   "meta": "Compress JPG, PNG and WebP images without uploading them. Choose quality and max width, compress many photos at once, and download. Free and private.",
+   "short": "Make photos smaller without uploading them anywhere.",
+   "category": "image",
+   "icon": "🗜️",
+   "keywords": "compress image reduce image size kb jpg compressor photo size online",
+   "libs": [
+    "@self/assets/kp-img.js"
+   ],
+   "faq": [
+    [
+     "Are my photos uploaded?",
+     "No. They are compressed inside your browser and never leave your device."
+    ],
+    [
+     "Which format is smallest?",
+     "WebP is usually the smallest, then JPG. PNG is best for screenshots and logos but larger for photos."
+    ]
+   ],
+   "v": "ac7fb34bf0"
+  },
+  {
+   "type": "tool",
+   "slug": "image-resizer",
+   "title": "Image Resizer",
+   "seo_title": "Image Resizer – Resize Photos to Any Size in Pixels Free",
+   "meta": "Resize images to exact pixels or by percentage. Presets for Instagram, Facebook, YouTube thumbnails and passport photos. Free, private image resizer.",
+   "short": "Resize to exact pixels, a percentage or social media sizes.",
+   "category": "image",
+   "icon": "📐",
+   "keywords": "resize image photo resizer change image size pixels instagram size youtube thumbnail",
+   "libs": [
+    "@self/assets/kp-img.js"
+   ],
+   "faq": [
+    [
+     "Will my picture look stretched?",
+     "Not if \"Keep proportions\" is ticked. Untick it only when you need an exact size."
+    ]
+   ],
+   "v": "ddade163b6"
+  },
+  {
+   "type": "tool",
+   "slug": "image-converter",
+   "title": "Image Converter (JPG, PNG, WebP)",
+   "seo_title": "Image Converter – PNG to JPG, JPG to PNG, WebP to JPG Free",
+   "meta": "Convert images between JPG, PNG and WebP in your browser. Convert many files at once, choose a background for transparent areas. Free and private.",
+   "short": "Convert photos between JPG, PNG and WebP.",
+   "category": "image",
+   "icon": "🔄",
+   "keywords": "png to jpg jpg to png webp to jpg image converter convert photo format",
+   "libs": [
+    "@self/assets/kp-img.js"
+   ],
+   "faq": [
+    [
+     "Can I convert HEIC photos from an iPhone?",
+     "Only if your browser can open HEIC (Safari on Mac and iPhone can). Otherwise, set your iPhone camera to \"Most Compatible\" to save JPG."
+    ]
+   ],
+   "v": "d622dccd7c"
+  },
+  {
+   "type": "tool",
+   "slug": "json-formatter",
+   "title": "JSON Formatter & Validator",
+   "seo_title": "JSON Formatter & Validator – Beautify, Minify, Sort Keys",
+   "meta": "Format, validate, minify and sort JSON online. Finds errors with line and column numbers. Free JSON beautifier that runs in your browser.",
+   "short": "Beautify, validate and minify JSON, with error line numbers.",
+   "category": "dev",
+   "icon": "🧩",
+   "keywords": "json formatter json validator beautify json minify json pretty print",
+   "faq": [
+    [
+     "Is my data sent to a server?",
+     "No. Parsing happens in your browser, so private API data stays on your computer."
+    ]
+   ],
+   "v": "ccfca9f542"
+  },
+  {
+   "type": "tool",
+   "slug": "base64-encoder-decoder",
+   "title": "Base64 Encoder & Decoder",
+   "seo_title": "Base64 Encode & Decode Online – Text and Files (UTF-8)",
+   "meta": "Encode text to Base64 or decode Base64 to text, with UTF-8 and URL-safe support. Turn any file into a Base64 data URL. Free and private.",
+   "short": "Encode or decode Base64 text, and turn files into data URLs.",
+   "category": "dev",
+   "icon": "🔐",
+   "keywords": "base64 encode decode base64 to text data url converter",
+   "faq": [
+    [
+     "Does it handle emojis and Bangla text?",
+     "Yes. Text is converted with UTF-8, so any language and emoji works."
+    ]
+   ],
+   "v": "cab90f7dd0"
+  },
+  {
+   "type": "tool",
+   "slug": "password-generator",
+   "title": "Password Generator",
+   "seo_title": "Strong Password Generator – Random & Memorable Passwords",
+   "meta": "Create strong random passwords or easy-to-remember passphrases. Choose length, symbols and numbers. Made on your device with secure randomness.",
+   "short": "Strong random passwords and memorable passphrases.",
+   "category": "dev",
+   "icon": "🔑",
+   "keywords": "password generator strong password random password passphrase secure",
+   "faq": [
+    [
+     "Do you see or store my password?",
+     "No. It is made in your browser and is never sent or saved."
+    ],
+    [
+     "Is a passphrase as safe as random characters?",
+     "A passphrase of 5 or more random words is very strong and much easier to type and remember."
+    ]
+   ],
+   "v": "2d8cd137d2"
+  },
+  {
+   "type": "tool",
+   "slug": "qr-code-generator",
+   "title": "QR Code Generator",
+   "seo_title": "QR Code Generator – Free for Links, Wi-Fi, WhatsApp, Phone",
+   "meta": "Make free QR codes for websites, Wi-Fi, WhatsApp, phone, SMS and email. Choose colours and size and download a PNG. No sign-up, never expires.",
+   "short": "Free QR codes for links, Wi-Fi, WhatsApp, phone and email.",
+   "category": "dev",
+   "icon": "🔳",
+   "keywords": "qr code generator free qr code wifi qr whatsapp qr code maker",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"
+   ],
+   "faq": [
+    [
+     "Do these QR codes expire?",
+     "No. The information is stored inside the code itself, so it works forever."
+    ],
+    [
+     "Can I make a WhatsApp QR code?",
+     "Yes. Choose WhatsApp chat and enter the number with country code, for example 8801XXXXXXXXX."
+    ]
+   ],
+   "v": "5936cd9b82"
+  },
+  {
+   "type": "game",
+   "slug": "2048",
+   "title": "2048",
+   "seo_title": "Play 2048 Online Free – Classic Number Puzzle Game",
+   "meta": "Play 2048 free in your browser. Slide tiles, merge equal numbers and reach 2048. Works with arrow keys or swipe on your phone. No download.",
+   "short": "Slide and merge tiles to reach 2048.",
+   "category": "puzzle",
+   "icon": "🧮",
+   "keywords": "2048 game number puzzle sliding puzzle free online game",
+   "faq": [
+    [
+     "Is my best score saved?",
+     "Yes, in your own browser."
+    ],
+    [
+     "Does it work on phones?",
+     "Yes. Swipe on the board."
+    ]
+   ],
+   "v": "d5e93ec505"
+  },
+  {
+   "type": "game",
+   "slug": "snake",
+   "title": "Snake",
+   "seo_title": "Play Snake Game Online Free – Classic Nokia-Style Snake",
+   "meta": "Play the classic Snake game free in your browser. Eat food, grow longer and avoid the walls. Arrow keys, swipe or on-screen buttons. No download.",
+   "short": "The classic snake game: eat, grow, don't crash.",
+   "category": "classic",
+   "icon": "🐍",
+   "keywords": "snake game nokia snake classic arcade free online game",
+   "faq": [
+    [
+     "Can I play on my phone?",
+     "Yes. Swipe on the board or use the arrow buttons below it."
+    ]
+   ],
+   "v": "de8930aaba"
+  },
+  {
+   "type": "game",
+   "slug": "tic-tac-toe",
+   "title": "Tic Tac Toe",
+   "seo_title": "Tic Tac Toe Online – Play vs Computer or a Friend Free",
+   "meta": "Play Tic Tac Toe (noughts and crosses) free against an unbeatable computer, an easy computer, or a friend on the same device. No download needed.",
+   "short": "Noughts and crosses vs the computer or a friend.",
+   "category": "board",
+   "icon": "❌",
+   "keywords": "tic tac toe noughts and crosses x o game two player",
+   "faq": [
+    [
+     "Is there a two-player mode?",
+     "Yes. Choose \"2 players on one device\"."
+    ]
+   ],
+   "v": "03cf71a0f1"
+  },
+  {
+   "type": "game",
+   "slug": "memory-match",
+   "title": "Memory Match",
+   "seo_title": "Memory Match Game – Free Card Matching Game for Kids & Adults",
+   "meta": "Flip cards and find matching pairs in this free memory game. Four levels from 6 to 18 pairs. Great brain training for kids and adults.",
+   "short": "Flip cards and find all the pairs.",
+   "category": "board",
+   "icon": "🃏",
+   "keywords": "memory game card matching concentration pairs brain game kids",
+   "faq": [
+    [
+     "Is my best score saved?",
+     "Your lowest number of moves for each level is saved in your browser."
+    ]
+   ],
+   "v": "c258fd9099"
+  },
+  {
+   "type": "game",
+   "slug": "minesweeper",
+   "title": "Minesweeper",
+   "seo_title": "Play Minesweeper Online Free – Classic Windows Game",
+   "meta": "Play classic Minesweeper free in your browser. Three levels, flag mode for phones and a safe first click. Clear the field without hitting a mine.",
+   "short": "Clear the field without touching a mine.",
+   "category": "puzzle",
+   "icon": "💣",
+   "keywords": "minesweeper classic windows game puzzle logic game",
+   "faq": [
+    [
+     "How do I place a flag on a phone?",
+     "Long-press a square, or turn on \"Flag mode\" and tap."
+    ]
+   ],
+   "v": "3c0937e118"
+  }
+ ]
 }
