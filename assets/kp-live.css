@@ -4,7 +4,7 @@
 .kp-lv h2{font-family:'Anton',var(--kp-display);font-weight:400;letter-spacing:.01em;line-height:.95;text-transform:uppercase;margin:0}
 .kp-lv h2 em{font-family:var(--kp-display);font-style:italic;font-weight:300;text-transform:none;font-size:.6em;letter-spacing:0;vertical-align:.15em;margin:0 .1em}
 /* A carousel */
-.kp-lv-car{background:#061416;padding:clamp(40px,6vw,64px) 0 22px;margin-top:clamp(16px,3vw,32px);border-top:1px solid rgba(127,227,212,.08);display:flex;flex-direction:column;gap:14px}
+.kp-lv-car{background:#061416;padding:clamp(40px,6vw,64px) 0 22px;padding-top:clamp(56px,7vw,80px);display:flex;flex-direction:column;gap:14px}
 .kp-lv-row{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .kp-lv-track{display:flex;gap:14px;width:max-content;animation:kp-lv-scroll 60s linear infinite}
 .kp-lv-row.rev .kp-lv-track{animation-direction:reverse;animation-duration:70s}
