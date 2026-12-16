@@ -25,6 +25,13 @@ from `main` every hour, creates or updates one page per item, and loads `app.js`
 - `software.py` feeds the free software directory (data.json is written by build.py).
 - Shared libs: `assets/kp-pdf.js` (with pdf-lib), `assets/kp-conv.js` + generated `assets/kp-units.js`, `assets/kp-img.js`.
 
+## Home page and live effects
+- The plugin renders the home shortcode (hero, strip, statement, find bar, groups, promise). `assets/kp-site.js` loads
+  `assets/kp-live.js` + `assets/kp-live.css` on the front page, which add the animated sections from manifest.json.
+  Site-wide effects (progress bar, ambient background, reveals) live in kp-site.js and kp.css.
+- The newsletter form posts to `/wp-json/kitpearl/v1/subscribe` (plugin 1.3+, consented sign-ups only, stored on the site).
+  Set `SITE_LINKS["whatsapp"]` in build/build.py to show a WhatsApp button.
+
 ## Release steps (tags cannot be pushed from Claude sessions, so releases are commit IDs)
 1. `node --check` every changed JS file; load each new item in headless Chromium
    (see `build/test.py`) and fix every console error.

@@ -1,6 +1,9 @@
 {
  "site": "kitpearl.com",
- "release": "73a2f694baedac267c28bc6943362402934c7003",
+ "site_links": {
+  "whatsapp": ""
+ },
+ "release": "test",
  "categories": {
   "text": "Text & Writing",
   "calc": "Calculators",

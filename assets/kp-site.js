@@ -14,6 +14,7 @@
     classic: ['#fde047', '#ca8a04', 'bounce'], board: ['#a5b4fc', '#4338ca', 'bounce'], template: ['#93c5fd', '#1e40af', 'stack'],
     data: ['#86efac', '#15803d', 'float'], career: ['#93c5fd', '#1e40af', 'stack'], visa: ['#5eead4', '#0f766e', 'swing'], business: ['#fde68a', '#b45309', 'press'], letters: ['#c4b5fd', '#5b21b6', 'stack'], quiz: ['#fdba74', '#c2410c', 'bounce'], game: ['#f9a8d4', '#be185d', 'bounce']
   };
+  window.KP_KINDS = KINDS;
   var me = document.currentScript && document.currentScript.src;
   var BASE = (window.KP_BASE) || (me ? me.replace(/assets\/kp-site\.js.*$/, '') : '');
   function slugOf(href) { var m = (href || '').replace(/\/+$/, '').split('/'); return m[m.length - 1]; }
@@ -37,7 +38,41 @@
       if (o && o.icon) { var x = document.createElement('span'); x.className = 'kp-ico-xl'; x.setAttribute('aria-hidden', 'true'); x.textContent = o.icon; h1.insertBefore(x, h1.firstChild); paint(x, o.category, 0); }
     }
   }
+
+  // ---- Site-wide live layer: scroll progress, ambient 3D background, cursor glow, reveals, hub ghost titles ----
   ready(function () {
+    var body = document.body, front = body.classList.contains('kp-front') || !!document.querySelector('.kp-home');
+    var bar = document.createElement('div'); bar.className = 'kp-progress'; body.appendChild(bar);
+    function prog() { var d = document.documentElement, max = d.scrollHeight - innerHeight; bar.style.transform = 'scaleX(' + (max > 0 ? scrollY / max : 0) + ')'; }
+    addEventListener('scroll', prog, { passive: true }); prog();
+    if (!front && document.querySelector('.kp-app, .kp-hub')) {
+      var amb = document.createElement('div'); amb.className = 'kp-ambient'; amb.setAttribute('aria-hidden', 'true');
+      amb.innerHTML = '<i></i><i></i><i></i><b></b><b></b><b></b><b></b><b></b><b></b>'; body.appendChild(amb); body.classList.add('kp-live-page');
+      if (!reduce) addEventListener('scroll', function () { amb.style.setProperty('--sy', scrollY); }, { passive: true });
+    }
+    if (fine && !reduce) {
+      var glow = document.createElement('div'); glow.className = 'kp-cursor'; body.appendChild(glow); var gx = 0, gy = 0, tx = 0, ty = 0, run = false;
+      function g() { gx += (tx - gx) * .18; gy += (ty - gy) * .18; glow.style.transform = 'translate3d(' + gx + 'px,' + gy + 'px,0)'; if (Math.abs(tx - gx) + Math.abs(ty - gy) > .5) requestAnimationFrame(g); else run = false; }
+      addEventListener('pointermove', function (e) { tx = e.clientX; ty = e.clientY; glow.classList.toggle('on', !!(e.target.closest && e.target.closest('a,button,.kp-card'))); if (!run) { run = true; requestAnimationFrame(g); } }, { passive: true });
+    }
+    var hub = document.querySelector('.kp-hub');
+    if (hub) {
+      var h1 = document.querySelector('main h1, h1'); if (h1) { var gh = document.createElement('div'); gh.className = 'kp-hub-ghost'; gh.setAttribute('aria-hidden', 'true'); var w = (h1.textContent || '').replace(/^Free /i, '').toUpperCase(); gh.textContent = (w + ' · ').repeat(4); h1.parentNode.insertBefore(gh, h1); if (!reduce) addEventListener('scroll', function () { gh.style.transform = 'translate3d(' + (-scrollY * .25) + 'px,0,0)'; }, { passive: true }); }
+    }
+    var rv = document.querySelectorAll('.kp-guide > *, .kp-related, .kp-hub .kp-group, .kp-hub .kp-card, .kp-item-page .kp-related .kp-card');
+    if ('IntersectionObserver' in window && !reduce) {
+      var ro = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('kp-rv-in'); ro.unobserve(e.target); } }); }, { rootMargin: '0px 0px -6% 0px' });
+      [].forEach.call(rv, function (el, i) { el.classList.add('kp-rv'); if (el.classList.contains('kp-card')) el.style.setProperty('--rd', ((i % 6) * 0.05) + 's'); ro.observe(el); });
+    }
+  });
+
+  ready(function () {
+    // Home page: load the live 3D sections.
+    if (document.body.classList.contains('kp-front') || document.querySelector('.kp-home')) {
+      if (!window.KP_BASE) window.KP_BASE = BASE;
+      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = BASE + 'assets/kp-live.css'; document.head.appendChild(l);
+      var sc = document.createElement('script'); sc.src = BASE + 'assets/kp-live.js'; sc.defer = true; document.body.appendChild(sc);
+    }
     icons({});
     if (!BASE || !window.fetch) return;
     fetch(BASE + 'manifest.json').then(function (r) { return r.json(); }).then(function (m) {

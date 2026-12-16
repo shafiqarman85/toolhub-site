@@ -54,7 +54,8 @@ for it in ITEMS:
 
 items_more.write_software_data(ROOT)
 with open(os.path.join(ROOT, "assets", "kp-units.js"), "w", encoding="utf-8") as f: f.write(units.js())
-manifest = {"site": "kitpearl.com", "release": release, "categories": CATEGORIES, "items": out}
+SITE_LINKS = {"whatsapp": ""}  # put a WhatsApp Channel link here to show the button on the home page
+manifest = {"site": "kitpearl.com", "site_links": SITE_LINKS, "release": release, "categories": CATEGORIES, "items": out}
 with open(os.path.join(ROOT, "manifest.json"), "w", encoding="utf-8") as f:
     json.dump(manifest, f, ensure_ascii=False, indent=1)
 print(f"Built {len(out)} items, release {release}")
