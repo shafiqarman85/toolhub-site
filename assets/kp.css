@@ -242,3 +242,4 @@ body.kp-site{overflow-x:hidden}
 .kp-i3d .kp-glyph,.kp-i3d::after{animation-play-state:paused}
 .kp-i3d.kp-vis .kp-glyph,.kp-i3d.kp-vis::after{animation-play-state:running}
 @media (max-width:800px),(pointer:coarse){.kp-i3d::after{display:none}}
+.kp-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
