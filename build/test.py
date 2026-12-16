@@ -18,7 +18,7 @@ async def cdn(route):
     mm = re.match(r"https://cdn\.jsdelivr\.net/npm/((?:@[^/]+/)?[^@/]+)@[^/]+/(.*)", u)
     p = os.path.join(NM, mm.group(1), mm.group(2)) if mm else None
     if p and not os.path.exists(p) and p.endswith('.min.js'): p = p[:-7] + '.js'  # jsDelivr auto-minifies
-    if p and os.path.exists(p): await route.fulfill(path=p, content_type="application/javascript")
+    if p and os.path.exists(p): await route.fulfill(path=p, content_type={"json": "application/json", "css": "text/css", "woff2": "font/woff2", "woff": "font/woff"}.get(p.rsplit(".", 1)[-1], "application/javascript"), headers={"Access-Control-Allow-Origin": "*"})
     else: await route.abort()
 async def main():
     async with async_playwright() as p:
@@ -32,8 +32,9 @@ async def main():
             pg.on("pageerror", lambda e: errs.append(str(e)))
             pg.on("console", lambda c: errs.append(c.text) if c.type == "error" else None)
             base = f'{B}{FOLDER[it["type"]]}/{it["slug"]}/'
+            css = f'<link rel="stylesheet" href="{base}app.css">' if os.path.exists(os.path.join(ROOT, FOLDER[it["type"]], it["slug"], "app.css")) else ""
             libs = "".join(f'<script src="{B + l[6:] if l.startswith("@self/") else l}"></script>' for l in it.get("libs", []))
-            html = f'''<html><head><link rel="stylesheet" href="{B}assets/kp.css"></head><body><main><h1>{it["title"]}</h1>
+            html = f'''<html><head><link rel="stylesheet" href="{B}assets/kp.css">{css}</head><body><main><h1>{it["title"]}</h1>
 <div class="kp-card-demo"><a class="kp-card" href="/tools/{it["slug"]}/"><span class="kp-ico">{it.get("icon","")}</span><span class="kp-ct">x</span></a></div>
 <div id="kp-app" class="kp-app kp-{it["type"]}"></div></main><script>window.KP_BASE="{B}";window.KP_ITEM={{type:"{it["type"]}",slug:"{it["slug"]}",base:"{base}"}};</script>
 <script src="{B}assets/kp.js"></script>{libs}<script src="{base}app.js"></script><script src="{B}assets/kp-site.js"></script></body></html>'''

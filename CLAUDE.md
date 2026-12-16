@@ -51,6 +51,6 @@ from `main` every hour, creates or updates one page per item, and loads `app.js`
 
 ## Testing note
 The Claude sandbox cannot reach cdn.jsdelivr.net. `build/test.py` serves the repo on localhost and maps
-jsDelivr npm URLs to `/tmp/kp3d/node_modules`, so first run `cd /tmp/kp3d && npm i pdf-lib@1.17.1 qrcode-generator@1.4.4`
+jsDelivr npm URLs to `/tmp/kp3d/node_modules`, so first run `cd /tmp/kp3d && npm i pdf-lib@1.17.1 qrcode-generator@1.4.4 marked@12.0.2 world-countries@5.1.0 @fontsource-variable/sora@5.3.1 @fontsource-variable/inter@5.3.2`
 (plus any new lib). `python3 build/test.py` tests everything; `python3 build/test.py slug1 slug2 -shot` tests some and saves
 screenshots to /tmp/shot-<slug>.png. Every error must be fixed before release.

@@ -1,0 +1,11 @@
+.kp-ck{display:grid;grid-template-columns:repeat(8,1fr);width:min(92vw,480px);aspect-ratio:1;border:6px solid #5b3a1e;border-radius:10px;overflow:hidden;box-shadow:0 14px 40px -18px #000}
+.kp-ck-c{border:0;padding:0;margin:0;background:#f1dfbd;display:flex;align-items:center;justify-content:center;position:relative;cursor:pointer}
+.kp-ck-c.d{background:#8b5a2b}
+.kp-ck-c.last{background:#a57a3e}
+.kp-ck-c.sel{background:#1f9e93}
+.kp-ck-c.tg:after{content:"";width:30%;height:30%;border-radius:50%;background:rgba(127,227,212,.85);position:absolute}
+.kp-ck-p{width:78%;height:78%;border-radius:50%;box-shadow:inset 0 -4px 0 rgba(0,0,0,.35),0 3px 6px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.kp-ck-p.r{background:radial-gradient(circle at 35% 30%,#ff7b6b,#c0261b)}
+.kp-ck-p.b{background:radial-gradient(circle at 35% 30%,#555,#111)}
+.kp-ck-p.k:after{content:"♛";color:#ffd86b;font-size:min(5vw,26px);text-shadow:0 1px 2px #000}
+.kp-ck-p.can{outline:2px solid rgba(127,227,212,.7);outline-offset:2px}
