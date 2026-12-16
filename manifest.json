@@ -1,6 +1,6 @@
 {
  "site": "kitpearl.com",
- "release": "507e91a8620c5954e7e0f91e7a5ba4faedceb321",
+ "release": "test",
  "categories": {
   "text": "Text & Writing",
   "calc": "Calculators",
@@ -12,7 +12,12 @@
   "board": "Board & Brain Games",
   "pdf": "PDF Tools",
   "daily": "Daily Life & Productivity",
-  "software": "Free Software"
+  "software": "Free Software",
+  "career": "CV & Job Letters",
+  "visa": "Visa & Travel Letters",
+  "business": "Invoices & Receipts",
+  "letters": "Applications & Letters",
+  "quiz": "Quiz & Learning Games"
  },
  "items": [
   {
@@ -1996,7 +2001,7 @@
    "slug": "free-software-downloads",
    "title": "Free Software Downloads",
    "seo_title": "Best Free Software for Windows, Mac & Linux – Safe Official Links",
-   "meta": "52 of the best free and open-source programs for Windows, macOS and Linux: office, video, photo, security and more, with official download links.",
+   "meta": "80 of the best free and open-source programs for Windows, macOS and Linux: office, video, photo, security and more, with official download links.",
    "short": "Hand-picked free programs with official download links.",
    "category": "software",
    "icon": "💿",
@@ -2011,7 +2016,528 @@
      "Yes. Each one has a free version for personal use. A few, such as DaVinci Resolve, also sell a paid edition with extra features."
     ]
    ],
-   "v": "4e5608a331"
+   "v": "214894eb3d"
+  },
+  {
+   "type": "tool",
+   "slug": "windows-11-free-download-guide",
+   "title": "Windows 11 Free Download (Official)",
+   "seo_title": "Windows 11 Free Download – Official ISO & USB Guide",
+   "meta": "How to download Windows 11 free and safely from Microsoft: Installation Assistant, USB media tool or ISO, plus system requirements. No cracks or activators.",
+   "short": "Get Windows 11 safely from Microsoft's own page.",
+   "category": "software",
+   "icon": "🪟",
+   "keywords": "windows 11 download free windows 11 iso official media creation tool usb install",
+   "faq": [
+    [
+     "Do I need a product key to install?",
+     "You can install without one and add a key later. Many PCs activate automatically with their digital licence."
+    ],
+    [
+     "How big is the download?",
+     "The Windows 11 ISO is about 6–7 GB, so use a stable connection and a USB drive of at least 8 GB."
+    ]
+   ],
+   "v": "917e6f4a91"
+  },
+  {
+   "type": "template",
+   "slug": "cv-resume-template",
+   "title": "CV / Resume Template",
+   "seo_title": "Free CV Template – Fill In, Download Word or PDF",
+   "meta": "Make a clean, professional CV in minutes. Fill in the form, see a live preview and download a Word file or PDF. Works for freshers and experienced jobs.",
+   "short": "Fill-in CV with live preview, Word and PDF download.",
+   "category": "career",
+   "icon": "📄",
+   "keywords": "cv template resume template free cv maker download word pdf fresher cv bangladesh",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "CV or resume: what is the difference?",
+     "In the UK, Europe and South Asia \"CV\" usually means a 1–2 page job document, the same as a US \"resume\"."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "478cc6b261"
+  },
+  {
+   "type": "template",
+   "slug": "cover-letter-template",
+   "title": "Cover Letter Template",
+   "seo_title": "Cover Letter Template – Free Job Application Letter",
+   "meta": "Write a professional cover letter fast. Fill in the job, company and why you fit, then download a Word file or PDF. Free, private, no sign-up.",
+   "short": "A ready job cover letter you can personalise.",
+   "category": "career",
+   "icon": "✉️",
+   "keywords": "cover letter template job application letter free cover letter example download",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Should I send a cover letter if it is optional?",
+     "Yes, usually. A short, tailored letter helps you stand out."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "c3ca3ac358"
+  },
+  {
+   "type": "template",
+   "slug": "leave-application",
+   "title": "Leave Application (English & Bangla)",
+   "seo_title": "Leave Application – Office & School, English and Bangla",
+   "meta": "Write a leave application for office, school or college in English or Bangla (ছুটির দরখাস্ত). Fill in the reason and dates, then download or print.",
+   "short": "Leave letters for office or school, in English or Bangla.",
+   "category": "letters",
+   "icon": "📝",
+   "keywords": "leave application office leave application school chhutir dorkhasto bangla leave letter sick leave",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Can I send it by email?",
+     "Yes. Press Copy text and paste it into your email, or attach the Word or PDF file."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "ebbecf63d0"
+  },
+  {
+   "type": "template",
+   "slug": "job-application-letter-bangla",
+   "title": "Job Application Letter in Bangla",
+   "seo_title": "চাকরির আবেদনপত্র – Job Application Letter in Bangla",
+   "meta": "Free Bangla job application letter (চাকরির আবেদনপত্র) with your bio-data and education table. Fill in, then download Word or PDF. Works on phones too.",
+   "short": "চাকরির আবেদনপত্র with bio-data, ready to print.",
+   "category": "career",
+   "icon": "🇧🇩",
+   "keywords": "chakrir abedon potro bangla job application letter চাকরির আবেদনপত্র জীবনবৃত্তান্ত",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Can I type in Bangla on my phone?",
+     "Yes. Use a Bangla keyboard such as Gboard or Ridmik. On a computer you can use Avro Keyboard."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "7269c8f40b"
+  },
+  {
+   "type": "template",
+   "slug": "resignation-letter",
+   "title": "Resignation Letter Template",
+   "seo_title": "Resignation Letter Template – Polite & Professional",
+   "meta": "Write a polite, professional resignation letter with your last working day and notice period. Fill in, then download Word or PDF. Free and private.",
+   "short": "A polite resignation letter with your notice period.",
+   "category": "career",
+   "icon": "👋",
+   "keywords": "resignation letter template how to write resignation letter sample notice period",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Do I have to give a reason?",
+     "No. A short thank-you is enough; you can keep your reasons private."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "80a346134a"
+  },
+  {
+   "type": "template",
+   "slug": "experience-certificate",
+   "title": "Experience Certificate Template",
+   "seo_title": "Experience Certificate Format – Free Template (Word/PDF)",
+   "meta": "Create an experience certificate for an employee with dates, designation and duties. Free format for HR teams and small businesses. Download Word or PDF.",
+   "short": "Standard experience certificate format for employers.",
+   "category": "career",
+   "icon": "🏅",
+   "keywords": "experience certificate format job experience certificate sample to whom it may concern",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Who should sign it?",
+     "Usually the HR manager, the employee's line manager or a company director."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "18526b0f81"
+  },
+  {
+   "type": "template",
+   "slug": "visa-cover-letter",
+   "title": "Visa Cover Letter (Tourist)",
+   "seo_title": "Visa Cover Letter for Tourist Visa – Free Template",
+   "meta": "Write a clear cover letter for a tourist visa: trip plan, who pays, reasons you will return and a document list. Works for Schengen, UK, Japan and more.",
+   "short": "Tourist visa cover letter with document list.",
+   "category": "visa",
+   "icon": "🛂",
+   "keywords": "visa cover letter tourist visa cover letter schengen cover letter sample japan visa letter",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Does a cover letter guarantee a visa?",
+     "No. It helps present your case clearly, but the decision depends on your documents and the officer."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "6269b853e3"
+  },
+  {
+   "type": "template",
+   "slug": "no-objection-certificate-noc",
+   "title": "No Objection Certificate (NOC)",
+   "seo_title": "NOC Letter for Visa – Employer No Objection Certificate",
+   "meta": "Free no objection certificate (NOC) template from an employer for a visa application, with leave dates, designation and salary. Download Word or PDF.",
+   "short": "Employer NOC for visa applications.",
+   "category": "visa",
+   "icon": "✅",
+   "keywords": "noc for visa no objection certificate format employer noc letter leave noc",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Can I write my own NOC?",
+     "You can prepare the draft, but it must be issued, signed and stamped by your employer."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "ce96532c18"
+  },
+  {
+   "type": "template",
+   "slug": "invitation-letter-for-visa",
+   "title": "Invitation Letter for Visa",
+   "seo_title": "Invitation Letter for Visitor Visa – Free Template",
+   "meta": "Write an invitation letter for a family member or friend's visitor visa: host details, guest passport, dates, stay and costs. Download Word or PDF.",
+   "short": "Host invitation letter for a visitor visa.",
+   "category": "visa",
+   "icon": "💌",
+   "keywords": "invitation letter for visa visitor visa invitation letter canada uk sample family visit",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Does it need to be notarised?",
+     "Some countries ask for this; check the embassy's requirements."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "c455b06f1c"
+  },
+  {
+   "type": "template",
+   "slug": "invoice-template",
+   "title": "Invoice Template",
+   "seo_title": "Free Invoice Template – Auto Totals, Download Word/PDF",
+   "meta": "Create a professional invoice with automatic totals, tax/VAT and discount in any currency. Add items, then download a Word file or PDF. Free for freelancers.",
+   "short": "Invoice with automatic totals, any currency.",
+   "category": "business",
+   "icon": "🧾",
+   "keywords": "invoice template free invoice generator freelancer invoice download pdf vat invoice",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Can I use my own currency?",
+     "Yes. Type any currency code, such as BDT, USD, EUR or GBP."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "6675b6fd44"
+  },
+  {
+   "type": "template",
+   "slug": "money-receipt-template",
+   "title": "Money Receipt (English & Bangla)",
+   "seo_title": "Money Receipt Template – English & Bangla (মানি রিসিট)",
+   "meta": "Make a money receipt in English or Bangla (মানি রিসিট) for rent, fees or sales with amount in words and signatures. Free to print or download.",
+   "short": "Simple money receipts in English or Bangla.",
+   "category": "business",
+   "icon": "💵",
+   "keywords": "money receipt format bangla money receipt rent receipt template মানি রিসিট",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Is this a legal document?",
+     "A signed receipt is good proof of payment, but for big deals keep bank records and a written agreement too."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "6ba08cf7e0"
+  },
+  {
+   "type": "game",
+   "slug": "brick-breaker",
+   "title": "Brick Breaker",
+   "seo_title": "Brick Breaker Game Online – Free Breakout-Style Arcade",
+   "meta": "Smash all the bricks with the ball and paddle in this free brick breaker game. Levels get faster, tough bricks need two hits. Mouse, touch or keyboard.",
+   "short": "Bounce the ball and smash every brick.",
+   "category": "classic",
+   "icon": "🧱",
+   "keywords": "brick breaker game breakout game online free arcade bricks",
+   "faq": [
+    [
+     "Is my best score saved?",
+     "Yes, in your browser."
+    ]
+   ],
+   "v": "c362854f10"
+  },
+  {
+   "type": "game",
+   "slug": "paddle-ball",
+   "title": "Paddle Ball (Table Tennis)",
+   "seo_title": "Paddle Ball – Classic Table Tennis Game Online Free",
+   "meta": "Play the classic paddle ball game against the computer or a friend on one device. Three levels, first to 7 wins. Mouse, touch or keyboard controls.",
+   "short": "Classic two-paddle table tennis game.",
+   "category": "classic",
+   "icon": "🏓",
+   "keywords": "pong style game table tennis game online two player paddle game",
+   "faq": [
+    [
+     "Can I make the computer easier?",
+     "Yes. Pick Easy, Medium or Hard."
+    ]
+   ],
+   "v": "c74de2fcd2"
+  },
+  {
+   "type": "game",
+   "slug": "whack-a-mole",
+   "title": "Whack-a-Mole",
+   "seo_title": "Whack-a-Mole Game Online – Free 30-Second Reaction Game",
+   "meta": "Tap the hamsters as they pop up in this fast 30-second reaction game. It gets quicker as you score. Great for kids and quick breaks. Free, no download.",
+   "short": "Tap the hamsters before they hide.",
+   "category": "classic",
+   "icon": "🐹",
+   "keywords": "whack a mole game online reaction game kids game tap game",
+   "faq": [
+    [
+     "Does it work on phones?",
+     "Yes, it is made for touch screens."
+    ]
+   ],
+   "v": "5c527f35c5"
+  },
+  {
+   "type": "game",
+   "slug": "word-search",
+   "title": "Word Search",
+   "seo_title": "Word Search Puzzle Online Free – 4 Topics, New Every Time",
+   "meta": "Find hidden words in a fresh word search puzzle every time. Topics: travel, animals, food and space. Words run in all directions. Free for kids and adults.",
+   "short": "Find hidden words in a letter grid.",
+   "category": "puzzle",
+   "icon": "🔍",
+   "keywords": "word search puzzle online free word find game for kids",
+   "faq": [
+    [
+     "Is a new puzzle made each time?",
+     "Yes. Every puzzle is generated fresh."
+    ]
+   ],
+   "v": "c9fabb752f"
+  },
+  {
+   "type": "game",
+   "slug": "color-memory",
+   "title": "Color Memory",
+   "seo_title": "Color Memory Game – Repeat the Sequence (Simon-Style)",
+   "meta": "Watch the colours light up and repeat the pattern. Each round adds one more step. A free memory game for kids and adults with sounds. How far can you go?",
+   "short": "Repeat a growing pattern of colours.",
+   "category": "puzzle",
+   "icon": "🎨",
+   "keywords": "color memory game simon style memory game sequence game brain training",
+   "faq": [
+    [
+     "Is there sound?",
+     "Yes, each colour has its own note. Turn up your volume."
+    ]
+   ],
+   "v": "61bf82d3fc"
+  },
+  {
+   "type": "game",
+   "slug": "dots-and-boxes",
+   "title": "Dots and Boxes",
+   "seo_title": "Dots and Boxes Game Online – vs Computer or 2 Players",
+   "meta": "Play the classic pen-and-paper game Dots and Boxes online. Draw lines, close boxes and win the most squares. Three board sizes, vs computer or a friend.",
+   "short": "Close more boxes than your opponent.",
+   "category": "board",
+   "icon": "🔲",
+   "keywords": "dots and boxes game online pen and paper game two player",
+   "faq": [
+    [
+     "Can I play with a friend?",
+     "Yes. Choose 2 players and take turns on the same device."
+    ]
+   ],
+   "v": "1ec1963e08"
+  },
+  {
+   "type": "game",
+   "slug": "math-quiz",
+   "title": "Math Quiz",
+   "seo_title": "Math Quiz Game for Kids – 60-Second Mental Maths",
+   "meta": "Fast mental maths quiz with addition, subtraction, multiplication and division at three levels. Answer as many as you can in 60 seconds. Free.",
+   "short": "Answer as many sums as you can in 60 seconds.",
+   "category": "quiz",
+   "icon": "➕",
+   "keywords": "math quiz for kids mental math game times tables practice arithmetic game",
+   "faq": [
+    [
+     "Which level should I choose?",
+     "Easy is good for ages 6–8, Medium for 8–11 and Hard for older children and adults."
+    ]
+   ],
+   "v": "d531ba5682"
+  },
+  {
+   "type": "game",
+   "slug": "capital-city-quiz",
+   "title": "Capital City Quiz",
+   "seo_title": "Capital City Quiz – Test Your World Geography Free",
+   "meta": "Guess the capital cities of 50 countries in a 15-question quiz, or play it the other way round. Free world geography game for students and travellers.",
+   "short": "Guess world capitals in 15 questions.",
+   "category": "quiz",
+   "icon": "🗺️",
+   "keywords": "capital city quiz world capitals quiz geography game countries and capitals",
+   "faq": [
+    [
+     "How many countries are included?",
+     "50 countries from every continent, with 15 picked at random each game."
+    ]
+   ],
+   "v": "1e450ba29c"
+  },
+  {
+   "type": "game",
+   "slug": "block-drop",
+   "title": "Block Drop",
+   "seo_title": "Block Drop – Free Falling Blocks Puzzle Game Online",
+   "meta": "Rotate and drop falling blocks to clear lines in this classic-style puzzle game. Ghost piece, next preview, levels and touch controls. Free, no download.",
+   "short": "Fit falling blocks together to clear lines.",
+   "category": "classic",
+   "icon": "🟦",
+   "keywords": "falling blocks game block puzzle game online free line clear game",
+   "faq": [
+    [
+     "Can I play on a phone?",
+     "Yes. Tap to rotate, swipe left or right to move, and swipe down to drop, or use the buttons."
+    ]
+   ],
+   "v": "7b6cfa88d6"
+  },
+  {
+   "type": "game",
+   "slug": "pearl-bird",
+   "title": "Pearl Bird",
+   "seo_title": "Pearl Bird – Free Flappy-Style Tap Game Online",
+   "meta": "Tap to keep Pearl Bird flying through the gaps in this addictive one-button game. Simple to learn, hard to master. Beat your best score. Free in your browser.",
+   "short": "Tap to fly through the gaps.",
+   "category": "classic",
+   "icon": "🐦",
+   "keywords": "flappy style game tap game one button game online free bird game",
+   "faq": [
+    [
+     "Is my best score saved?",
+     "Yes, in your browser."
+    ]
+   ],
+   "v": "ba846cb71e"
   }
  ]
 }

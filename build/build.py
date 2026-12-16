@@ -4,9 +4,9 @@ Usage: python3 build/build.py RELEASE_TAG   (e.g. r2)"""
 import hashlib, html, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from items import ITEMS, CATEGORIES
-import units, items_conv, items_more
-ITEMS = ITEMS + items_conv.items() + items_more.ITEMS
-CATEGORIES = dict(CATEGORIES, **items_more.CATEGORIES)
+import units, items_conv, items_more, items_b3
+ITEMS = ITEMS + items_conv.items() + items_more.ITEMS + items_b3.ITEMS
+CATEGORIES = dict(CATEGORIES, **items_more.CATEGORIES, **items_b3.CATEGORIES)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 release = sys.argv[1] if len(sys.argv) > 1 else "main"

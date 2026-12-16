@@ -14,6 +14,9 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - Notes: unit-converter was done as separate pages; connect-four is called "Four in a Row" (Connect Four is a trademark).
 - [ ] color-picker-from-image (still open)
 
+## Day 1c (done 2026-12-16, live session)
+- [x] 11 templates (assets/kp-tpl.js engine; build/items_b3.py), 10 games (brick-breaker, paddle-ball, whack-a-mole, word-search, color-memory, dots-and-boxes, math-quiz, capital-city-quiz, block-drop, pearl-bird), Windows 11 official guide, 28 more software links (80 total).
+
 ## Free software directory (tools/free-software-downloads, data in build/software.py)
 - [ ] Add 10 more programs per run when nothing else is left: official site links only, no torrent clients, VPNs, cracks or repacks.
 
@@ -109,38 +112,38 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [ ] solitaire (Klondike)
 - [x] connect-four
 - [ ] checkers
-- [ ] word-search
+- [x] word-search
 - [ ] word-guess (5-letter, own word list; do not copy the Wordle name or design)
 - [x] hangman
-- [ ] breakout (bricks)
-- [ ] flappy-style game (original name and art, e.g. "Pearl Bird")
-- [ ] pong
-- [ ] tetris-style block game (original name, e.g. "Block Drop"; Tetris is a trademark)
+- [x] breakout (bricks)
+- [x] flappy-style game (original name and art, e.g. "Pearl Bird")
+- [x] pong
+- [x] tetris-style block game (original name, e.g. "Block Drop"; Tetris is a trademark)
 - [ ] carrom
-- [ ] dots-and-boxes
+- [x] dots-and-boxes
 - [x] sliding-puzzle (15 puzzle)
-- [ ] flag-quiz and capital-city-quiz
-- [ ] math-quiz for kids
+- [x] flag-quiz and capital-city-quiz
+- [x] math-quiz for kids
 - [ ] typing-game
-- [ ] simon-says memory
+- [x] simon-says memory
 - [ ] 2048 variants (3x3, 5x5) as options inside 2048-game
 
 ## Templates (type "template": render a live preview + edit fields + Download as Word (.doc via HTML blob) + Print / Save as PDF)
-- [ ] cv-resume-template-fresher
-- [ ] cv-resume-template-experienced
-- [ ] cover-letter-template
-- [ ] job-application-letter-bangla (চাকরির আবেদনপত্র)
-- [ ] leave-application (ছুটির দরখাস্ত, school and office; Bangla + English)
-- [ ] resignation-letter
-- [ ] experience-certificate
-- [ ] visa-cover-letter (tourist)
-- [ ] no-objection-certificate-noc (employer, for visa)
+- [x] cv-resume-template-fresher
+- [x] cv-resume-template-experienced
+- [x] cover-letter-template
+- [x] job-application-letter-bangla (চাকরির আবেদনপত্র)
+- [x] leave-application (ছুটির দরখাস্ত, school and office; Bangla + English)
+- [x] resignation-letter
+- [x] experience-certificate
+- [x] visa-cover-letter (tourist)
+- [x] no-objection-certificate-noc (employer, for visa)
 - [ ] sponsorship-letter-for-visa
-- [ ] invitation-letter-for-visa
+- [x] invitation-letter-for-visa
 - [ ] travel-itinerary-template
-- [ ] invoice-template (with live totals)
+- [x] invoice-template (with live totals)
 - [ ] quotation-template
-- [ ] money-receipt-template (Bangla + English)
+- [x] money-receipt-template (Bangla + English)
 - [ ] house-rent-agreement-bangladesh (sample only; "not legal advice; consult a lawyer")
 - [ ] meeting-minutes-template
 - [ ] business-plan-outline

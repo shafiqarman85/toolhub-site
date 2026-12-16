@@ -12,7 +12,7 @@
     image: ['#fdba74', '#ea580c', 'tilt'], dev: ['#5eead4', '#0f766e', 'float'], pdf: ['#fca5a5', '#dc2626', 'stack'],
     daily: ['#fde68a', '#d97706', 'swing'], software: ['#67e8f9', '#0e7490', 'spin'], puzzle: ['#f9a8d4', '#db2777', 'bounce'],
     classic: ['#fde047', '#ca8a04', 'bounce'], board: ['#a5b4fc', '#4338ca', 'bounce'], template: ['#93c5fd', '#1e40af', 'stack'],
-    data: ['#86efac', '#15803d', 'float'], game: ['#f9a8d4', '#be185d', 'bounce']
+    data: ['#86efac', '#15803d', 'float'], career: ['#93c5fd', '#1e40af', 'stack'], visa: ['#5eead4', '#0f766e', 'swing'], business: ['#fde68a', '#b45309', 'press'], letters: ['#c4b5fd', '#5b21b6', 'stack'], quiz: ['#fdba74', '#c2410c', 'bounce'], game: ['#f9a8d4', '#be185d', 'bounce']
   };
   var me = document.currentScript && document.currentScript.src;
   var BASE = (window.KP_BASE) || (me ? me.replace(/assets\/kp-site\.js.*$/, '') : '');
