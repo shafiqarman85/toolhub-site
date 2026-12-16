@@ -3,7 +3,7 @@
  "site_links": {
   "whatsapp": ""
  },
- "release": "53d9437b51ceada3b250464b8046e0f3b8e5fb40",
+ "release": "15b1ad760fd7ec6ae5d6f7b0c7613381afc3f47b",
  "categories": {
   "text": "Text & Writing",
   "calc": "Calculators",
@@ -20,7 +20,8 @@
   "visa": "Visa & Travel Letters",
   "business": "Invoices & Receipts",
   "letters": "Applications & Letters",
-  "quiz": "Quiz & Learning Games"
+  "quiz": "Quiz & Learning Games",
+  "data": "Open Data"
  },
  "items": [
   {
@@ -2541,6 +2542,366 @@
     ]
    ],
    "v": "ba846cb71e"
+  },
+  {
+   "type": "tool",
+   "slug": "crop-image",
+   "title": "Crop Image",
+   "seo_title": "Crop Image Online Free – Square, 16:9, Story & Passport",
+   "meta": "Crop any photo online for free. Drag to select, pick a ratio like square, 16:9, 9:16 Story or passport size, and download JPG, PNG or WebP. No upload needed.",
+   "short": "Cut out the part of a photo you want, at any ratio.",
+   "category": "image",
+   "icon": "✂️",
+   "keywords": "crop image online crop photo square crop picture 16:9 crop instagram crop passport photo",
+   "libs": [
+    "@self/assets/kp-img.js"
+   ],
+   "css": true,
+   "faq": [
+    [
+     "Is my picture uploaded?",
+     "No. The image is opened and changed inside your browser with the canvas feature. Nothing is sent to a server."
+    ],
+    [
+     "Does cropping lower the quality?",
+     "No. The cropped part keeps the original pixels. Choose PNG for no compression at all."
+    ]
+   ],
+   "v": "11aa3bac08"
+  },
+  {
+   "type": "tool",
+   "slug": "meme-generator",
+   "title": "Meme Generator",
+   "seo_title": "Meme Generator – Add Top & Bottom Text to Your Photo",
+   "meta": "Make a meme from your own photo in seconds. Add classic top and bottom text with outline, pick font, colour and size, then download PNG or JPG. No watermark.",
+   "short": "Add bold top and bottom text to your own picture.",
+   "category": "image",
+   "icon": "😂",
+   "keywords": "meme generator meme maker add text to photo caption image make a meme online free",
+   "libs": [
+    "@self/assets/kp-img.js"
+   ],
+   "faq": [
+    [
+     "Is my picture uploaded?",
+     "No. The image is opened and changed inside your browser with the canvas feature. Nothing is sent to a server."
+    ],
+    [
+     "Can I write in Bangla?",
+     "Yes. Choose the Bangla font option. How it looks depends on the Bangla fonts installed on your device."
+    ]
+   ],
+   "v": "57dc549680"
+  },
+  {
+   "type": "tool",
+   "slug": "favicon-generator",
+   "title": "Favicon Generator",
+   "seo_title": "Favicon Generator – Make favicon.ico & PNG Icons Free",
+   "meta": "Create a favicon from text, an emoji or your logo. Download favicon.ico, Apple touch icon and 192/512 PNG app icons plus the HTML code. Free and private.",
+   "short": "Make favicon.ico and app icons from a letter or logo.",
+   "category": "image",
+   "icon": "⭐",
+   "keywords": "favicon generator favicon ico maker create favicon from text emoji logo apple touch icon",
+   "libs": [
+    "@self/assets/kp-img.js"
+   ],
+   "faq": [
+    [
+     "Is my picture uploaded?",
+     "No. The image is opened and changed inside your browser with the canvas feature. Nothing is sent to a server."
+    ],
+    [
+     "Why does my old favicon still show?",
+     "Browsers keep favicons for a long time. Clear the cache or open the site in a private window to see the new one."
+    ]
+   ],
+   "v": "b02d4bd9f7"
+  },
+  {
+   "type": "tool",
+   "slug": "markdown-to-html",
+   "title": "Markdown to HTML Converter",
+   "seo_title": "Markdown to HTML Converter – Live Preview, Copy or Download",
+   "meta": "Convert Markdown to clean HTML online with a live preview. Supports GitHub-style tables, lists, links and code. Copy the HTML or download an .html file. Free.",
+   "short": "Turn Markdown into HTML with a live preview.",
+   "category": "dev",
+   "icon": "Ⓜ️",
+   "keywords": "markdown to html converter md to html online markdown preview markdown editor",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"
+   ],
+   "faq": [
+    [
+     "Is my text saved?",
+     "Your Markdown is kept only in this browser so you do not lose it when you reload. It is never uploaded."
+    ],
+    [
+     "Does it support tables?",
+     "Yes. Keep \"GitHub-style\" ticked to convert pipe tables and task lists."
+    ]
+   ],
+   "v": "213b60c9da"
+  },
+  {
+   "type": "tool",
+   "slug": "meta-tag-generator",
+   "title": "Meta Tag Generator",
+   "seo_title": "Meta Tag Generator – SEO, Open Graph & Twitter Card Tags",
+   "meta": "Generate SEO meta tags, Open Graph and X/Twitter card tags for any page. See a Google preview with length warnings and copy the ready HTML. Free, no sign-up.",
+   "short": "Make SEO, Open Graph and Twitter meta tags.",
+   "category": "dev",
+   "icon": "🏷️",
+   "keywords": "meta tag generator seo meta tags open graph generator twitter card generator meta description",
+   "faq": [
+    [
+     "Do meta keywords help SEO?",
+     "Google ignores the keywords tag, so it is optional. Title and description matter much more."
+    ],
+    [
+     "I use WordPress – do I need this?",
+     "SEO plugins such as Yoast or Rank Math add these tags for you. This tool is handy for hand-made pages and for checking lengths."
+    ]
+   ],
+   "v": "76b31bb7a9"
+  },
+  {
+   "type": "tool",
+   "slug": "voice-recorder",
+   "title": "Online Voice Recorder",
+   "seo_title": "Online Voice Recorder – Record Audio Free in Your Browser",
+   "meta": "Record your voice online with your microphone. Pause and resume, see the sound level, play it back and download the recording. Free, private, no sign-up.",
+   "short": "Record audio from your microphone and download it.",
+   "category": "daily",
+   "icon": "🎙️",
+   "keywords": "online voice recorder record audio online microphone recorder free voice memo",
+   "faq": [
+    [
+     "Is my recording uploaded?",
+     "No. The audio is recorded and kept in your browser. Recordings disappear when you close the page unless you download them."
+    ],
+    [
+     "Why can't it hear me?",
+     "Check that the browser has permission to use the microphone (the icon in the address bar) and that the right microphone is selected in your device settings."
+    ]
+   ],
+   "v": "53dd19e646"
+  },
+  {
+   "type": "tool",
+   "slug": "calorie-calculator",
+   "title": "Calorie Calculator",
+   "seo_title": "Calorie Calculator – Daily Calories to Lose, Keep or Gain",
+   "meta": "Work out how many calories you need a day to lose, keep or gain weight. Uses the Mifflin-St Jeor BMR equation and your activity level. Metric or US units.",
+   "short": "Find your daily calories (BMR and TDEE).",
+   "category": "calc",
+   "icon": "🍎",
+   "keywords": "calorie calculator tdee calculator bmr calculator calories to lose weight daily calorie needs",
+   "faq": [
+    [
+     "Which activity level should I pick?",
+     "Be honest and choose the lower one if unsure. Most office workers who exercise a few times a week are \"Light\" or \"Moderate\"."
+    ],
+    [
+     "Is my data saved?",
+     "No. Everything is worked out in your browser and nothing is stored or sent."
+    ]
+   ],
+   "v": "5a9593d8db"
+  },
+  {
+   "type": "tool",
+   "slug": "pregnancy-due-date-calculator",
+   "title": "Pregnancy Due Date Calculator",
+   "seo_title": "Pregnancy Due Date Calculator – Weeks, Trimester & Dates",
+   "meta": "Estimate your baby's due date from your last period, conception date or IVF transfer. See how many weeks pregnant you are, your trimester and key milestones.",
+   "short": "Estimate your due date and how many weeks along you are.",
+   "category": "calc",
+   "icon": "🤰",
+   "keywords": "pregnancy due date calculator due date calculator how many weeks pregnant am i edd calculator ivf due date",
+   "faq": [
+    [
+     "How accurate is the due date?",
+     "Only a small share of babies are born on the exact date; most arrive between 37 and 42 weeks."
+    ],
+    [
+     "Is my information saved?",
+     "No. The calculation runs in your browser and nothing is stored or sent."
+    ]
+   ],
+   "v": "e83fc1661e"
+  },
+  {
+   "type": "tool",
+   "slug": "hijri-date-converter",
+   "title": "Hijri Date Converter",
+   "seo_title": "Hijri Date Converter – Islamic Calendar to English Date",
+   "meta": "Convert English dates to Hijri (Islamic) dates and back, in English and Bangla. See today's Hijri date and upcoming Ramadan and Eid dates. Free and private.",
+   "short": "Convert between Hijri (Islamic) and English dates.",
+   "category": "convert",
+   "icon": "🌙",
+   "keywords": "hijri date converter islamic date today hijri to gregorian arabic date today আজকের হিজরি তারিখ ramadan 2027 date",
+   "faq": [
+    [
+     "Why can my local date differ?",
+     "Many countries start each month by local moon sighting, so the date can differ from Umm al-Qura by a day or two. Always follow your local religious authority or scholar for Ramadan and Eid."
+    ],
+    [
+     "Which years work?",
+     "From 1343 to 1500 AH (about 1924 to 2077)."
+    ]
+   ],
+   "v": "0f23279fe9"
+  },
+  {
+   "type": "game",
+   "slug": "word-guess",
+   "title": "Word Guess (5 Letters)",
+   "seo_title": "Word Guess Game – Find the 5-Letter Word in 6 Tries",
+   "meta": "Guess the hidden five-letter word in six tries. Coloured tiles show right letters in the right place. Daily puzzle plus unlimited mode. Free word game.",
+   "short": "Find the hidden 5-letter word in six guesses.",
+   "category": "puzzle",
+   "icon": "🔠",
+   "keywords": "word guess game 5 letter word game daily word puzzle guess the word unlimited word game",
+   "css": true,
+   "faq": [
+    [
+     "Is there a new daily puzzle?",
+     "Yes. Everyone gets the same daily word, and it changes at midnight on your device. Unlimited mode gives a new random word every time."
+    ],
+    [
+     "Do I need an account?",
+     "No. Your streak and stats are saved only in this browser."
+    ]
+   ],
+   "v": "eeec52c850"
+  },
+  {
+   "type": "game",
+   "slug": "checkers",
+   "title": "Checkers (Draughts)",
+   "seo_title": "Checkers Online Free – Play Draughts vs Computer or a Friend",
+   "meta": "Play checkers (draughts) online free against the computer at three levels or with a friend on one device. Forced captures, multi-jumps and kings. No download.",
+   "short": "Classic checkers vs the computer or a friend.",
+   "category": "board",
+   "icon": "🔴",
+   "keywords": "checkers online free draughts game play checkers vs computer checkers 2 player",
+   "css": true,
+   "faq": [
+    [
+     "Can I undo a move?",
+     "Yes, press Undo. Against the computer it takes back your move and the computer's reply."
+    ],
+    [
+     "Does it work on phones?",
+     "Yes. Just tap the pieces."
+    ]
+   ],
+   "v": "c493b82d7c"
+  },
+  {
+   "type": "game",
+   "slug": "solitaire",
+   "title": "Klondike Solitaire",
+   "seo_title": "Solitaire Online Free – Classic Klondike, Draw 1 or Draw 3",
+   "meta": "Play classic Klondike solitaire free in your browser. Draw 1 or Draw 3, unlimited undo, hints and auto-finish. Works on phones and computers. No download.",
+   "short": "The classic patience card game, draw 1 or 3.",
+   "category": "classic",
+   "icon": "🃏",
+   "keywords": "solitaire online free klondike solitaire card game patience game play solitaire",
+   "css": true,
+   "faq": [
+    [
+     "Can every game be won?",
+     "No. Most Klondike deals can be solved, but some cannot, even with perfect play."
+    ],
+    [
+     "Is my score saved?",
+     "Your games played and games won are kept only in this browser."
+    ]
+   ],
+   "v": "1dff8e8bb5"
+  },
+  {
+   "type": "template",
+   "slug": "meeting-minutes-template",
+   "title": "Meeting Minutes Template",
+   "seo_title": "Meeting Minutes Template – Free, Download Word or PDF",
+   "meta": "Write clear meeting minutes fast: attendees, agenda, decisions and action items with owners and due dates. Free template, download Word or PDF.",
+   "short": "Minutes with agenda, decisions and action items.",
+   "category": "business",
+   "icon": "🗒️",
+   "keywords": "meeting minutes template minutes of meeting format mom template sample meeting minutes word",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Who should take the minutes?",
+     "Anyone except the chair, so the chair can lead the discussion. Many teams rotate the job."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "421a872132"
+  },
+  {
+   "type": "template",
+   "slug": "quotation-template",
+   "title": "Quotation Template",
+   "seo_title": "Quotation Template – Free Price Quote, Word or PDF",
+   "meta": "Make a professional quotation (price quote) with items, quantities, VAT, discount, validity and terms. Free, fill-in template; download Word or PDF.",
+   "short": "A price quote with items, VAT, validity and terms.",
+   "category": "business",
+   "icon": "💼",
+   "keywords": "quotation template quotation format price quote template sample quotation word pdf",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Can I change the currency?",
+     "Yes. Type any currency, such as BDT, USD, GBP or EUR."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "28dbf47843"
+  },
+  {
+   "type": "data",
+   "slug": "countries-of-the-world",
+   "title": "Countries of the World List",
+   "seo_title": "List of Countries – Capitals, ISO Codes, Currency & Calling Code",
+   "meta": "Searchable list of all countries and territories with capital, region, ISO 3166 codes, calling code, currency, languages and area. Download CSV or JSON free.",
+   "short": "All countries with capitals, codes and currencies.",
+   "category": "data",
+   "icon": "🌍",
+   "keywords": "list of countries countries of the world capitals iso country codes calling codes currency list csv",
+   "faq": [
+    [
+     "How many countries are there?",
+     "There are 193 UN member states. This list also includes observer states and dependent territories, 250 entries in all. Use the \"UN member states only\" filter to narrow it down."
+    ],
+    [
+     "Can I use the data in my project?",
+     "Yes, under the ODbL licence: credit mledoze/countries and share changed data under the same licence."
+    ]
+   ],
+   "v": "991b06318d"
   }
  ]
 }

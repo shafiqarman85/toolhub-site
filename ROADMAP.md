@@ -17,6 +17,10 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 ## Day 1c (done 2026-12-16, live session)
 - [x] 11 templates (assets/kp-tpl.js engine; build/items_b3.py), 10 games (brick-breaker, paddle-ball, whack-a-mole, word-search, color-memory, dots-and-boxes, math-quiz, capital-city-quiz, block-drop, pearl-bird), Windows 11 official guide, 28 more software links (80 total).
 
+## Day 2 (done 2026-12-17, scheduled run)
+- [x] 15 items: crop-image, meme-generator, favicon-generator, markdown-to-html, meta-tag-generator, voice-recorder, calorie-calculator,
+  pregnancy-due-date-calculator, hijri-date-converter, word-guess, checkers, solitaire, meeting-minutes-template, quotation-template, countries-of-the-world (data).
+
 ## Free software directory (tools/free-software-downloads, data in build/software.py)
 - [ ] Add 10 more programs per run when nothing else is left: official site links only, no torrent clients, VPNs, cracks or repacks.
 
@@ -51,8 +55,8 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] savings-goal-calculator
 - [ ] fd-dps-calculator (Bangladesh fixed deposit / DPS)
 - [ ] income-tax-calculator-bangladesh (state the tax year and source; mark as estimate)
-- [ ] calorie-calculator (BMR/TDEE, Mifflin-St Jeor; health disclaimer)
-- [ ] pregnancy-due-date-calculator (health disclaimer)
+- [x] calorie-calculator (BMR/TDEE, Mifflin-St Jeor; health disclaimer) (done 2026-12-17)
+- [x] pregnancy-due-date-calculator (health disclaimer) (done 2026-12-17)
 - [x] sleep-calculator
 - [ ] electricity-bill-calculator-bangladesh (slab rates with source and date)
 - [x] fuel-cost-calculator
@@ -62,7 +66,7 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] unit-converter (length, weight, temperature, area, volume, speed, time, data)
 - [x] time-zone-converter (Intl API)
 - [ ] bangla-calendar-converter (Bangabda; Revised Bangla calendar used in Bangladesh)
-- [ ] hijri-date-converter (Intl islamic-umalqura)
+- [x] hijri-date-converter (Intl islamic-umalqura) (done 2026-12-17)
 - [x] roman-numeral-converter
 - [ ] color-converter (HEX, RGB, HSL) and color-picker-from-image
 - [x] binary-hex-decimal-converter
@@ -71,14 +75,14 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 
 ## Tools – Image & media
 - [ ] background-remover (@imgly/background-removal from jsDelivr, runs in browser)
-- [ ] crop-image
+- [x] crop-image (done 2026-12-17)
 - [ ] image-to-text-ocr (tesseract.js, English + Bangla)
-- [ ] meme-generator (user's own image + text)
+- [x] meme-generator (user's own image + text) (done 2026-12-17)
 - [ ] photo-frame-maker (Eid, birthday, generic frames drawn in canvas)
-- [ ] favicon-generator
+- [x] favicon-generator (done 2026-12-17)
 - [ ] image-to-base64 (covered) / svg-to-png
 - [ ] screen-recorder (MediaRecorder)
-- [ ] voice-recorder
+- [x] voice-recorder (done 2026-12-17)
 - [ ] audio-cutter-ringtone-maker (Web Audio)
 - [ ] video-to-gif or video-to-mp3 (ffmpeg.wasm only if it loads from jsDelivr)
 
@@ -88,10 +92,10 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] hash-generator (SHA-1/256/512 via SubtleCrypto)
 - [x] regex-tester
 - [ ] html-css-js-minifier (simple)
-- [ ] meta-tag-generator
+- [x] meta-tag-generator (done 2026-12-17)
 - [ ] robots-txt-generator
 - [ ] what-is-my-screen-resolution / browser info
-- [ ] markdown-to-html
+- [x] markdown-to-html (done 2026-12-17)
 
 ## Tools – Islamic & daily life
 - [ ] prayer-times (adhan.js from jsDelivr; user location or city; method selection)
@@ -109,11 +113,11 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [ ] ludo (4 players, local + vs computer)
 - [ ] chess (vs computer: write a small engine or use chess.js + simple minimax; no Stockfish files unless loaded from jsDelivr with its GPL licence noted)
 - [x] sudoku (generator + 3 levels)
-- [ ] solitaire (Klondike)
+- [x] solitaire (Klondike) (done 2026-12-17)
 - [x] connect-four
-- [ ] checkers
+- [x] checkers (done 2026-12-17)
 - [x] word-search
-- [ ] word-guess (5-letter, own word list; do not copy the Wordle name or design)
+- [x] word-guess (5-letter, own word list; do not copy the Wordle name or design) (done 2026-12-17)
 - [x] hangman
 - [x] breakout (bricks)
 - [x] flappy-style game (original name and art, e.g. "Pearl Bird")
@@ -142,15 +146,15 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] invitation-letter-for-visa
 - [ ] travel-itinerary-template
 - [x] invoice-template (with live totals)
-- [ ] quotation-template
+- [x] quotation-template (done 2026-12-17)
 - [x] money-receipt-template (Bangla + English)
 - [ ] house-rent-agreement-bangladesh (sample only; "not legal advice; consult a lawyer")
-- [ ] meeting-minutes-template
+- [x] meeting-minutes-template (done 2026-12-17)
 - [ ] business-plan-outline
 - [ ] sample-files-for-testing (links/generators: sample PDF, sample CSV, sample JSON, sample JPG/PNG generated in browser, sample MP3 tone via Web Audio)
 
 ## Data (type "data": searchable sortable table + Download CSV + Download JSON; cite the source and licence on the page)
-- [ ] countries-of-the-world (name, ISO codes, capital, currency, calling code, region; from a public-domain/CC0 dataset such as mledoze/countries (ODbL – credit it) or Unicode CLDR)
+- [x] countries-of-the-world (name, ISO codes, capital, currency, calling code, region; from a public-domain/CC0 dataset such as mledoze/countries (ODbL – credit it) or Unicode CLDR) (done 2026-12-17)
 - [ ] world-currencies (ISO 4217)
 - [ ] country-calling-codes
 - [ ] world-time-zones (IANA)
