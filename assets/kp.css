@@ -216,3 +216,5 @@ body.kp-site{overflow-x:hidden}
 .kp-dab-svg{width:min(92vw,420px);height:auto}
 .kp-quiz-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;width:min(92vw,420px)}.kp-quiz-opts .kp-btn{font-size:1.2rem;padding:16px}.kp-quiz-opts .ok{background:#15803d!important}.kp-quiz-opts .no{background:#b91c1c!important}.kp-quiz-col .kp-btn{font-size:1rem}
 .kp-gcv-tall{width:min(70vw,260px)}.kp-bd{display:flex;gap:12px;align-items:flex-start}.kp-bd small{display:block;color:#eaf6f3;text-align:center}.kp-pad .kp-btn{min-width:54px;font-size:1.2rem;touch-action:manipulation}
+/* Templates need room for form + paper: break out of the theme's narrow column on wide screens. */
+@media (min-width:900px){.kp-app.kp-template{width:min(1180px,94vw);max-width:none;position:relative;left:50%;transform:translateX(-50%)}}
