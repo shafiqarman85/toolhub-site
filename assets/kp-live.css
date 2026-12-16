@@ -21,7 +21,7 @@
 .kp-lv-rings{position:absolute;inset:0;pointer-events:none}.kp-lv-rings svg{position:absolute;left:50%;top:50%;width:min(130vw,1300px);height:min(130vw,1300px);margin:calc(min(130vw,1300px)/-2) 0 0 calc(min(130vw,1300px)/-2);fill:none;stroke:rgba(127,227,212,.12);stroke-width:1.2;stroke-dasharray:4 10}
 .kp-lv-chip{position:absolute;pointer-events:auto;display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none!important;color:#d9e8e4!important;font-size:.78rem;will-change:transform;z-index:1}
 .kp-lv-chip .kp-ico{width:64px;height:64px;font-size:1.9rem;display:flex;align-items:center;justify-content:center}
-.kp-lv-clab{background:rgba(6,20,22,.6);backdrop-filter:blur(6px);padding:3px 9px;border-radius:99px;white-space:nowrap;opacity:0;transform:translateY(-4px);transition:.25s}
+.kp-lv-clab{background:rgba(6,20,22,.85);padding:3px 9px;border-radius:99px;white-space:nowrap;opacity:0;transform:translateY(-4px);transition:.25s}
 .kp-lv-chip:hover .kp-lv-clab{opacity:1;transform:none}.kp-lv-chip:hover .kp-ico{transform:scale(1.15) rotate(-8deg)}
 /* C journey */
 .kp-lv-journey{height:320vh;overflow:visible;overflow-x:clip;background:linear-gradient(180deg,#f5f0e7,#ece4d4)}
@@ -66,7 +66,7 @@
 /* I newsletter */
 .kp-lv-news-letter{padding:clamp(60px,10vw,120px) 20px;background:radial-gradient(60% 80% at 50% 0%,#7fe3d4 0%,#1f9e93 40%,#0c1f22 100%);color:#fff;text-align:center}
 .kp-lv-nlbox{max-width:680px;margin:0 auto}.kp-lv-nlbox h2{font-size:clamp(2.6rem,7vw,5.4rem)!important;color:#fff}.kp-lv-nlbox h2 em{color:#0c1f22}.kp-lv-nlbox p{opacity:.9;font-size:1.1rem}
-.kp-lv-form{margin-top:22px}.kp-lv-frow{display:flex;gap:10px;background:rgba(255,255,255,.14);padding:8px;border-radius:99px;backdrop-filter:blur(10px)}
+.kp-lv-form{margin-top:22px}.kp-lv-frow{display:flex;gap:10px;background:rgba(255,255,255,.16);padding:8px;border-radius:99px}
 .kp-lv-frow input[type=email]{flex:1;min-width:0;border:0;border-radius:99px;padding:14px 20px;font-size:1rem;background:#fff;color:#0c1f22}
 .kp-lv-ok{display:block;margin-top:12px;font-size:.88rem;opacity:.9}.kp-lv-msg{min-height:1.4em;font-weight:600}.kp-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
 .kp-lv-wa{display:inline-block;margin-top:14px}
@@ -75,3 +75,8 @@
 @media (max-width:800px){.kp-lv-journey{height:auto}.kp-lv-stick{position:relative;height:auto;padding:70px 0}.kp-lv-htrack{flex-direction:column;align-items:stretch}.kp-lv-panel{flex:none;height:auto;min-height:300px;transform:none}
   .kp-lv-fan{grid-template-columns:1fr}.kp-lv-deck{height:380px}.kp-lv-paper{width:180px;height:250px}.kp-lv-tile{width:180px;height:130px}.kp-lv-clab{display:none}.kp-lv-chip .kp-ico{width:46px;height:46px;font-size:1.4rem}.kp-lv-frow{flex-direction:column;border-radius:20px}}
 .kp-lv-reduced .kp-lv-track,.kp-lv-reduced .kp-lv-gico,.kp-lv-reduced .kp-lv-neon{animation:none}.kp-lv-reduced .kp-lv-card{opacity:1;transform:none}
+
+/* Performance: pause off-screen loops; skip rendering far-away sections. */
+.kp-lv-off .kp-lv-track,.kp-lv-off .kp-lv-gico,.kp-lv-off .kp-lv-neon{animation-play-state:paused}
+.kp-lv-marquee,.kp-lv-news,.kp-lv-news-letter,.kp-lv-foot,.kp-lv-arcade{content-visibility:auto;contain-intrinsic-size:auto 600px}
+@media (max-width:800px),(pointer:coarse){.kp-lv-gico{animation:none}.kp-lv-neon{animation:none}}

@@ -18,7 +18,10 @@
   var me = document.currentScript && document.currentScript.src;
   var BASE = (window.KP_BASE) || (me ? me.replace(/assets\/kp-site\.js.*$/, '') : '');
   function slugOf(href) { var m = (href || '').replace(/\/+$/, '').split('/'); return m[m.length - 1]; }
+  var visIO = ('IntersectionObserver' in window) ? new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('kp-vis', e.isIntersecting); }); }, { rootMargin: '80px' }) : null;
+  window.KP_VIS = function (el) { if (visIO) visIO.observe(el); else el.classList.add('kp-vis'); };
   function paint(el, cat, i) {
+    if (!el._kpObs) { el._kpObs = 1; window.KP_VIS(el); }
     var k = KINDS[cat] || KINDS.dev;
     el.classList.add('kp-i3d');
     el.style.setProperty('--g1', k[0]); el.style.setProperty('--g2', k[1]);
@@ -48,7 +51,6 @@
     if (!front && document.querySelector('.kp-app, .kp-hub')) {
       var amb = document.createElement('div'); amb.className = 'kp-ambient'; amb.setAttribute('aria-hidden', 'true');
       amb.innerHTML = '<i></i><i></i><i></i><b></b><b></b><b></b><b></b><b></b><b></b>'; body.appendChild(amb); body.classList.add('kp-live-page');
-      if (!reduce) addEventListener('scroll', function () { amb.style.setProperty('--sy', scrollY); }, { passive: true });
     }
     if (fine && !reduce) {
       var glow = document.createElement('div'); glow.className = 'kp-cursor'; body.appendChild(glow); var gx = 0, gy = 0, tx = 0, ty = 0, run = false;
@@ -75,7 +77,7 @@
     }
     icons({});
     if (!BASE || !window.fetch) return;
-    fetch(BASE + 'manifest.json').then(function (r) { return r.json(); }).then(function (m) {
+    (window.KP_MANIFEST_P = window.KP_MANIFEST_P || fetch(BASE + 'manifest.json').then(function (r) { return r.json(); })).then(function (m) {
       var map = {}; (m.items || []).forEach(function (o) { map[o.slug] = o; }); icons(map);
     }).catch(function () {});
   });

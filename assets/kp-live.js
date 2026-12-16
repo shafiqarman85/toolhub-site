@@ -7,13 +7,14 @@
   function h(t, a, kids) { var e = document.createElement(t); if (a) for (var k in a) { if (k === 'class') e.className = a[k]; else if (k === 'text') e.textContent = a[k]; else if (k === 'html') e.innerHTML = a[k]; else if (k === 'style') e.setAttribute('style', a[k]); else e.setAttribute(k, a[k]); } (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); }); return e; }
   var SEC = { tool: 'tools', game: 'games', template: 'templates', data: 'data' };
   function url(o) { return '/' + SEC[o.type] + '/' + o.slug + '/'; }
-  function ico(o, cls) { var k = KIND[o.category] || KIND.dev || ['#5eead4', '#0f766e', 'float']; var s = h('span', { class: 'kp-ico kp-i3d ' + (cls || ''), 'data-k': k[2], style: '--g1:' + k[0] + ';--g2:' + k[1] + ';animation-delay:' + (Math.random() * 3).toFixed(2) + 's', 'aria-hidden': 'true' }); s.appendChild(h('span', { class: 'kp-glyph', text: o.icon || '✨' })); return s; }
+  function ico(o, cls) { var k = KIND[o.category] || KIND.dev || ['#5eead4', '#0f766e', 'float']; var s = h('span', { class: 'kp-ico kp-i3d ' + (cls || ''), 'data-k': k[2], style: '--g1:' + k[0] + ';--g2:' + k[1] + ';animation-delay:' + (Math.random() * 3).toFixed(2) + 's', 'aria-hidden': 'true' }); s.appendChild(h('span', { class: 'kp-glyph', text: o.icon || '✨' })); if (window.KP_VIS) window.KP_VIS(s); else s.classList.add('kp-vis'); return s; }
   var watchers = [];
   function watch(el, fn) { watchers.push({ el: el, fn: fn }); }
   var vy = 0, lastY = scrollY, ticking = false;
   function frame() {
     ticking = false; var vh = innerHeight, y = scrollY; vy = vy * 0.85 + (y - lastY) * 0.15; lastY = y;
-    watchers.forEach(function (w) { var r = w.el.getBoundingClientRect(); if (r.bottom < -200 || r.top > vh + 200) return; w.fn(Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height))), r, vh); });
+    var rs = watchers.map(function (w) { return w.el.getBoundingClientRect(); }); // read all first, then write (no layout thrash)
+    watchers.forEach(function (w, i) { var r = rs[i]; if (r.bottom < -200 || r.top > vh + 200) return; w.fn(Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height))), r, vh); });
     if (Math.abs(vy) > 0.2) req();
   }
   function req() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
@@ -134,8 +135,9 @@
     /* J. Giant footer marquee */
     var ft = h('section', { class: 'kp-lv kp-lv-foot', 'aria-hidden': 'true' }), fl = h('div', { class: 'kp-lv-fline' }); fl.appendChild(h('span', { text: 'KITPEARL ✦ FREE FOREVER ✦ '.repeat(6) })); ft.appendChild(fl); home.appendChild(ft);
     watch(ft, function (p) { fl.firstChild.style.transform = 'translate3d(' + (-p * 35) + '%,0,0)'; });
+    if ('IntersectionObserver' in window) { var offIO = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('kp-lv-off', !e.isIntersecting); }); }); [].forEach.call(home.querySelectorAll('.kp-lv'), function (x) { offIO.observe(x); }); }
     req(); setTimeout(req, 400);
   }
   if (reduce) home.classList.add('kp-lv-reduced');
-  fetch(BASE + 'manifest.json').then(function (r) { return r.json(); }).then(build).catch(function (e) { if (window.console) console.warn('KitPearl live sections:', e); });
+  (window.KP_MANIFEST_P || fetch(BASE + 'manifest.json').then(function (r) { return r.json(); })).then(build).catch(function (e) { if (window.console) console.warn('KitPearl live sections:', e); });
 })();

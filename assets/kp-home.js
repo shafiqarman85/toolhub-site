@@ -10,12 +10,15 @@
   var THREE_URL = window.KP_THREE_URL || 'https://cdn.jsdelivr.net/npm/three@0.187.0/+esm';
   import(THREE_URL).then(start).catch(function (e) { if (window.console) console.warn('KitPearl 3D off:', e); fallback(); });
 
+  // Device tier: phones, small CPUs and low memory get a lighter scene at 30 fps.
+  var dpr = window.devicePixelRatio || 1, coarse = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+  var LOW = coarse || (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4 || innerWidth < 800;
   function start(THREE) {
-    var renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+    var renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: !LOW && dpr < 1.5, alpha: true, powerPreference: LOW ? 'low-power' : 'high-performance' });
+    renderer.setPixelRatio(LOW ? 1 : Math.min(dpr, 1.25));
     renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
     renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+    renderer.shadowMap.enabled = false;
 
     var scene = new THREE.Scene();
     var camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
@@ -31,25 +34,24 @@
     var pmrem = new THREE.PMREMGenerator(renderer);
     scene.environment = pmrem.fromScene(envScene, 0.04).texture;
 
-    var key = new THREE.DirectionalLight(0xfff2dc, 2.2); key.position.set(-3, 6, 4); key.castShadow = true;
-    key.shadow.mapSize.set(1024, 1024); key.shadow.camera.near = 1; key.shadow.camera.far = 20; key.shadow.radius = 6;
+    var key = new THREE.DirectionalLight(0xfff2dc, 2.2); key.position.set(-3, 6, 4); 
     scene.add(key, new THREE.AmbientLight(0x6fb3aa, 0.35));
     var rim = new THREE.PointLight(0x7fe3d4, 30, 12); rim.position.set(3, 1.5, -2); scene.add(rim);
 
     // Pedestal.
     var pedMat = new THREE.MeshStandardMaterial({ color: 0xece5d8, roughness: 0.55, metalness: 0 });
-    var ped = new THREE.Mesh(new THREE.CylinderGeometry(1.15, 1.15, 2.6, 96), pedMat);
+    var ped = new THREE.Mesh(new THREE.CylinderGeometry(1.15, 1.15, 2.6, LOW ? 40 : 64), pedMat);
     ped.position.y = -2.05; ped.receiveShadow = true; ped.castShadow = true; scene.add(ped);
-    var lip = new THREE.Mesh(new THREE.TorusGeometry(1.15, 0.03, 16, 120), new THREE.MeshStandardMaterial({ color: 0xd8b16a, metalness: 1, roughness: 0.25 }));
+    var lip = new THREE.Mesh(new THREE.TorusGeometry(1.15, 0.03, 8, LOW ? 48 : 80), new THREE.MeshStandardMaterial({ color: 0xd8b16a, metalness: 1, roughness: 0.25 }));
     lip.rotation.x = Math.PI / 2; lip.position.y = -0.75; scene.add(lip);
 
     // The pearl.
-    var pearlMat = new THREE.MeshPhysicalMaterial({
+    var pearlMat = LOW ? new THREE.MeshPhysicalMaterial({ color: 0xf3ece0, roughness: 0.15, metalness: 0.1, clearcoat: 1, clearcoatRoughness: 0.1 }) : new THREE.MeshPhysicalMaterial({
       color: 0xf3ece0, roughness: 0.12, metalness: 0.1, clearcoat: 1, clearcoatRoughness: 0.08,
       sheen: 1, sheenColor: new THREE.Color(0xb8f0e6), sheenRoughness: 0.25,
       iridescence: 1, iridescenceIOR: 1.9, iridescenceThicknessMinimum: 180, iridescenceThicknessMaximum: 520
     });
-    var pearl = new THREE.Mesh(new THREE.SphereGeometry(0.78, 128, 128), pearlMat);
+    var pearl = new THREE.Mesh(new THREE.SphereGeometry(0.78, LOW ? 40 : 64, LOW ? 28 : 48), pearlMat);
     pearl.castShadow = true; pearl.position.y = 0.35; scene.add(pearl);
 
     // Orbiting tool chips: rounded tiles with emoji faces drawn on a canvas.
@@ -59,7 +61,7 @@
       s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r); s.lineTo(x + w, y + h - r);
       s.quadraticCurveTo(x + w, y + h, x + w - r, y + h); s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r);
       s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y);
-      var g = new THREE.ExtrudeGeometry(s, { depth: d, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.04, bevelSegments: 6, curveSegments: 10 });
+      var g = new THREE.ExtrudeGeometry(s, { depth: d, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.04, bevelSegments: LOW ? 2 : 3, curveSegments: LOW ? 4 : 6 });
       g.center(); return g;
     }
     function face(emoji) {
@@ -69,7 +71,7 @@
       var t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
     }
     var chipGeo = roundedBox(0.62, 0.62, 0.12, 0.16);
-    var chipMat = new THREE.MeshPhysicalMaterial({ color: 0x0f3b3f, roughness: 0.35, metalness: 0.2, clearcoat: 1, clearcoatRoughness: 0.2 });
+    var chipMat = new THREE.MeshStandardMaterial({ color: 0x0f3b3f, roughness: 0.3, metalness: 0.25 });
     var faceGeo = new THREE.PlaneGeometry(0.44, 0.44);
     var chips = icons.map(function (e, i) {
       var g = new THREE.Group(), body = new THREE.Mesh(chipGeo, chipMat);
@@ -81,12 +83,15 @@
     });
 
     // Floor shadow catcher.
-    var floor = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.ShadowMaterial({ opacity: 0.28 }));
-    floor.rotation.x = -Math.PI / 2; floor.position.y = -3.35; floor.receiveShadow = true; scene.add(floor);
+    var sc = document.createElement('canvas'); sc.width = sc.height = 128; var sx = sc.getContext('2d'), gr = sx.createRadialGradient(64, 64, 0, 64, 64, 64);
+    gr.addColorStop(0, 'rgba(0,0,0,0.45)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); sx.fillStyle = gr; sx.fillRect(0, 0, 128, 128);
+    var floor = new THREE.Mesh(new THREE.PlaneGeometry(5, 5), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false }));
+    floor.rotation.x = -Math.PI / 2; floor.position.y = -3.34; scene.add(floor);
 
     var mouse = { x: 0, y: 0, tx: 0, ty: 0 }, scrollK = 0, visible = true, t0 = performance.now();
     window.addEventListener('pointermove', function (e) { mouse.tx = e.clientX / innerWidth - 0.5; mouse.ty = e.clientY / innerHeight - 0.5; }, { passive: true });
-    window.addEventListener('scroll', function () { var r = hero.getBoundingClientRect(); scrollK = Math.min(1, Math.max(0, -r.top / r.height)); }, { passive: true });
+    window.addEventListener('scroll', function () { if (!visible) return; var r = hero.getBoundingClientRect(); scrollK = Math.min(1, Math.max(0, -r.top / r.height)); }, { passive: true });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden && visible) loop(); });
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; if (visible) loop(); }).observe(hero);
 
     function size() {
@@ -99,9 +104,10 @@
     }
     size(); window.addEventListener('resize', size);
 
-    var running = false;
+    var running = false, lastF = 0, minDt = LOW ? 32 : 0;
     function frame(now) {
-      if (!visible) { running = false; return; }
+      if (!visible || document.hidden) { running = false; return; }
+      if (minDt && now - lastF < minDt) { requestAnimationFrame(frame); return; } lastF = now;
       var t = (now - t0) / 1000;
       mouse.x += (mouse.tx - mouse.x) * 0.05; mouse.y += (mouse.ty - mouse.y) * 0.05;
       var bob = reduce ? 0 : Math.sin(t * 1.1) * 0.12;
