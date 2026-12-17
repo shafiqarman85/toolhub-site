@@ -12,7 +12,7 @@ tests them, releases them, and ticks them here as `[x]` with the date.
   7 calculators, roman/colour/base/csv/time-zone converters, 7 daily tools, sudoku, four-in-a-row (connect-four), sliding-puzzle, hangman,
   free-software-downloads directory (build/software.py). Animated 3D icons, OG image, plugin 1.2 (breadcrumbs, ItemList, llms.txt, IndexNow).
 - Notes: unit-converter was done as separate pages; connect-four is called "Four in a Row" (Connect Four is a trademark).
-- [ ] color-picker-from-image (still open)
+- [x] color-picker-from-image (still open) (done 2026-12-17)
 
 ## Day 1c (done 2026-12-16, live session)
 - [x] 11 templates (assets/kp-tpl.js engine; build/items_b3.py), 10 games (brick-breaker, paddle-ball, whack-a-mole, word-search, color-memory, dots-and-boxes, math-quiz, capital-city-quiz, block-drop, pearl-bird), Windows 11 official guide, 28 more software links (80 total).
@@ -20,6 +20,11 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 ## Day 2 (done 2026-12-17, scheduled run)
 - [x] 15 items: crop-image, meme-generator, favicon-generator, markdown-to-html, meta-tag-generator, voice-recorder, calorie-calculator,
   pregnancy-due-date-calculator, hijri-date-converter, word-guess, checkers, solitaire, meeting-minutes-template, quotation-template, countries-of-the-world (data).
+
+## Day 3 (done 2026-12-17, scheduled run)
+- [x] 15 items: color-picker-from-image, svg-to-png, shoe-size-converter, robots-txt-generator, html-css-js-minifier, what-is-my-screen-resolution,
+  grade-percentage-to-cgpa, typing-game (Word Rain), chess (own engine, 4 levels), travel-itinerary-template, business-plan-outline,
+  sponsorship-letter-for-visa, periodic-table, country-calling-codes, world-currencies (data). build/items_b5.py.
 
 ## Free software directory (tools/free-software-downloads, data in build/software.py)
 - [ ] Add 10 more programs per run when nothing else is left: official site links only, no torrent clients, VPNs, cracks or repacks.
@@ -60,7 +65,7 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] sleep-calculator
 - [ ] electricity-bill-calculator-bangladesh (slab rates with source and date)
 - [x] fuel-cost-calculator
-- [ ] grade-percentage-to-cgpa
+- [x] grade-percentage-to-cgpa (done 2026-12-17)
 
 ## Tools – Converters
 - [x] unit-converter (length, weight, temperature, area, volume, speed, time, data)
@@ -68,9 +73,9 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [ ] bangla-calendar-converter (Bangabda; Revised Bangla calendar used in Bangladesh)
 - [x] hijri-date-converter (Intl islamic-umalqura) (done 2026-12-17)
 - [x] roman-numeral-converter
-- [ ] color-converter (HEX, RGB, HSL) and color-picker-from-image
+- [x] color-converter (HEX, RGB, HSL) and color-picker-from-image (done 2026-12-17)
 - [x] binary-hex-decimal-converter
-- [ ] shoe-size-converter (US/UK/EU)
+- [x] shoe-size-converter (US/UK/EU) (done 2026-12-17)
 - [x] csv-to-json and json-to-csv
 
 ## Tools – Image & media
@@ -80,7 +85,7 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] meme-generator (user's own image + text) (done 2026-12-17)
 - [ ] photo-frame-maker (Eid, birthday, generic frames drawn in canvas)
 - [x] favicon-generator (done 2026-12-17)
-- [ ] image-to-base64 (covered) / svg-to-png
+- [x] image-to-base64 (covered) / svg-to-png (done 2026-12-17)
 - [ ] screen-recorder (MediaRecorder)
 - [x] voice-recorder (done 2026-12-17)
 - [ ] audio-cutter-ringtone-maker (Web Audio)
@@ -91,10 +96,10 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] uuid-generator
 - [x] hash-generator (SHA-1/256/512 via SubtleCrypto)
 - [x] regex-tester
-- [ ] html-css-js-minifier (simple)
+- [x] html-css-js-minifier (simple) (done 2026-12-17)
 - [x] meta-tag-generator (done 2026-12-17)
-- [ ] robots-txt-generator
-- [ ] what-is-my-screen-resolution / browser info
+- [x] robots-txt-generator (done 2026-12-17)
+- [x] what-is-my-screen-resolution / browser info (done 2026-12-17)
 - [x] markdown-to-html (done 2026-12-17)
 
 ## Tools – Islamic & daily life
@@ -111,7 +116,7 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 
 ## Games (all original code; no copyrighted characters, names or art)
 - [ ] ludo (4 players, local + vs computer)
-- [ ] chess (vs computer: write a small engine or use chess.js + simple minimax; no Stockfish files unless loaded from jsDelivr with its GPL licence noted)
+- [x] chess (vs computer: write a small engine or use chess.js + simple minimax; no Stockfish files unless loaded from jsDelivr with its GPL licence noted) (done 2026-12-17)
 - [x] sudoku (generator + 3 levels)
 - [x] solitaire (Klondike) (done 2026-12-17)
 - [x] connect-four
@@ -128,7 +133,7 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] sliding-puzzle (15 puzzle)
 - [x] flag-quiz and capital-city-quiz
 - [x] math-quiz for kids
-- [ ] typing-game
+- [x] typing-game (done 2026-12-17)
 - [x] simon-says memory
 - [ ] 2048 variants (3x3, 5x5) as options inside 2048-game
 
@@ -142,27 +147,27 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] experience-certificate
 - [x] visa-cover-letter (tourist)
 - [x] no-objection-certificate-noc (employer, for visa)
-- [ ] sponsorship-letter-for-visa
+- [x] sponsorship-letter-for-visa (done 2026-12-17)
 - [x] invitation-letter-for-visa
-- [ ] travel-itinerary-template
+- [x] travel-itinerary-template (done 2026-12-17)
 - [x] invoice-template (with live totals)
 - [x] quotation-template (done 2026-12-17)
 - [x] money-receipt-template (Bangla + English)
 - [ ] house-rent-agreement-bangladesh (sample only; "not legal advice; consult a lawyer")
 - [x] meeting-minutes-template (done 2026-12-17)
-- [ ] business-plan-outline
+- [x] business-plan-outline (done 2026-12-17)
 - [ ] sample-files-for-testing (links/generators: sample PDF, sample CSV, sample JSON, sample JPG/PNG generated in browser, sample MP3 tone via Web Audio)
 
 ## Data (type "data": searchable sortable table + Download CSV + Download JSON; cite the source and licence on the page)
 - [x] countries-of-the-world (name, ISO codes, capital, currency, calling code, region; from a public-domain/CC0 dataset such as mledoze/countries (ODbL – credit it) or Unicode CLDR) (done 2026-12-17)
-- [ ] world-currencies (ISO 4217)
-- [ ] country-calling-codes
+- [x] world-currencies (ISO 4217) (done 2026-12-17)
+- [x] country-calling-codes (done 2026-12-17)
 - [ ] world-time-zones (IANA)
 - [ ] bangladesh-divisions-districts-upazilas (open data, e.g. nuhil/bangladesh-geocode, credit licence)
 - [ ] bangladesh-public-holidays-2027 (from the official government gazette; cite it)
 - [ ] airports-of-the-world (OurAirports, public domain)
 - [ ] world-universities (Hipo university-domains-list, MIT)
-- [ ] periodic-table (public data)
+- [x] periodic-table (public data) (done 2026-12-17)
 - [ ] emoji-list (Unicode)
 - [ ] baby-names-with-meanings (Bangla and Arabic; write your own entries)
 - [ ] driving-side-and-plug-types-by-country
