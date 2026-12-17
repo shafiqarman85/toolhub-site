@@ -26,6 +26,25 @@ tests them, releases them, and ticks them here as `[x]` with the date.
   grade-percentage-to-cgpa, typing-game (Word Rain), chess (own engine, 4 levels), travel-itinerary-template, business-plan-outline,
   sponsorship-letter-for-visa, periodic-table, country-calling-codes, world-currencies (data). build/items_b5.py.
 
+## Day 4 (done 2026-12-18, scheduled run)
+- [x] 15 items: pdf-to-images (pdf.js 3.11.174 legacy build), sign-pdf, screen-recorder, audio-cutter-ringtone-maker, photo-frame-maker,
+  bangla-calendar-converter, qibla-direction, prayer-times (adhan 4.4.3), sample-files-for-testing, ludo, house-rent-agreement-bangladesh,
+  world-time-zones, emoji-list, airports-of-the-world (OurAirports), baby-names-with-meanings (data). build/items_b6.py.
+
+## More ideas (added 2026-12-18)
+- [ ] pdf-to-text (pdf.js text extraction, copy or .txt)
+- [ ] reorder-pdf-pages (drag page thumbnails, pdf-lib)
+- [ ] vat-calculator-bangladesh (add/remove VAT; rates with source and date; estimate note)
+- [ ] mortgage-calculator (amortisation table, US/UK wording)
+- [ ] image-to-base64 (data URI, CSS background snippet)
+- [ ] snakes-and-ladders (traditional game, original art, vs computer)
+- [ ] sea-battle (original naval guessing game vs computer)
+- [ ] tile-match (original mahjong-style matching puzzle; own tile art)
+- [ ] salary-certificate-template
+- [ ] house-rent-receipt-template
+- [ ] us-states-and-capitals (public-domain facts; name source)
+- [ ] bangladesh-national-days (dates from official government sources; cite them)
+
 ## Free software directory (tools/free-software-downloads, data in build/software.py)
 - [ ] Add 10 more programs per run when nothing else is left: official site links only, no torrent clients, VPNs, cracks or repacks.
 
@@ -37,8 +56,8 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] add-page-numbers-to-pdf
 - [x] watermark-pdf
 - [x] remove-pdf-pages
-- [ ] pdf-to-images (pdf.js: https://cdn.jsdelivr.net/npm/pdfjs-dist@4.0.379/build/pdf.min.mjs or legacy build)
-- [ ] sign-pdf (draw signature, place on page)
+- [x] pdf-to-images (pdf.js: https://cdn.jsdelivr.net/npm/pdfjs-dist@4.0.379/build/pdf.min.mjs or legacy build) (done 2026-12-18)
+- [x] sign-pdf (draw signature, place on page) (done 2026-12-18)
 
 ## Tools – Text & Bangla
 - [ ] bijoy-to-unicode-converter (and unicode to bijoy; full SutonnyMJ mapping)
@@ -46,7 +65,7 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] text-compare (diff two texts)
 - [x] find-and-replace-text
 - [x] text-to-speech (Web Speech API)
-- [ ] speech-to-text (Web Speech API, where supported)
+- [ ] speech-to-text (Web Speech API, where supported) – on hold: Chrome sends the audio to Google for recognition, which conflicts with the no-upload rule; build only with on-device recognition and say so on the page
 - [x] fancy-text-generator (Unicode styles for Instagram bios)
 - [x] slug-generator
 - [x] reverse-text / text repeater
@@ -70,7 +89,7 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 ## Tools – Converters
 - [x] unit-converter (length, weight, temperature, area, volume, speed, time, data)
 - [x] time-zone-converter (Intl API)
-- [ ] bangla-calendar-converter (Bangabda; Revised Bangla calendar used in Bangladesh)
+- [x] bangla-calendar-converter (Bangabda; Revised Bangla calendar used in Bangladesh) (done 2026-12-18)
 - [x] hijri-date-converter (Intl islamic-umalqura) (done 2026-12-17)
 - [x] roman-numeral-converter
 - [x] color-converter (HEX, RGB, HSL) and color-picker-from-image (done 2026-12-17)
@@ -83,12 +102,12 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] crop-image (done 2026-12-17)
 - [ ] image-to-text-ocr (tesseract.js, English + Bangla)
 - [x] meme-generator (user's own image + text) (done 2026-12-17)
-- [ ] photo-frame-maker (Eid, birthday, generic frames drawn in canvas)
+- [x] photo-frame-maker (Eid, birthday, generic frames drawn in canvas) (done 2026-12-18)
 - [x] favicon-generator (done 2026-12-17)
 - [x] image-to-base64 (covered) / svg-to-png (done 2026-12-17)
-- [ ] screen-recorder (MediaRecorder)
+- [x] screen-recorder (MediaRecorder) (done 2026-12-18)
 - [x] voice-recorder (done 2026-12-17)
-- [ ] audio-cutter-ringtone-maker (Web Audio)
+- [x] audio-cutter-ringtone-maker (Web Audio) (done 2026-12-18)
 - [ ] video-to-gif or video-to-mp3 (ffmpeg.wasm only if it loads from jsDelivr)
 
 ## Tools – Developer, web, security
@@ -103,8 +122,8 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] markdown-to-html (done 2026-12-17)
 
 ## Tools – Islamic & daily life
-- [ ] prayer-times (adhan.js from jsDelivr; user location or city; method selection)
-- [ ] qibla-direction (calculation from coordinates; compass where supported)
+- [x] prayer-times (adhan.js from jsDelivr; user location or city; method selection) (done 2026-12-18)
+- [x] qibla-direction (calculation from coordinates; compass where supported) (done 2026-12-18)
 - [x] tasbih-counter
 - [ ] faraid-inheritance-calculator (clear disclaimer; consult a scholar)
 - [x] random-name-picker / spin-the-wheel
@@ -115,7 +134,7 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] online-notepad (saved in browser)
 
 ## Games (all original code; no copyrighted characters, names or art)
-- [ ] ludo (4 players, local + vs computer)
+- [x] ludo (4 players, local + vs computer) (done 2026-12-18)
 - [x] chess (vs computer: write a small engine or use chess.js + simple minimax; no Stockfish files unless loaded from jsDelivr with its GPL licence noted) (done 2026-12-17)
 - [x] sudoku (generator + 3 levels)
 - [x] solitaire (Klondike) (done 2026-12-17)
@@ -153,23 +172,23 @@ tests them, releases them, and ticks them here as `[x]` with the date.
 - [x] invoice-template (with live totals)
 - [x] quotation-template (done 2026-12-17)
 - [x] money-receipt-template (Bangla + English)
-- [ ] house-rent-agreement-bangladesh (sample only; "not legal advice; consult a lawyer")
+- [x] house-rent-agreement-bangladesh (sample only; "not legal advice; consult a lawyer") (done 2026-12-18)
 - [x] meeting-minutes-template (done 2026-12-17)
 - [x] business-plan-outline (done 2026-12-17)
-- [ ] sample-files-for-testing (links/generators: sample PDF, sample CSV, sample JSON, sample JPG/PNG generated in browser, sample MP3 tone via Web Audio)
+- [x] sample-files-for-testing (links/generators: sample PDF, sample CSV, sample JSON, sample JPG/PNG generated in browser, sample MP3 tone via Web Audio) (done 2026-12-18)
 
 ## Data (type "data": searchable sortable table + Download CSV + Download JSON; cite the source and licence on the page)
 - [x] countries-of-the-world (name, ISO codes, capital, currency, calling code, region; from a public-domain/CC0 dataset such as mledoze/countries (ODbL – credit it) or Unicode CLDR) (done 2026-12-17)
 - [x] world-currencies (ISO 4217) (done 2026-12-17)
 - [x] country-calling-codes (done 2026-12-17)
-- [ ] world-time-zones (IANA)
+- [x] world-time-zones (IANA) (done 2026-12-18)
 - [ ] bangladesh-divisions-districts-upazilas (open data, e.g. nuhil/bangladesh-geocode, credit licence)
 - [ ] bangladesh-public-holidays-2027 (from the official government gazette; cite it)
-- [ ] airports-of-the-world (OurAirports, public domain)
-- [ ] world-universities (Hipo university-domains-list, MIT)
+- [x] airports-of-the-world (OurAirports, public domain) (done 2026-12-18)
+- [ ] world-universities (Hipo university-domains-list) – on hold: the repository shows no licence file (checked 2026-12-18); use only once a licence is confirmed
 - [x] periodic-table (public data) (done 2026-12-17)
-- [ ] emoji-list (Unicode)
-- [ ] baby-names-with-meanings (Bangla and Arabic; write your own entries)
+- [x] emoji-list (Unicode) (done 2026-12-18)
+- [x] baby-names-with-meanings (Bangla and Arabic; write your own entries) (done 2026-12-18)
 - [ ] driving-side-and-plug-types-by-country
 - [ ] embassies-in-dhaka (official public contact pages only; cite each source; no private people)
 - [ ] food-nutrition-facts (USDA FoodData Central, public domain; a small common-foods subset)

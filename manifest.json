@@ -3,7 +3,7 @@
  "site_links": {
   "whatsapp": ""
  },
- "release": "9fd3a1958a3a11992b0f3baeee97042f4d841321",
+ "release": "6fbd8735460b5cee9ff2d894b951782cec8dee3a",
  "categories": {
   "text": "Text & Writing",
   "calc": "Calculators",
@@ -3263,6 +3263,362 @@
     ]
    ],
    "v": "42ab63c286"
+  },
+  {
+   "type": "tool",
+   "slug": "pdf-to-images",
+   "title": "PDF to JPG / PNG",
+   "seo_title": "PDF to JPG Converter – PDF to PNG or Image, Free & Private",
+   "meta": "Convert PDF pages to JPG, PNG or WebP images in your browser. Choose the pages and the quality up to 300 DPI, then download one page or all of them. No upload.",
+   "short": "Turn PDF pages into JPG or PNG pictures.",
+   "category": "pdf",
+   "icon": "🖼️",
+   "keywords": "pdf to jpg pdf to png pdf to image converter convert pdf to jpg high quality pdf page to image",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"
+   ],
+   "faq": [
+    [
+     "Is my PDF uploaded?",
+     "No. The PDF is opened inside your browser with the open-source pdf.js library. Nothing is sent to a server, so it is safe for private documents."
+    ],
+    [
+     "Can it convert a password-protected PDF?",
+     "Only if you can open it. Remove the password with the program that created it, then try again."
+    ]
+   ],
+   "v": "c376a3a740"
+  },
+  {
+   "type": "tool",
+   "slug": "sign-pdf",
+   "title": "Sign PDF",
+   "seo_title": "Sign PDF Online Free – Draw, Type or Upload Your Signature",
+   "meta": "Sign a PDF online for free: draw your signature, type it or upload a photo, place it on any page with the date, and download the signed PDF. Private and free.",
+   "short": "Add your signature to any PDF.",
+   "category": "pdf",
+   "icon": "✍️",
+   "keywords": "sign pdf online free add signature to pdf electronic signature pdf e-sign pdf draw signature on pdf",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+    "@self/assets/kp-pdf.js",
+    "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"
+   ],
+   "faq": [
+    [
+     "Is my document uploaded?",
+     "No. The PDF is shown with pdf.js and signed with pdf-lib inside your browser. Nothing leaves your device."
+    ],
+    [
+     "Can I sign several pages?",
+     "Yes. Choose another page and press Place signature again; every signature you place is saved into the PDF."
+    ]
+   ],
+   "v": "5181b902ab"
+  },
+  {
+   "type": "tool",
+   "slug": "screen-recorder",
+   "title": "Screen Recorder",
+   "seo_title": "Free Online Screen Recorder – Record Screen, Tab & Webcam",
+   "meta": "Record your screen, a window or a browser tab with sound and an optional webcam bubble. No download, no watermark and no time limit. Save as MP4 or WebM.",
+   "short": "Record your screen with sound in the browser.",
+   "category": "daily",
+   "icon": "🎥",
+   "keywords": "screen recorder online free record screen no watermark screen recorder with audio record browser tab webcam screen recording",
+   "faq": [
+    [
+     "Is there a time limit or watermark?",
+     "No. The only limit is your device's memory – long recordings at high quality make large files."
+    ],
+    [
+     "Is my recording uploaded?",
+     "No. It is recorded and stored in your browser until you download it or close the page."
+    ],
+    [
+     "Does it work on phones?",
+     "No. Phone browsers do not let websites record the screen; use the screen recorder built into Android or iOS instead."
+    ]
+   ],
+   "v": "b19aae6bab"
+  },
+  {
+   "type": "tool",
+   "slug": "audio-cutter-ringtone-maker",
+   "title": "Audio Cutter & Ringtone Maker",
+   "seo_title": "Audio Cutter & Ringtone Maker – Cut MP3 Online Free",
+   "meta": "Cut MP3, M4A, WAV and other audio files online. Pick the exact part, add fade in and fade out, and save a ringtone or clip as WAV. Free, private and no upload.",
+   "short": "Cut songs and make ringtones in the browser.",
+   "category": "daily",
+   "icon": "✂️",
+   "keywords": "audio cutter mp3 cutter online ringtone maker cut mp3 trim audio cut song online free ringtone",
+   "faq": [
+    [
+     "Is my song uploaded?",
+     "No. The audio is decoded and cut inside your browser with the Web Audio feature."
+    ],
+    [
+     "Can I cut a video's sound?",
+     "Yes, if your browser can play the video file (MP4 usually works). Only the sound is saved."
+    ]
+   ],
+   "v": "3b16e5e15e"
+  },
+  {
+   "type": "tool",
+   "slug": "photo-frame-maker",
+   "title": "Photo Frame Maker",
+   "seo_title": "Photo Frame Maker – Eid, Birthday & Profile Picture Frames",
+   "meta": "Put your photo in a beautiful frame: Eid Mubarak, Happy Birthday, love, polaroid, Bangladesh, New Year or a profile ring with your own text. Free PNG or JPG.",
+   "short": "Add Eid, birthday and profile frames to a photo.",
+   "category": "image",
+   "icon": "🖼️",
+   "keywords": "photo frame maker eid mubarak photo frame birthday photo frame profile picture frame online photo frame free",
+   "libs": [
+    "@self/assets/kp-img.js"
+   ],
+   "faq": [
+    [
+     "Is my photo uploaded?",
+     "No. The frame is drawn on a canvas inside your browser and your photo never leaves your device."
+    ],
+    [
+     "What size is the picture?",
+     "1080 × 1080 pixels – the best square size for social media."
+    ]
+   ],
+   "v": "4fe2bc96f9"
+  },
+  {
+   "type": "tool",
+   "slug": "bangla-calendar-converter",
+   "title": "Bangla Calendar Converter",
+   "seo_title": "Bangla Calendar Converter – আজ বাংলা কত তারিখ? English ↔ Bangla Date",
+   "meta": "Convert any English date to the Bangla calendar (বঙ্গাব্দ) and back. See today's Bangla date, month, day and season, using Bangladesh's revised calendar.",
+   "short": "Change English dates to Bangla dates and back.",
+   "category": "convert",
+   "icon": "📅",
+   "keywords": "bangla calendar converter aj bangla koto tarikh english to bangla date bangla date today bangabda converter বাংলা তারিখ",
+   "faq": [
+    [
+     "Why is my Bangla date different from a West Bengal calendar?",
+     "West Bengal and India follow the traditional calendar based on the sun's position, so their month starts can be a day or two away from Bangladesh's fixed revised calendar."
+    ],
+    [
+     "What is the Bangla year now?",
+     "Add 593 to the English year from 14 April, or 594 before 14 April. For example, 14 April 2026 starts 1433 বঙ্গাব্দ."
+    ]
+   ],
+   "v": "9412962aa0"
+  },
+  {
+   "type": "tool",
+   "slug": "prayer-times",
+   "title": "Prayer Times",
+   "seo_title": "Prayer Times Today – Namaz Times for Dhaka & Any City",
+   "meta": "Prayer times for Dhaka, Bangladesh cities and the world: Fajr, Dhuhr, Asr, Maghrib and Isha, Sehri and Iftar, next prayer countdown and monthly timetable.",
+   "short": "Namaz times for your city with a monthly timetable.",
+   "category": "daily",
+   "icon": "🕌",
+   "keywords": "prayer times today namaz time dhaka salah times fajr time iftar time sehri time prayer timetable নামাজের সময়সূচি",
+   "libs": [
+    "https://cdn.jsdelivr.net/npm/adhan@4.4.3/lib/bundles/adhan.umd.min.js"
+   ],
+   "faq": [
+    [
+     "Is my location sent anywhere?",
+     "No. If you press My location, your coordinates are used only in your browser to calculate the times."
+    ],
+    [
+     "Why are the times different from my mosque?",
+     "Mosques may use another method, add a few minutes of caution or round the times. Use the adjust box to match them."
+    ]
+   ],
+   "v": "0a05d83556"
+  },
+  {
+   "type": "tool",
+   "slug": "qibla-direction",
+   "title": "Qibla Direction Finder",
+   "seo_title": "Qibla Direction Finder – Qibla Compass Online for Any City",
+   "meta": "Find the Qibla direction from your location or any city, in degrees from north, with a live compass on phones and the distance to the Kaaba in Makkah. Free.",
+   "short": "Find the direction of the Kaaba from anywhere.",
+   "category": "daily",
+   "icon": "🧭",
+   "keywords": "qibla direction qibla finder qibla compass online qibla direction dhaka kaaba direction কিবলার দিক",
+   "faq": [
+    [
+     "Is my location stored?",
+     "No. It is used only in your browser to calculate the angle."
+    ],
+    [
+     "Why does the phone compass jump?",
+     "Phone compasses are disturbed by metal and magnets. Move the phone in a figure-8 to calibrate it and stand away from steel objects."
+    ]
+   ],
+   "v": "a81989353f"
+  },
+  {
+   "type": "tool",
+   "slug": "sample-files-for-testing",
+   "title": "Sample Files for Testing",
+   "seo_title": "Sample Files for Testing – Download Dummy PDF, CSV, JSON, JPG",
+   "meta": "Make sample files for testing: dummy CSV and JSON data, PDF, PNG and JPG images of any size, WAV audio, video and files of an exact size such as 5 MB or 100 MB.",
+   "short": "Dummy PDF, CSV, JSON, image, audio and video files.",
+   "category": "dev",
+   "icon": "🧪",
+   "keywords": "sample files for testing dummy pdf download sample csv file sample json file test image dummy file generator 10mb test file",
+   "faq": [
+    [
+     "Are these files safe?",
+     "Yes. They are created in your browser from scratch and contain no scripts or real personal data."
+    ],
+    [
+     "Can I make an MP3 or DOCX?",
+     "Not yet. Audio is made as WAV, which most apps accept; for documents, use the PDF or our template pages."
+    ]
+   ],
+   "v": "391bb864dc"
+  },
+  {
+   "type": "game",
+   "slug": "ludo",
+   "title": "Ludo",
+   "seo_title": "Ludo Game Online Free – Play vs Computer or Friends",
+   "meta": "Play Ludo free in your browser: you against 1 or 3 computer players, or 2 to 4 friends on one device. Classic rules, safe stars, captures and bonus rolls.",
+   "short": "Classic Ludo vs the computer or friends.",
+   "category": "board",
+   "icon": "🎲",
+   "keywords": "ludo game online free play ludo vs computer ludo 4 player ludo offline ludo board game লুডু খেলা",
+   "css": true,
+   "faq": [
+    [
+     "Can I play offline?",
+     "Yes. Once the page has loaded, the game runs in your browser without the internet."
+    ],
+    [
+     "Is it the official Ludo app?",
+     "No. This is KitPearl's own version of the traditional race game (also known as Pachisi), written from scratch."
+    ]
+   ],
+   "v": "547c93d511"
+  },
+  {
+   "type": "template",
+   "slug": "house-rent-agreement-bangladesh",
+   "title": "House Rent Agreement (Bangladesh)",
+   "seo_title": "House Rent Agreement Bangladesh – বাড়ি ভাড়ার চুক্তিপত্র Template",
+   "meta": "Free house rent agreement template for Bangladesh in English and Bangla: rent, advance, term, bills, notice and witnesses. Download Word or print as PDF.",
+   "short": "A Bangla/English rent agreement for flats and shops.",
+   "category": "letters",
+   "icon": "🏠",
+   "keywords": "house rent agreement bangladesh bari vara chuktipotro rent agreement format bangla flat rent agreement dhaka বাড়ি ভাড়ার চুক্তিপত্র",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Can I add my own conditions?",
+     "Yes. Write them in the \"Other terms\" box, one per line, and they are added to the numbered list."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "2f9de3ef3b"
+  },
+  {
+   "type": "data",
+   "slug": "world-time-zones",
+   "title": "World Time Zones List",
+   "seo_title": "World Time Zones List – IANA Zones, UTC Offsets & Local Time",
+   "meta": "Every IANA time zone with its current UTC offset, local time and daylight-saving status. Search by city or offset, see your own zone and download CSV or JSON.",
+   "short": "All time zones with UTC offsets and local time.",
+   "category": "data",
+   "icon": "🌐",
+   "keywords": "world time zones list iana time zone list utc offset list time zones by country timezone database tz list",
+   "faq": [
+    [
+     "Why are there so many zones in one country?",
+     "A zone is listed for each area whose clock history differs, so a country can have several zone names even if they show the same time today."
+    ],
+    [
+     "Is this the same as the Time Zone Converter?",
+     "No. Use our Time Zone Converter to change a meeting time between cities; this page is a reference list."
+    ]
+   ],
+   "v": "0b63f33b2a"
+  },
+  {
+   "type": "data",
+   "slug": "emoji-list",
+   "title": "Emoji List",
+   "seo_title": "Emoji List – Copy and Paste Every Emoji With Meaning",
+   "meta": "The full list of emoji with names, groups and Unicode codes. Search, tap to copy and paste into WhatsApp, Facebook or Instagram, and download CSV or JSON.",
+   "short": "Every emoji to copy, with names and codes.",
+   "category": "data",
+   "icon": "😀",
+   "keywords": "emoji list copy and paste emoji all emoji list emoji meanings emoji codes unicode emoji heart emoji copy",
+   "faq": [
+    [
+     "How do I add skin tones?",
+     "Emoji marked \"supports skin tones\" can be changed on most phone keyboards by pressing and holding them."
+    ],
+    [
+     "Is copying private?",
+     "Yes. Copying happens on your device; we do not see what you copy."
+    ]
+   ],
+   "v": "4f125f509f"
+  },
+  {
+   "type": "data",
+   "slug": "airports-of-the-world",
+   "title": "Airports of the World",
+   "seo_title": "Airport Codes List – IATA & ICAO Codes of World Airports",
+   "meta": "Search 4,500+ airports by IATA or ICAO code, name, city or country, see location and elevation, work out flight distances and download the list as CSV.",
+   "short": "IATA and ICAO codes for world airports.",
+   "category": "data",
+   "icon": "✈️",
+   "keywords": "airport codes list iata airport codes icao codes airports of the world dhaka airport code dac flight distance calculator",
+   "faq": [
+    [
+     "How is the flight distance worked out?",
+     "It is the great-circle distance – the shortest path over the Earth's surface. Real flight paths are usually a little longer."
+    ],
+    [
+     "Why is a small airport missing?",
+     "To keep the page fast, only large and medium airports with an IATA code are listed."
+    ]
+   ],
+   "v": "7e62a0000c"
+  },
+  {
+   "type": "data",
+   "slug": "baby-names-with-meanings",
+   "title": "Baby Names with Meanings",
+   "seo_title": "Muslim & Bangla Baby Names With Meanings – শিশুর সুন্দর নাম",
+   "meta": "Beautiful Muslim (Arabic, Persian) and Bangla baby names for boys and girls with Bangla spelling and meaning. Search, filter by letter and save a shortlist.",
+   "short": "Boy and girl names with Bangla spelling and meaning.",
+   "category": "data",
+   "icon": "👶",
+   "keywords": "baby names with meaning muslim baby names bangla baby names islamic names for boys girls names with meaning ছেলেদের ইসলামিক নাম মেয়েদের নাম",
+   "faq": [
+    [
+     "Is my shortlist saved?",
+     "Yes, only in this browser on this device."
+    ],
+    [
+     "Are the meanings final?",
+     "They are short, common meanings. For a religious name, you may wish to confirm the meaning with an imam or a trusted scholar."
+    ]
+   ],
+   "v": "e2f242a4a8"
   }
  ]
 }
