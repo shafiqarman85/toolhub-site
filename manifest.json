@@ -3,7 +3,7 @@
  "site_links": {
   "whatsapp": ""
  },
- "release": "15b1ad760fd7ec6ae5d6f7b0c7613381afc3f47b",
+ "release": "main",
  "categories": {
   "text": "Text & Writing",
   "calc": "Calculators",
@@ -2902,6 +2902,367 @@
     ]
    ],
    "v": "991b06318d"
+  },
+  {
+   "type": "tool",
+   "slug": "color-picker-from-image",
+   "title": "Color Picker from Image",
+   "seo_title": "Color Picker from Image – Get HEX, RGB & HSL Codes Online",
+   "meta": "Pick any colour from a photo or screenshot and get its HEX, RGB, HSL and CMYK codes. See the main colour palette, save colours and copy them. Free and private.",
+   "short": "Tap a photo to get the exact colour code.",
+   "category": "image",
+   "icon": "🎨",
+   "keywords": "color picker from image image color picker get color from image hex code from picture eyedropper online palette from image",
+   "libs": [
+    "@self/assets/kp-img.js"
+   ],
+   "css": true,
+   "faq": [
+    [
+     "Is my picture uploaded?",
+     "No. The image is opened inside your browser with the canvas feature. Nothing is sent to a server."
+    ],
+    [
+     "Why is the colour slightly different from the brand colour?",
+     "Photos and JPG compression change colours a little. For a logo, use the original PNG or SVG file for the most exact colour."
+    ]
+   ],
+   "v": "dc70c06257"
+  },
+  {
+   "type": "tool",
+   "slug": "svg-to-png",
+   "title": "SVG to PNG Converter",
+   "seo_title": "SVG to PNG Converter – Any Size, Transparent, Free",
+   "meta": "Convert SVG to PNG, JPG or WebP at any size – 1×, 2×, 4× or custom pixels – with a transparent or coloured background. Paste code or open a file. No upload.",
+   "short": "Turn SVG files or code into sharp PNG images.",
+   "category": "image",
+   "icon": "🖼️",
+   "keywords": "svg to png converter svg to jpg convert svg to image svg to png transparent high resolution",
+   "libs": [
+    "@self/assets/kp-img.js"
+   ],
+   "faq": [
+    [
+     "Is my SVG uploaded?",
+     "No. The SVG is drawn on a canvas inside your browser. Scripts inside the SVG are removed for safety."
+    ],
+    [
+     "What is the largest size?",
+     "Up to 8000 × 8000 pixels, depending on your device's memory."
+    ]
+   ],
+   "v": "7847f5531e"
+  },
+  {
+   "type": "tool",
+   "slug": "shoe-size-converter",
+   "title": "Shoe Size Converter",
+   "seo_title": "Shoe Size Converter – US, UK, EU & Foot Length (cm)",
+   "meta": "Convert shoe sizes between US, UK and EU for men, women and kids, or find your size from foot length in cm or inches. Full size chart included. Free.",
+   "short": "Change shoe sizes between US, UK and EU.",
+   "category": "convert",
+   "icon": "👟",
+   "keywords": "shoe size converter us to uk shoe size eu to us shoe size chart uk to eu foot length to shoe size",
+   "faq": [
+    [
+     "I am between two sizes. Which one?",
+     "Choose the larger size, especially for sports shoes and boots, and try them on with the socks you will wear."
+    ],
+    [
+     "Are kids' sizes included?",
+     "Yes, for older children (US kids 10.5 to youth 3). Toddler sizes vary too much between brands to list reliably."
+    ]
+   ],
+   "v": "0330418aa6"
+  },
+  {
+   "type": "tool",
+   "slug": "robots-txt-generator",
+   "title": "Robots.txt Generator",
+   "seo_title": "Robots.txt Generator – Free, With WordPress & AI-Bot Presets",
+   "meta": "Create a correct robots.txt file in seconds. Allow or block Google, Bing and AI crawlers, add your sitemap and crawl delay, then copy or download the file.",
+   "short": "Make a robots.txt file with sitemap and rules.",
+   "category": "dev",
+   "icon": "🤖",
+   "keywords": "robots.txt generator create robots txt robots.txt for wordpress block ai crawlers gptbot robots.txt sitemap",
+   "faq": [
+    [
+     "Where do I put robots.txt?",
+     "In the root of your domain, so it opens at https://yoursite.com/robots.txt. On WordPress, SEO plugins such as Yoast or Rank Math let you edit it from the dashboard."
+    ],
+    [
+     "Can I block AI training bots?",
+     "Yes. The \"block AI crawlers\" preset adds rules for GPTBot, ClaudeBot, Google-Extended and CCBot. Responsible companies follow these rules."
+    ]
+   ],
+   "v": "1d0c4d9ce3"
+  },
+  {
+   "type": "tool",
+   "slug": "html-css-js-minifier",
+   "title": "HTML, CSS & JS Minifier",
+   "seo_title": "HTML, CSS & JavaScript Minifier – Free Online Code Compressor",
+   "meta": "Minify HTML, CSS and JavaScript online to make pages load faster. Removes comments, spaces and line breaks safely and shows how many bytes you saved.",
+   "short": "Shrink HTML, CSS and JavaScript code.",
+   "category": "dev",
+   "icon": "🗜️",
+   "keywords": "html minifier css minifier js minifier minify javascript online compress css minify html code compressor",
+   "faq": [
+    [
+     "Is my code uploaded?",
+     "No. Everything runs in your browser. Your last code is remembered only on this device."
+    ],
+    [
+     "Can I un-minify code?",
+     "Minified code can be re-formatted, but removed comments cannot come back, so always keep your original file."
+    ]
+   ],
+   "v": "97a035dae8"
+  },
+  {
+   "type": "tool",
+   "slug": "what-is-my-screen-resolution",
+   "title": "What Is My Screen Resolution",
+   "seo_title": "What Is My Screen Resolution? Size, Viewport & Browser Info",
+   "meta": "See your screen resolution, browser window size, device pixel ratio, aspect ratio, browser and operating system instantly. Copy all details for support.",
+   "short": "See your screen size, viewport and browser.",
+   "category": "dev",
+   "icon": "🖥️",
+   "keywords": "what is my screen resolution screen size checker my screen resolution viewport size what browser am i using device pixel ratio",
+   "faq": [
+    [
+     "Is any of this sent anywhere?",
+     "No. Your browser reads these details and shows them only to you."
+    ],
+    [
+     "Why is my resolution lower than my monitor's?",
+     "Windows and macOS scaling (for example 125% or 150%) makes the screen report fewer CSS pixels. The physical pixels line shows the real size."
+    ]
+   ],
+   "v": "0d7f8b4345"
+  },
+  {
+   "type": "tool",
+   "slug": "grade-percentage-to-cgpa",
+   "title": "Percentage to CGPA Converter",
+   "seo_title": "Percentage to CGPA Converter – Bangladesh UGC, SSC/HSC & CBSE",
+   "meta": "Convert marks percentage to CGPA and CGPA to percentage. Bangladesh UGC 4.00 scale, SSC/HSC 5.00 scale, CBSE 9.5 rule or any scale, plus subject-wise CGPA.",
+   "short": "Change percentage to CGPA and back.",
+   "category": "calc",
+   "icon": "🎓",
+   "keywords": "percentage to cgpa converter cgpa to percentage bangladesh ugc grading system cgpa calculator ssc hsc gpa marks to gpa cbse 9.5",
+   "faq": [
+    [
+     "How do I convert CBSE CGPA to percentage?",
+     "Multiply the CGPA by 9.5. For example, a CGPA of 8.4 is about 79.8%."
+    ],
+    [
+     "Is there one official formula for 4.00 CGPA to percentage?",
+     "No. Most Bangladeshi universities only publish percentage-to-grade tables, so this tool estimates a percentage inside the matching grade band. Ask your university for a certificate if you need an official figure."
+    ]
+   ],
+   "v": "73927b7b32"
+  },
+  {
+   "type": "game",
+   "slug": "typing-game",
+   "title": "Word Rain Typing Game",
+   "seo_title": "Typing Game – Word Rain: Type Falling Words Fast (Free)",
+   "meta": "Type the falling words before they hit the ground! A fun typing game for kids and adults with easy, medium and long words, levels, WPM and best score.",
+   "short": "Type falling words before they land.",
+   "category": "quiz",
+   "icon": "⌨️",
+   "keywords": "typing game typing games online free fun typing practice falling words typing game for kids improve typing speed",
+   "css": true,
+   "faq": [
+    [
+     "Does it work on phones?",
+     "Yes, it works with an on-screen keyboard, but a real keyboard is best for practice."
+    ],
+    [
+     "Is my best score saved?",
+     "Yes, only in this browser."
+    ]
+   ],
+   "v": "1bd02a8c5e"
+  },
+  {
+   "type": "game",
+   "slug": "chess",
+   "title": "Chess",
+   "seo_title": "Play Chess Online Free – vs Computer or 2 Players",
+   "meta": "Play chess free in your browser against the computer at four levels or with a friend on one device. Castling, en passant, promotion, undo and move list.",
+   "short": "Classic chess vs the computer or a friend.",
+   "category": "board",
+   "icon": "♟️",
+   "keywords": "chess online free play chess vs computer chess game 2 player chess no download chess for beginners",
+   "css": true,
+   "faq": [
+    [
+     "Does it follow the draw rules?",
+     "Yes: stalemate, the 50-move rule, threefold repetition and not enough material to checkmate are all draws."
+    ],
+    [
+     "Is anything uploaded?",
+     "No. The game and the computer opponent run entirely in your browser; your win/loss record is saved only on this device."
+    ]
+   ],
+   "v": "e26e6d37b3"
+  },
+  {
+   "type": "template",
+   "slug": "travel-itinerary-template",
+   "title": "Travel Itinerary Template",
+   "seo_title": "Travel Itinerary Template – Free Day-by-Day Plan, Word or PDF",
+   "meta": "Plan your trip day by day: places, activities, hotels, flights, budget and emergency contacts. Free travel itinerary template for holidays and visa files.",
+   "short": "A day-by-day trip plan for holidays or visas.",
+   "category": "visa",
+   "icon": "🧳",
+   "keywords": "travel itinerary template trip planner itinerary for visa application day by day itinerary word pdf",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Do I have to fill in every date?",
+     "No. Leave the date empty and the itinerary counts the days from your start date."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "f18633dfa7"
+  },
+  {
+   "type": "template",
+   "slug": "business-plan-outline",
+   "title": "Business Plan Template",
+   "seo_title": "Business Plan Template – Simple Free Outline, Word or PDF",
+   "meta": "Write a clear business plan with this free outline: summary, market, competition, marketing, operations, team, start-up costs, risks and milestones.",
+   "short": "A simple business plan outline with examples.",
+   "category": "business",
+   "icon": "📈",
+   "keywords": "business plan template simple business plan outline small business plan sample startup business plan word pdf",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Can I remove sections I do not need?",
+     "Yes. Leave a section empty and it will not appear in the document."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "501194b2f0"
+  },
+  {
+   "type": "template",
+   "slug": "sponsorship-letter-for-visa",
+   "title": "Sponsorship Letter for Visa",
+   "seo_title": "Sponsorship Letter for Visa – Free Sample, Word or PDF",
+   "meta": "Write a sponsorship letter for a visa application: sponsor details, applicant, relationship, travel dates, costs covered and enclosed documents. Free sample.",
+   "short": "A sponsor letter for a family or friend's visa.",
+   "category": "visa",
+   "icon": "🤝",
+   "keywords": "sponsorship letter for visa sponsor letter sample financial support letter for visa letter of sponsorship tourist visa",
+   "libs": [
+    "@self/assets/kp-tpl.js"
+   ],
+   "faq": [
+    [
+     "Does the sponsor need to sign it?",
+     "Yes. Print the letter, sign it by hand and, if the embassy asks, have it notarised."
+    ],
+    [
+     "Is my information saved online?",
+     "No. What you type stays in your own browser so you can come back and edit it. Nothing is uploaded."
+    ],
+    [
+     "How do I get a Word or PDF file?",
+     "Press Download Word for a .doc file that opens in Microsoft Word, Google Docs or LibreOffice. For a PDF, press Print / Save as PDF and choose \"Save as PDF\" as the printer."
+    ]
+   ],
+   "v": "1ce5186966"
+  },
+  {
+   "type": "data",
+   "slug": "periodic-table",
+   "title": "Periodic Table of Elements",
+   "seo_title": "Periodic Table of Elements – Interactive, Names & Atomic Mass",
+   "meta": "Interactive periodic table with all 118 elements: symbol, name, atomic number, atomic weight, group, period, category and state. Search and download CSV.",
+   "short": "All 118 elements with atomic weights.",
+   "category": "data",
+   "icon": "⚗️",
+   "keywords": "periodic table of elements interactive periodic table atomic mass of elements element symbols list periodic table with names",
+   "css": true,
+   "faq": [
+    [
+     "Why do some elements have numbers in brackets?",
+     "Those elements have no stable isotopes, so the number in brackets is the mass number of a long-lived isotope instead of an average atomic weight."
+    ],
+    [
+     "Can I use this data in my homework or app?",
+     "Yes. These are public scientific facts. Mentioning IUPAC as the source of the atomic weights is good practice."
+    ]
+   ],
+   "v": "698925dd53"
+  },
+  {
+   "type": "data",
+   "slug": "country-calling-codes",
+   "title": "Country Calling Codes",
+   "seo_title": "Country Calling Codes – International Dialling Codes List",
+   "meta": "Find the international calling code of every country, such as +880 Bangladesh, +44 UK or +1 USA. Search by country or code, see how to dial abroad, get CSV.",
+   "short": "Every country's phone code and how to dial it.",
+   "category": "data",
+   "icon": "📞",
+   "keywords": "country calling codes international dialing codes country phone codes list +880 country code dialing code by country isd codes",
+   "faq": [
+    [
+     "Why do the USA, Canada and many Caribbean islands share +1?",
+     "They are all part of the North American Numbering Plan. The three-digit area code after +1 shows the place."
+    ],
+    [
+     "Is this list up to date?",
+     "It uses world-countries 5.1.0. Codes change rarely, but check with your phone company if a call does not connect."
+    ]
+   ],
+   "v": "0273ffd211"
+  },
+  {
+   "type": "data",
+   "slug": "world-currencies",
+   "title": "World Currencies List",
+   "seo_title": "World Currencies List – ISO 4217 Codes, Symbols & Countries",
+   "meta": "Searchable list of world currencies with ISO 4217 codes, names, symbols and every country that uses them, such as BDT ৳, USD $, EUR €. Download CSV or JSON.",
+   "short": "All currency codes, symbols and countries.",
+   "category": "data",
+   "icon": "💱",
+   "keywords": "world currencies list currency codes iso 4217 currency symbols list currency by country bdt symbol",
+   "faq": [
+    [
+     "Does this show exchange rates?",
+     "No. This is a reference list of currencies. For exchange rates, check your bank or a central bank website such as Bangladesh Bank."
+    ],
+    [
+     "Why do some countries have two currencies?",
+     "Some countries officially use a second currency alongside their own, for example the US dollar in several countries."
+    ]
+   ],
+   "v": "42ab63c286"
   }
  ]
 }
